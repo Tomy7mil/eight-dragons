@@ -1,0 +1,27 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "arrows",
+        "diamond_ammo"
+      ]
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "#": "#c:gems/diamond",
+    "F": "#c:feathers",
+    "|": "#c:rods/wooden"
+  },
+  "pattern": [
+    "#",
+    "|",
+    "F"
+  ],
+  "result": {
+    "count": 4,
+    "id": "spartan_weaponry_unofficial:diamond_arrow"
+  }
+}

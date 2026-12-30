@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "RRR",
+    "RBR",
+    "Q Q"
+  ],
+  "key": {
+    "R": "#minecraft:planks",
+    "B": "minecraft:bell",
+    "Q": "minecraft:quartz_block"
+  },
+  "result": {
+    "id": "dragon_realms:church_bell",
+    "count": 1
+  }
+}

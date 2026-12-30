@@ -1,0 +1,28 @@
+{
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "dragon_realms:templar_helmet"
+    },
+    "title": {
+      "translate": "advancement.dragon_realms.faith.rank_five"
+    },
+    "description": {
+      "translate": "advancement.dragon_realms.faith.rank_five.desc"
+    },
+    "frame": "challenge"
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "dragon_realms:faith/rank_three",
+  "rewards": {
+    "experience": 600
+  }
+}

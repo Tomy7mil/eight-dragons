@@ -1,0 +1,19 @@
+PARA ENTRAR EN EIGHT DRAGONS
+
+1. En el launcher de Minecraft, abre la versión 26.4.1 una vez y ciérrala.
+2. Instala NeoForge 26.4.1.4-beta: https://maven.neoforged.net/releases/net/neoforged/neoforge/26.4.1.4-beta/neoforge-26.4.1.4-beta-installer.jar
+   Al abrirlo, deja marcado «Install client».
+3. Pulsa Windows + R, escribe  %appdata%\.minecraft  y entra en la carpeta mods (si no está, créala).
+4. Si tenías otros mods, sácalos. Mete los 4 archivos de la carpeta mods de este zip.
+5. En el launcher, elige el perfil de NeoForge y juega.
+6. Multijugador > Añadir servidor > pon la dirección que te haya dado tu amigo.
+
+Dile tu nombre exacto de Minecraft, porque solo entra quien está en la lista.
+Si el juego va mal de memoria: en el launcher, Instalaciones > NeoForge > Más opciones > cambia -Xmx2G por -Xmx6G.
+
+ASÍ SE JUEGA
+Es extremo y hay una sola vida para todos: si muere uno, el mundo se borra y empieza otro.
+Cuando pase, no salgas: espera en «Conectando» y entrarás solo en el mundo nuevo.
+
+PARA COBBLEVERSE
+Instala Cobbleverse desde la app de CurseForge o de Modrinth, con la misma versión que tenga tu amigo, y entra con la misma dirección.

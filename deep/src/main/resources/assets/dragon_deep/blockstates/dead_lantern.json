@@ -1,0 +1,10 @@
+{
+ "variants": {
+  "hanging=true": {
+   "model": "dragon_deep:block/pale_lantern_hanging_shut"
+  },
+  "hanging=false": {
+   "model": "dragon_deep:block/pale_lantern_shut"
+  }
+ }
+}

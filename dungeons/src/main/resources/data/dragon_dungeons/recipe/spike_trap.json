@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "III",
+    "BRB",
+    "BBB"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "B": "minecraft:stone_bricks",
+    "R": "minecraft:redstone"
+  },
+  "result": {
+    "id": "dragon_dungeons:spike_trap",
+    "count": 2
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "KKK",
+    "K K",
+    "FGF"
+  ],
+  "key": {
+    "K": "minecraft:string",
+    "G": "minecraft:mossy_cobblestone",
+    "F": "minecraft:feather"
+  },
+  "result": {
+    "id": "dragon_realms:old_talisman",
+    "count": 1
+  }
+}

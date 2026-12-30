@@ -1,0 +1,11 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "dragon_arsenal:dried_leather",
+  "#dragon_grimoires:arcane_dragon_scales"
+ ],
+ "result": {
+  "id": "dragon_arsenal:arcane_scaled_leather"
+ }
+}

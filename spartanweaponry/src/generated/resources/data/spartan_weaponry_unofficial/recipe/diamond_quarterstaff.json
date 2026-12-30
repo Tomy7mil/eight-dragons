@@ -1,0 +1,26 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "quarterstaff"
+      ]
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "spartan_weaponry_unofficial:quarterstaff",
+  "key": {
+    "#": "#c:gems/diamond",
+    "/": "spartan_weaponry_unofficial:pole"
+  },
+  "pattern": [
+    "  #",
+    " / ",
+    "#  "
+  ],
+  "result": {
+    "count": 1,
+    "id": "spartan_weaponry_unofficial:diamond_quarterstaff"
+  }
+}

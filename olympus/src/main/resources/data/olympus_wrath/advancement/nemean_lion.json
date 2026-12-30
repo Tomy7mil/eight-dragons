@@ -1,0 +1,31 @@
+{
+  "parent": "olympus_wrath:first",
+  "criteria": {
+    "beaten": {
+      "trigger": "olympus_wrath:defeated",
+      "conditions": {
+        "boss": "nemean_lion"
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "olympus_wrath:nemean_lion_trophy"
+    },
+    "title": {
+      "translate": "advancement.olympus_wrath.nemean_lion"
+    },
+    "description": {
+      "translate": "advancement.olympus_wrath.nemean_lion.desc"
+    },
+    "frame": "task"
+  },
+  "requirements": [
+    [
+      "beaten"
+    ]
+  ],
+  "rewards": {
+    "experience": 100
+  }
+}

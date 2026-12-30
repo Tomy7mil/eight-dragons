@@ -1,0 +1,10 @@
+{
+  "type": "dragon_grimoires:add_scrolls",
+  "tier": 1,
+  "school": "earth",
+  "tables": {
+    "iceandfire:entities/troll_mountain": 0.12,
+    "iceandfire:chest/earth_dragon_roost": 0.6,
+    "iceandfire:chest/earth_dragon_male_cave": 0.8
+  }
+}

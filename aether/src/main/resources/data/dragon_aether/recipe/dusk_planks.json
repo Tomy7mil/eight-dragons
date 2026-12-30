@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "building",
+ "group": "planks",
+ "ingredients": [
+  "#dragon_aether:dusk_stems"
+ ],
+ "result": {
+  "count": 4,
+  "id": "dragon_aether:dusk_planks"
+ }
+}

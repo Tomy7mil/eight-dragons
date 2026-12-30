@@ -1,0 +1,15 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "J J",
+  "M M"
+ ],
+ "key": {
+  "M": "iceandfire:dragonsteel_earth_ingot",
+  "J": "dragon_grimoires:earth_gem"
+ },
+ "result": {
+  "id": "dragon_arsenal:earth_archmage_boots"
+ }
+}

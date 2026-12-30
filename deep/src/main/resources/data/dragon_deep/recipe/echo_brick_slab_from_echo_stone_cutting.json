@@ -1,0 +1,8 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": "dragon_deep:echo_stone",
+ "result": {
+  "id": "dragon_deep:echo_brick_slab",
+  "count": 2
+ }
+}

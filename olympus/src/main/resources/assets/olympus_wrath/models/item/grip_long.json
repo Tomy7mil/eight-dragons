@@ -1,0 +1,75 @@
+{
+  "textures": {
+    "particle": "olympus_wrath:block/gold_trim"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        8,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        1,
+        -1
+      ],
+      "scale": [
+        0.92,
+        0.92,
+        0.92
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        8,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        1,
+        -1
+      ],
+      "scale": [
+        0.92,
+        0.92,
+        0.92
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        -24,
+        6,
+        6
+      ],
+      "translation": [
+        1.2,
+        -0.6,
+        0
+      ],
+      "scale": [
+        0.66,
+        0.66,
+        0.66
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        -24,
+        6,
+        6
+      ],
+      "translation": [
+        1.2,
+        -0.6,
+        0
+      ],
+      "scale": [
+        0.66,
+        0.66,
+        0.66
+      ]
+    }
+  }
+}

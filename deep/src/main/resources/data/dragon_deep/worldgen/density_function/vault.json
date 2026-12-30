@@ -1,0 +1,54 @@
+{
+ "type": "minecraft:cache",
+ "input": {
+  "type": "minecraft:sub",
+  "left": {
+   "type": "minecraft:add",
+   "left": {
+    "type": "minecraft:add",
+    "left": 200.0,
+    "right": {
+     "type": "minecraft:mul",
+     "left": 18.0,
+     "right": {
+      "type": "minecraft:noise",
+      "noise": "dragon_deep:vault",
+      "xz_scale": 1.0,
+      "y_scale": 0.0
+     }
+    }
+   },
+   "right": {
+    "type": "minecraft:mul",
+    "left": "dragon_deep:city",
+    "right": -20.0
+   }
+  },
+  "right": {
+   "type": "minecraft:mul",
+   "left": {
+    "type": "minecraft:max",
+    "left": 0.0,
+    "right": {
+     "type": "minecraft:sub",
+     "left": {
+      "type": "minecraft:noise",
+      "noise": "dragon_deep:teeth",
+      "xz_scale": 1.0,
+      "y_scale": 0.0
+     },
+     "right": 0.16
+    }
+   },
+   "right": {
+    "type": "minecraft:add",
+    "left": 26.0,
+    "right": {
+     "type": "minecraft:mul",
+     "left": "dragon_deep:city",
+     "right": 92.0
+    }
+   }
+  }
+ }
+}

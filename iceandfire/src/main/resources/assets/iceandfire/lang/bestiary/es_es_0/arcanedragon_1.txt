@@ -1,0 +1,30 @@
+<image><drawings_arcanedragon.png 26 26 171 0 141 76 1>
+<text><96.2 104 0.945 6B5636 0.5 Medianoche>
+<image><drawings_arcanedragon.png 26 116 313 0 141 76 1>
+<text><96.2 194 0.945 6B5636 0.5 Luz estelar>
+<image><drawings_arcanedragon.png 219 34 0 92 141 76 1>
+<text><289.9 112 0.945 6B5636 0.5 Astral>
+<image><drawings_arcanedragon.png 219 124 142 92 141 76 1>
+<text><289.9 202 0.945 6B5636 0.5 Nebulosa>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+El color no cambia su fuerza. Los
+machos tienen las alas moteadas.

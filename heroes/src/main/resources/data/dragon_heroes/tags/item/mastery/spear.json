@@ -1,0 +1,30 @@
+{
+  "values": [
+    "#minecraft:spears",
+    "minecraft:trident",
+    {
+      "id": "#spartan_weaponry_unofficial:spears",
+      "required": false
+    },
+    {
+      "id": "#spartan_weaponry_unofficial:pikes",
+      "required": false
+    },
+    {
+      "id": "#spartan_weaponry_unofficial:halberds",
+      "required": false
+    },
+    {
+      "id": "#spartan_weaponry_unofficial:glaives",
+      "required": false
+    },
+    {
+      "id": "#spartan_weaponry_unofficial:lances",
+      "required": false
+    },
+    {
+      "id": "#spartan_weaponry_unofficial:javelins",
+      "required": false
+    }
+  ]
+}

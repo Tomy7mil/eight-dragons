@@ -1,0 +1,44 @@
+{
+  "values": [
+    {
+      "id": "olympus_wrath:satyr",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:hoplite",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:harpy",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:shade",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:empusa",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:automaton",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:spiderling",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:hel_draugr",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:einheri",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:odin_wolf",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  " M ",
+  "MGM",
+  "GMG"
+ ],
+ "key": {
+  "M": "iceandfire:dragonsteel_plant_ingot",
+  "G": "dragon_grimoires:plant_gem"
+ },
+ "result": {
+  "id": "dragon_arsenal:plant_dragonsteel_ward"
+ }
+}

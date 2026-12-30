@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "MGM",
+    "M M"
+  ],
+  "key": {
+    "M": "minecraft:gold_ingot",
+    "G": "minecraft:lantern"
+  },
+  "result": {
+    "id": "dragon_relics:miner_lamp"
+  }
+}

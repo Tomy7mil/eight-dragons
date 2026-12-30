@@ -1,0 +1,31 @@
+{
+  "parent": "olympus_wrath:cerberus",
+  "criteria": {
+    "beaten": {
+      "trigger": "olympus_wrath:defeated",
+      "conditions": {
+        "boss": "hades"
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "olympus_wrath:hades_trophy"
+    },
+    "title": {
+      "translate": "advancement.olympus_wrath.hades"
+    },
+    "description": {
+      "translate": "advancement.olympus_wrath.hades.desc"
+    },
+    "frame": "challenge"
+  },
+  "requirements": [
+    [
+      "beaten"
+    ]
+  ],
+  "rewards": {
+    "experience": 600
+  }
+}

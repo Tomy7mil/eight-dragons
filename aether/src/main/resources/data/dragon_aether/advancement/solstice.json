@@ -1,0 +1,23 @@
+{
+ "parent": "dragon_aether:skull",
+ "display": {
+  "icon": {
+   "id": "dragon_aether:solstice_star"
+  },
+  "title": {
+   "translate": "advancement.dragon_aether.solstice"
+  },
+  "description": {
+   "translate": "advancement.dragon_aether.solstice.desc"
+  },
+  "frame": "goal"
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "rewards": {
+  "experience": 300
+ }
+}

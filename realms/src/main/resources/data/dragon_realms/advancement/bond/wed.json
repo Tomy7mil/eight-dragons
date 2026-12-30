@@ -1,0 +1,27 @@
+{
+  "parent": "dragon_realms:bond/root",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "dragon_realms:wedding_ring"
+    },
+    "title": {
+      "translate": "advancement.dragon_realms.bond.wed"
+    },
+    "description": {
+      "translate": "advancement.dragon_realms.bond.wed.desc"
+    },
+    "show_toast": true,
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

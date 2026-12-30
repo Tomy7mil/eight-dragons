@@ -1,0 +1,27 @@
+{
+ "parent": "dragon_aether:root",
+ "display": {
+  "icon": {
+   "id": "dragon_aether:ice_blaze_rod"
+  },
+  "title": {
+   "translate": "advancement.dragon_aether.rod"
+  },
+  "description": {
+   "translate": "advancement.dragon_aether.rod.desc"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "has": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "dragon_aether:ice_blaze_rod"
+     }
+    ]
+   }
+  }
+ }
+}

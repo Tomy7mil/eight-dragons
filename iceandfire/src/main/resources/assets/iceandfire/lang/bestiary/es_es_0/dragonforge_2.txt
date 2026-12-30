@@ -1,0 +1,46 @@
+<recipe><iceandfire:chain 0 minecraft:air 0 minecraft:iron_chain 0 minecraft:air 0 minecraft:air 0 minecraft:iron_chain 0 minecraft:air 0 minecraft:air 0 minecraft:iron_chain 0 minecraft:air 0 4 10 1>
+
+
+
+
+
+
+
+
+Las cadenas permiten capturar
+dragones salvajes y más monstruos
+y atarlos a las paredes. Los
+dragones destruirán la mayoría de
+paredes, como las de roca, por lo
+que quien desee usar un dragón
+salvaje necesitará muros de hueso.
+<recipe><iceandfire:dragon_bone_wall 0 minecraft:air 0 minecraft:air 0 minecraft:air 0 iceandfire:dragonbone 0 iceandfire:dragonbone 0 iceandfire:dragonbone 0 iceandfire:dragonbone 0 iceandfire:dragonbone 0 iceandfire:dragonbone 0 25 145 0.75>
+
+
+
+
+
+
+Para energizar adecuadamente una
+forja, se debe colocar al dragón
+directamente frente a la apertura.
+Entonces el dragón empezará a
+lanzar su aliento, siempre que
+haya objetos válidos en la forja.
+
+La mayoría de objetos se echan a
+perder en la forja, pero el hierro y
+la sangre de dragón dan juntos un
+poderoso metal alquímico. La forja,
+la sangre y el dragón han de ser
+del mismo elemento.
+
+<item><minecraft:iron_ingot 0 176 118 0.625>
+<item><iceandfire:fire_dragon_blood,iceandfire:water_dragon_blood,iceandfire:wind_dragon_blood 0 208 118 0.625>
+<item><iceandfire:dragonsteel_fire_ingot,iceandfire:dragonsteel_water_ingot,iceandfire:dragonsteel_wind_ingot 0 272 118 0.625>
+<item><minecraft:iron_ingot 0 176 134 0.625>
+<item><iceandfire:ice_dragon_blood,iceandfire:plant_dragon_blood,iceandfire:arcane_dragon_blood 0 208 134 0.625>
+<item><iceandfire:dragonsteel_ice_ingot,iceandfire:dragonsteel_plant_ingot,iceandfire:dragonsteel_arcane_ingot 0 272 134 0.625>
+<item><minecraft:iron_ingot 0 176 150 0.625>
+<item><iceandfire:lightning_dragon_blood,iceandfire:earth_dragon_blood,iceandfire:lightning_dragon_blood 0 208 150 0.625>
+<item><iceandfire:dragonsteel_lightning_ingot,iceandfire:dragonsteel_earth_ingot,iceandfire:dragonsteel_lightning_ingot 0 272 150 0.625>

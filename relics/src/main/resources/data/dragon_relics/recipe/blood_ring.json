@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " G ",
+    "M M",
+    " M "
+  ],
+  "key": {
+    "M": "#c:bones/wither",
+    "G": "#iceandfire:dragon_bloods"
+  },
+  "result": {
+    "id": "dragon_relics:blood_ring"
+  }
+}

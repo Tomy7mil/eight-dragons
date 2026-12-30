@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:block/cross",
+ "textures": {
+  "cross": "dragon_deep:block/hush_bloom_shut"
+ }
+}

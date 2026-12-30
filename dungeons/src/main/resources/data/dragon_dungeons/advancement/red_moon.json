@@ -1,0 +1,28 @@
+{
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "minecraft:redstone"
+    },
+    "title": {
+      "translate": "advancement.dragon_dungeons.red_moon"
+    },
+    "description": {
+      "translate": "advancement.dragon_dungeons.red_moon.desc"
+    },
+    "frame": "goal"
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "dragon_dungeons:root",
+  "rewards": {
+    "experience": 200
+  }
+}

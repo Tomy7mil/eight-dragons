@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "tip=true,lit=true": {
+   "model": "dragon_deep:block/light_vine_tip"
+  },
+  "tip=true,lit=false": {
+   "model": "dragon_deep:block/light_vine_tip_shut"
+  },
+  "tip=false": {
+   "model": "dragon_deep:block/light_vine"
+  }
+ }
+}

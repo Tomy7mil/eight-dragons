@@ -1,0 +1,30 @@
+<image><drawings_plantdragon.png 41 26 171 0 110 77 1>
+<text><96.2 104 0.945 6B5636 0.5 Frondoso>
+<image><drawings_plantdragon.png 41 116 282 0 110 77 1>
+<text><96.2 194 0.945 6B5636 0.5 Florido>
+<image><drawings_plantdragon.png 235 34 393 0 110 77 1>
+<text><289.9 112 0.945 6B5636 0.5 Otoñal>
+<image><drawings_plantdragon.png 235 124 0 119 110 77 1>
+<text><289.9 202 0.945 6B5636 0.5 Fúngico>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+El color no cambia su fuerza. Los
+machos tienen las alas moteadas.

@@ -1,0 +1,37 @@
+{
+ "layers": {
+  "horse_body": [
+   {
+    "texture": "dragon_aether:aetherite"
+   }
+  ],
+  "humanoid": [
+   {
+    "texture": "dragon_aether:aetherite"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "dragon_aether:aetherite"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "dragon_aether:aetherite"
+   }
+  ],
+  "nautilus_body": [
+   {
+    "texture": "dragon_aether:aetherite"
+   }
+  ]
+ },
+ "trim_overrides": [
+  {
+   "palette": "dragon_aether:trim/aetherite_darker",
+   "when": {
+    "material": "dragon_aether:aetherite"
+   }
+  }
+ ]
+}

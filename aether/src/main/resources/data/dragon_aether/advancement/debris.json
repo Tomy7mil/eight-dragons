@@ -1,0 +1,27 @@
+{
+ "parent": "dragon_aether:root",
+ "display": {
+  "icon": {
+   "id": "dragon_aether:celestial_debris"
+  },
+  "title": {
+   "translate": "advancement.dragon_aether.debris"
+  },
+  "description": {
+   "translate": "advancement.dragon_aether.debris.desc"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "has": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "dragon_aether:celestial_debris"
+     }
+    ]
+   }
+  }
+ }
+}

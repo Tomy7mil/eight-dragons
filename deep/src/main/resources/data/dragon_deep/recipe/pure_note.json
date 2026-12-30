@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "sas",
+  "ada",
+  "sas"
+ ],
+ "key": {
+  "s": "dragon_deep:resonant_shard",
+  "a": "minecraft:amethyst_shard",
+  "d": "minecraft:diamond"
+ },
+ "result": {
+  "id": "dragon_deep:pure_note"
+ }
+}

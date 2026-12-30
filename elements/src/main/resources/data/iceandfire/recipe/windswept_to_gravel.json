@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "#iceandfire:windswept_blocks",
+    "#iceandfire:windswept_blocks",
+    "#iceandfire:windswept_blocks",
+    "#iceandfire:windswept_blocks",
+    "#iceandfire:windswept_blocks",
+    "#iceandfire:windswept_blocks",
+    "#iceandfire:windswept_blocks",
+    "#iceandfire:windswept_blocks",
+    "#iceandfire:windswept_blocks"
+  ],
+  "result": {
+    "id": "minecraft:gravel"
+  }
+}

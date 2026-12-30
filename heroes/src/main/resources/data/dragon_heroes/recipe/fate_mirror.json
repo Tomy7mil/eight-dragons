@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GGG",
+    "GCG",
+    " R "
+  ],
+  "key": {
+    "G": "minecraft:gold_ingot",
+    "C": "minecraft:glass_pane",
+    "R": "dragon_heroes:golden_rune_3"
+  },
+  "result": {
+    "id": "dragon_heroes:fate_mirror"
+  }
+}

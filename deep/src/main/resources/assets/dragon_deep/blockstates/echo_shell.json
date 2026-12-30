@@ -1,0 +1,52 @@
+{
+ "variants": {
+  "voice=0": {
+   "model": "dragon_deep:block/echo_shell",
+   "y": 0
+  },
+  "voice=1": {
+   "model": "dragon_deep:block/echo_shell",
+   "y": 90
+  },
+  "voice=2": {
+   "model": "dragon_deep:block/echo_shell",
+   "y": 180
+  },
+  "voice=3": {
+   "model": "dragon_deep:block/echo_shell",
+   "y": 270
+  },
+  "voice=4": {
+   "model": "dragon_deep:block/echo_shell",
+   "y": 0
+  },
+  "voice=5": {
+   "model": "dragon_deep:block/echo_shell",
+   "y": 90
+  },
+  "voice=6": {
+   "model": "dragon_deep:block/echo_shell",
+   "y": 180
+  },
+  "voice=7": {
+   "model": "dragon_deep:block/echo_shell",
+   "y": 270
+  },
+  "voice=8": {
+   "model": "dragon_deep:block/echo_shell",
+   "y": 0
+  },
+  "voice=9": {
+   "model": "dragon_deep:block/echo_shell",
+   "y": 90
+  },
+  "voice=10": {
+   "model": "dragon_deep:block/echo_shell",
+   "y": 180
+  },
+  "voice=11": {
+   "model": "dragon_deep:block/echo_shell",
+   "y": 270
+  }
+ }
+}

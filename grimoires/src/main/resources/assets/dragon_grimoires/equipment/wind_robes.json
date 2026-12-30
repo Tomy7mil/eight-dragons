@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "dragon_grimoires:wind_robes"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "dragon_grimoires:wind_robes"
+      }
+    ]
+  }
+}

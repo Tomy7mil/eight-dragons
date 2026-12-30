@@ -1,0 +1,949 @@
+{
+ "type": "dragon_heroes:treasure",
+ "pools": {
+  "ink": [
+   "dragon_grimoires:arcane_ink*1-3@8",
+   "dragon_grimoires:arcane_ink*3-5@2"
+  ],
+  "arcana": [
+   "dragon_grimoires:blank_scroll*1-3@9",
+   "dragon_grimoires:arcane_ink*1-2@7",
+   "minecraft:amethyst_shard*2-5@4",
+   "dragon_grimoires:arcane_gem@1",
+   "dragon_grimoires:apprentice_wand@2",
+   "dragon_grimoires:novice_grimoire@2",
+   "dragon_grimoires:leather_codex@2",
+   "dragon_grimoires:apprentice_hat@1",
+   "dragon_grimoires:apprentice_robe@1",
+   "dragon_grimoires:apprentice_boots@1",
+   "dragon_grimoires:fire_gem@1",
+   "dragon_grimoires:ice_gem@1",
+   "dragon_grimoires:lightning_gem@1",
+   "dragon_grimoires:water_gem@1",
+   "dragon_grimoires:plant_gem@1",
+   "dragon_grimoires:earth_gem@1",
+   "dragon_grimoires:wind_gem@1"
+  ],
+  "dust": [
+   "dragon_relics:relic_dust*1-3@8",
+   "dragon_relics:relic_dust*3-6@2"
+  ],
+  "shard": [
+   "dragon_dungeons:dungeon_shard*1-2@8",
+   "dragon_dungeons:dungeon_shard*3-4@2",
+   "dragon_dungeons:escape_rope*1-2@3",
+   "dragon_dungeons:dungeon_key@1"
+  ],
+  "arms": [
+   "spartan_weaponry_unofficial:iron_dagger@6",
+   "spartan_weaponry_unofficial:silver_dagger@3",
+   "spartan_weaponry_unofficial:bronze_dagger@3",
+   "spartan_weaponry_unofficial:golden_dagger@1",
+   "spartan_weaponry_unofficial:iron_longsword@6",
+   "spartan_weaponry_unofficial:silver_longsword@3",
+   "spartan_weaponry_unofficial:bronze_longsword@3",
+   "spartan_weaponry_unofficial:golden_longsword@1",
+   "spartan_weaponry_unofficial:iron_saber@6",
+   "spartan_weaponry_unofficial:silver_saber@3",
+   "spartan_weaponry_unofficial:bronze_saber@3",
+   "spartan_weaponry_unofficial:golden_saber@1",
+   "spartan_weaponry_unofficial:iron_rapier@6",
+   "spartan_weaponry_unofficial:silver_rapier@3",
+   "spartan_weaponry_unofficial:bronze_rapier@3",
+   "spartan_weaponry_unofficial:golden_rapier@1",
+   "spartan_weaponry_unofficial:iron_katana@6",
+   "spartan_weaponry_unofficial:silver_katana@3",
+   "spartan_weaponry_unofficial:bronze_katana@3",
+   "spartan_weaponry_unofficial:golden_katana@1",
+   "spartan_weaponry_unofficial:iron_spear@6",
+   "spartan_weaponry_unofficial:silver_spear@3",
+   "spartan_weaponry_unofficial:bronze_spear@3",
+   "spartan_weaponry_unofficial:golden_spear@1",
+   "spartan_weaponry_unofficial:iron_halberd@6",
+   "spartan_weaponry_unofficial:silver_halberd@3",
+   "spartan_weaponry_unofficial:bronze_halberd@3",
+   "spartan_weaponry_unofficial:golden_halberd@1",
+   "spartan_weaponry_unofficial:iron_battleaxe@6",
+   "spartan_weaponry_unofficial:silver_battleaxe@3",
+   "spartan_weaponry_unofficial:bronze_battleaxe@3",
+   "spartan_weaponry_unofficial:golden_battleaxe@1",
+   "spartan_weaponry_unofficial:iron_warhammer@6",
+   "spartan_weaponry_unofficial:silver_warhammer@3",
+   "spartan_weaponry_unofficial:bronze_warhammer@3",
+   "spartan_weaponry_unofficial:golden_warhammer@1",
+   "spartan_weaponry_unofficial:iron_flanged_mace@6",
+   "spartan_weaponry_unofficial:silver_flanged_mace@3",
+   "spartan_weaponry_unofficial:bronze_flanged_mace@3",
+   "spartan_weaponry_unofficial:golden_flanged_mace@1",
+   "spartan_weaponry_unofficial:iron_glaive@6",
+   "spartan_weaponry_unofficial:silver_glaive@3",
+   "spartan_weaponry_unofficial:bronze_glaive@3",
+   "spartan_weaponry_unofficial:golden_glaive@1",
+   "spartan_weaponry_unofficial:iron_quarterstaff@6",
+   "spartan_weaponry_unofficial:silver_quarterstaff@3",
+   "spartan_weaponry_unofficial:bronze_quarterstaff@3",
+   "spartan_weaponry_unofficial:golden_quarterstaff@1",
+   "spartan_weaponry_unofficial:longbow_iron_strengthened@10",
+   "spartan_weaponry_unofficial:javelin_iron*2-4@6",
+   "spartan_weaponry_unofficial:tomahawk_iron*2-4@5",
+   "spartan_weaponry_unofficial:throwing_knife_iron*3-6@5",
+   "iceandfire:silver_sword@8",
+   "minecraft:shield@14"
+  ],
+  "fine_arms": [
+   "spartan_weaponry_unofficial:diamond_dagger@4",
+   "spartan_weaponry_unofficial:diamond_longsword@4",
+   "spartan_weaponry_unofficial:diamond_saber@4",
+   "spartan_weaponry_unofficial:diamond_rapier@4",
+   "spartan_weaponry_unofficial:diamond_katana@4",
+   "spartan_weaponry_unofficial:diamond_spear@4",
+   "spartan_weaponry_unofficial:diamond_halberd@4",
+   "spartan_weaponry_unofficial:diamond_battleaxe@4",
+   "spartan_weaponry_unofficial:diamond_warhammer@4",
+   "spartan_weaponry_unofficial:diamond_flanged_mace@4",
+   "spartan_weaponry_unofficial:diamond_glaive@4",
+   "spartan_weaponry_unofficial:diamond_quarterstaff@4",
+   "spartanfire:dragon_bone_dagger@2",
+   "spartanfire:dragon_bone_longsword@2",
+   "spartanfire:dragon_bone_saber@2",
+   "spartanfire:dragon_bone_rapier@2",
+   "spartanfire:dragon_bone_katana@2",
+   "spartanfire:dragon_bone_spear@2",
+   "spartanfire:dragon_bone_halberd@2",
+   "spartanfire:dragon_bone_battleaxe@2",
+   "spartanfire:dragon_bone_warhammer@2",
+   "spartanfire:dragon_bone_flanged_mace@2",
+   "spartanfire:dragon_bone_glaive@2",
+   "spartanfire:dragon_bone_quarterstaff@2",
+   "spartan_weaponry_unofficial:longbow_diamond_strengthened@6",
+   "spartan_weaponry_unofficial:javelin_diamond*2-4@4",
+   "iceandfire:dragonbone_sword@3",
+   "iceandfire:dragonbone_bow@3"
+  ],
+  "dragon": [
+   "iceandfire:dragonbone*1-3@9",
+   "iceandfire:silver_ingot*2-5@9",
+   "iceandfire:manuscript*1-3@7",
+   "iceandfire:sapphire_gem*1-2@5",
+   "iceandfire:pixie_dust*1-3@4",
+   "iceandfire:dragon_meal*1-2@4",
+   "iceandfire:dragonbone_arrow*3-8@5",
+   "iceandfire:bestiary@1",
+   "iceandfire:ambrosia@1",
+   "iceandfire:dragon_seeker@1"
+  ],
+  "myth": [
+   "olympus_wrath:obol*1-4@9",
+   "olympus_wrath:tablet_fragment@5",
+   "olympus_wrath:bronze_shard*1-2@5",
+   "olympus_wrath:nectar@1",
+   "olympus_wrath:ariadne_thread@1"
+  ],
+  "faith": [
+   "minecraft:candle*2-5@8",
+   "dragon_realms:holy_water*1-2@3",
+   "dragon_realms:rosary@2",
+   "dragon_realms:inverted_pendant@2",
+   "dragon_realms:old_talisman@3"
+  ],
+  "travel": [
+   "minecraft:bread*2-5@8",
+   "minecraft:torch*6-16@6",
+   "minecraft:arrow*8-20@6",
+   "dragon_dungeons:escape_rope@4",
+   "minecraft:ender_pearl*1-2@3",
+   "minecraft:map@3",
+   "minecraft:compass@2",
+   "minecraft:spyglass@1",
+   "dragon_realms:mug@3",
+   "dragon_packs:satchel@1",
+   "dragon_dungeons:dungeon_seeker@1",
+   "minecraft:golden_apple@1"
+  ],
+  "pack_parts": [
+   "dragon_packs:magnet@2",
+   "dragon_packs:collector@2",
+   "dragon_packs:feeder@2",
+   "dragon_packs:potion_belt@2",
+   "dragon_packs:torch_keeper@2",
+   "dragon_packs:workbench@2",
+   "dragon_packs:fire_lining@2",
+   "dragon_packs:soul_charm@1"
+  ],
+  "guard_arms": [
+   "dragon_realms:holy_guard_sword@1",
+   "dragon_realms:holy_guard_axe@1",
+   "dragon_realms:holy_guard_spear@1",
+   "dragon_realms:holy_guard_halberd@1",
+   "dragon_realms:black_guard_sword@1",
+   "dragon_realms:black_guard_axe@1",
+   "dragon_realms:black_guard_spear@1",
+   "dragon_realms:black_guard_halberd@1",
+   "dragon_realms:old_guard_sword@1",
+   "dragon_realms:old_guard_axe@1",
+   "dragon_realms:old_guard_spear@1",
+   "dragon_realms:old_guard_halberd@1"
+  ],
+  "map": [
+   "dragon_dungeons:treasure_map_1@6",
+   "dragon_dungeons:treasure_map_2@3",
+   "dragon_dungeons:treasure_map_3@1"
+  ],
+  "curio": [
+   "dragon_relics:relic_dust*2-4@6",
+   "minecraft:clock@2",
+   "minecraft:name_tag@3",
+   "minecraft:saddle@3",
+   "minecraft:experience_bottle*2-6@5",
+   "dragon_realms:cursed_doll@1",
+   "iceandfire:pixie_jar_empty*1-2@2",
+   "iceandfire:siren_tear@1",
+   "olympus_wrath:harpy_feather*1-2@3",
+   "minecraft:goat_horn@1"
+  ]
+ },
+ "places": [
+  {
+   "text": "stronghold_library",
+   "pools": {
+    "ink": 1.8,
+    "arcana": 1.2,
+    "dust": 0.4,
+    "curio": 0.3
+   }
+  },
+  {
+   "text": "village_scribe",
+   "pools": {
+    "ink": 1.3,
+    "arcana": 0.7
+   }
+  },
+  {
+   "text": "village_cartographer",
+   "pools": {
+    "ink": 0.7,
+    "arcana": 0.25,
+    "travel": 0.3,
+    "map": 0.45
+   }
+  },
+  {
+   "text": "shop_mage",
+   "pools": {
+    "ink": 1.2,
+    "arcana": 0.8,
+    "dust": 0.4
+   }
+  },
+  {
+   "text": "library",
+   "pools": {
+    "ink": 1.8,
+    "arcana": 1,
+    "dust": 0.3
+   }
+  },
+  {
+   "text": "school",
+   "pools": {
+    "ink": 1,
+    "arcana": 0.4
+   }
+  },
+  {
+   "text": "mage_tower",
+   "pools": {
+    "ink": 0.6,
+    "dust": 0.5,
+    "curio": 0.4,
+    "dragon": 0.3
+   }
+  },
+  {
+   "text": "dragon_dungeons:chests/conquest",
+   "pools": {
+    "ink": 1.6,
+    "dust": 2,
+    "fine_arms": 0.8,
+    "myth": 0.7,
+    "pack_parts": 0.4,
+    "map": 0.5
+   }
+  },
+  {
+   "text": "dragon_dungeons:chests/champion",
+   "pools": {
+    "ink": 1,
+    "dust": 1.3,
+    "fine_arms": 0.35,
+    "pack_parts": 0.15,
+    "map": 0.12
+   }
+  },
+  {
+   "text": "dragon_dungeons:chests/tier_6",
+   "pools": {
+    "ink": 1,
+    "dust": 1,
+    "fine_arms": 0.3,
+    "myth": 0.3
+   }
+  },
+  {
+   "text": "dragon_dungeons:chests/tier_5",
+   "pools": {
+    "ink": 0.9,
+    "dust": 0.8,
+    "fine_arms": 0.2,
+    "myth": 0.25
+   }
+  },
+  {
+   "text": "dragon_dungeons:chests/tier_4",
+   "pools": {
+    "ink": 0.8,
+    "dust": 0.7,
+    "arms": 0.25,
+    "fine_arms": 0.08
+   }
+  },
+  {
+   "text": "dragon_dungeons:chests/tier_",
+   "pools": {
+    "ink": 0.7,
+    "dust": 0.5,
+    "arms": 0.3
+   }
+  },
+  {
+   "text": "dragon_dungeons:chests/",
+   "pools": {
+    "ink": 0.45,
+    "arcana": 0.2,
+    "dust": 0.35,
+    "shard": 0.35,
+    "arms": 0.15,
+    "travel": 0.4
+   }
+  },
+  {
+   "text": "dragon_female_cave",
+   "pools": {
+    "ink": 0.6,
+    "dust": 1,
+    "dragon": 0.8,
+    "fine_arms": 0.3,
+    "myth": 0.2
+   }
+  },
+  {
+   "text": "dragon_male_cave",
+   "pools": {
+    "ink": 0.6,
+    "dust": 0.9,
+    "dragon": 0.7,
+    "fine_arms": 0.2,
+    "myth": 0.15
+   }
+  },
+  {
+   "text": "dragon_roost",
+   "pools": {
+    "ink": 0.4,
+    "dust": 0.5,
+    "arms": 0.35,
+    "dragon": 0.4
+   }
+  },
+  {
+   "text": "mausoleum",
+   "pools": {
+    "ink": 0.6,
+    "dust": 0.8,
+    "fine_arms": 0.2,
+    "shard": 0.3
+   }
+  },
+  {
+   "text": "graveyard",
+   "pools": {
+    "ink": 0.45,
+    "dust": 0.4,
+    "arms": 0.25,
+    "shard": 0.25,
+    "faith": 0.4,
+    "map": 0.1
+   }
+  },
+  {
+   "text": "cyclops_cave",
+   "pools": {
+    "ink": 0.35,
+    "dust": 0.6,
+    "myth": 0.6,
+    "arms": 0.3
+   }
+  },
+  {
+   "text": "hydra_cave",
+   "pools": {
+    "ink": 0.4,
+    "dust": 0.7,
+    "myth": 0.4,
+    "arms": 0.3
+   }
+  },
+  {
+   "text": "olympus_wrath:chests/north_gods",
+   "pools": {
+    "ink": 1,
+    "dust": 1.5,
+    "fine_arms": 0.6,
+    "arcana": 0.5
+   }
+  },
+  {
+   "text": "olympus_wrath:chests/gods",
+   "pools": {
+    "ink": 1,
+    "dust": 1.5,
+    "fine_arms": 0.6,
+    "arcana": 0.5
+   }
+  },
+  {
+   "text": "olympus_wrath:chests/",
+   "pools": {
+    "ink": 0.6,
+    "dust": 0.8,
+    "arms": 0.3,
+    "arcana": 0.25,
+    "shard": 0.2
+   }
+  },
+  {
+   "text": "dragon_realms:chests/vault",
+   "pools": {
+    "ink": 0.8,
+    "dust": 1.2,
+    "fine_arms": 0.5,
+    "dragon": 0.5,
+    "myth": 0.5,
+    "pack_parts": 0.3,
+    "map": 0.35
+   }
+  },
+  {
+   "text": "dragon_realms:chests/barracks",
+   "pools": {
+    "arms": 1,
+    "travel": 0.6,
+    "ink": 0.05,
+    "guard_arms": 0.8
+   }
+  },
+  {
+   "text": "dragon_realms:chests/smugglers",
+   "pools": {
+    "ink": 0.6,
+    "dust": 0.6,
+    "arms": 0.4,
+    "curio": 0.6,
+    "shard": 0.3,
+    "pack_parts": 0.15,
+    "map": 0.35
+   }
+  },
+  {
+   "text": "dragon_realms:chests/thieves",
+   "pools": {
+    "ink": 0.6,
+    "dust": 0.8,
+    "arms": 0.5,
+    "curio": 0.8,
+    "pack_parts": 0.3,
+    "map": 0.4
+   }
+  },
+  {
+   "text": "dragon_realms:chests/crypt",
+   "pools": {
+    "ink": 0.6,
+    "dust": 1,
+    "arms": 0.4,
+    "fine_arms": 0.2,
+    "shard": 0.4,
+    "faith": 0.5,
+    "dragon": 0.4,
+    "curio": 0.4,
+    "map": 0.25
+   }
+  },
+  {
+   "text": "dragon_realms:chests/ruins",
+   "pools": {
+    "ink": 0.8,
+    "dust": 0.9,
+    "arms": 0.4,
+    "fine_arms": 0.15,
+    "arcana": 0.4,
+    "curio": 0.6,
+    "dragon": 0.4,
+    "map": 0.35
+   }
+  },
+  {
+   "text": "dragon_realms:chests/shrine",
+   "pools": {
+    "faith": 0.6,
+    "ink": 0.15,
+    "dust": 0.15
+   }
+  },
+  {
+   "text": "dragon_realms:chests/chapel",
+   "pools": {
+    "faith": 0.8,
+    "ink": 0.4,
+    "dust": 0.4,
+    "arcana": 0.15,
+    "map": 0.1
+   }
+  },
+  {
+   "text": "dragon_realms:chests/watchtower",
+   "pools": {
+    "arms": 0.8,
+    "travel": 0.7,
+    "ink": 0.2,
+    "dust": 0.25,
+    "map": 0.15
+   }
+  },
+  {
+   "text": "dragon_realms:chests/bandits",
+   "pools": {
+    "arms": 0.7,
+    "travel": 0.6,
+    "curio": 0.5,
+    "dust": 0.5,
+    "ink": 0.25,
+    "shard": 0.15,
+    "map": 0.35
+   }
+  },
+  {
+   "text": "dragon_realms:chests/toll",
+   "pools": {
+    "travel": 0.7,
+    "curio": 0.3,
+    "dust": 0.25,
+    "ink": 0.2,
+    "arms": 0.25,
+    "map": 0.1
+   }
+  },
+  {
+   "text": "dragon_realms:chests/royal",
+   "pools": {
+    "ink": 0.8,
+    "dust": 1.5,
+    "fine_arms": 0.6,
+    "dragon": 0.7,
+    "myth": 0.6,
+    "pack_parts": 0.3,
+    "curio": 0.5,
+    "map": 0.35
+   }
+  },
+  {
+   "text": "dragon_realms:chests/shop_smith",
+   "pools": {
+    "arms": 0.8
+   }
+  },
+  {
+   "text": "dragon_realms:chests/shop_",
+   "pools": {
+    "ink": 0.08
+   }
+  },
+  {
+   "text": "dragon_realms:chests/temple",
+   "pools": {
+    "ink": 0.7,
+    "faith": 0.8,
+    "arcana": 0.15,
+    "dust": 0.3
+   }
+  },
+  {
+   "text": "dragon_realms:chests/rich_house",
+   "pools": {
+    "ink": 0.45,
+    "dust": 0.4,
+    "curio": 0.5,
+    "arms": 0.15,
+    "dragon": 0.25,
+    "map": 0.12
+   }
+  },
+  {
+   "text": "dragon_realms:chests/tavern",
+   "pools": {
+    "travel": 0.7,
+    "curio": 0.15,
+    "ink": 0.1,
+    "map": 0.12
+   }
+  },
+  {
+   "text": "dragon_realms:chests/grave",
+   "pools": {
+    "dust": 0.4,
+    "faith": 0.4,
+    "ink": 0.15,
+    "shard": 0.15
+   }
+  },
+  {
+   "text": "dragon_realms:chests/house_food",
+   "pools": {
+    "travel": 0.15
+   }
+  },
+  {
+   "text": "dragon_realms:chests/house",
+   "pools": {
+    "ink": 0.18,
+    "travel": 0.3,
+    "curio": 0.12,
+    "faith": 0.15,
+    "map": 0.03
+   }
+  },
+  {
+   "text": "dragon_realms:chests/",
+   "pools": {
+    "ink": 0.4,
+    "travel": 0.4,
+    "dust": 0.3,
+    "arms": 0.2,
+    "curio": 0.2
+   }
+  },
+  {
+   "text": "minecraft:chests/spawn_bonus_chest",
+   "pools": {
+    "ink": 1,
+    "travel": 1
+   }
+  },
+  {
+   "text": "minecraft:chests/village/village_temple",
+   "pools": {
+    "ink": 0.6,
+    "faith": 0.6
+   }
+  },
+  {
+   "text": "minecraft:chests/village/village_weaponsmith",
+   "pools": {
+    "arms": 0.8
+   }
+  },
+  {
+   "text": "minecraft:chests/village/village_armorer",
+   "pools": {
+    "arms": 0.35
+   }
+  },
+  {
+   "text": "minecraft:chests/village/village_toolsmith",
+   "pools": {
+    "arms": 0.25,
+    "ink": 0.05
+   }
+  },
+  {
+   "text": "minecraft:chests/village/",
+   "pools": {
+    "ink": 0.2,
+    "travel": 0.25,
+    "curio": 0.08
+   }
+  },
+  {
+   "text": "minecraft:chests/simple_dungeon",
+   "pools": {
+    "ink": 0.7,
+    "dust": 0.4,
+    "arms": 0.35,
+    "shard": 0.35,
+    "dragon": 0.25,
+    "map": 0.12
+   }
+  },
+  {
+   "text": "minecraft:chests/abandoned_mineshaft",
+   "pools": {
+    "ink": 0.5,
+    "dust": 0.3,
+    "shard": 0.25,
+    "dragon": 0.25,
+    "travel": 0.3,
+    "map": 0.1
+   }
+  },
+  {
+   "text": "minecraft:chests/pillager_outpost",
+   "pools": {
+    "ink": 0.4,
+    "arms": 0.7,
+    "travel": 0.4,
+    "dust": 0.25,
+    "map": 0.15
+   }
+  },
+  {
+   "text": "minecraft:chests/igloo",
+   "pools": {
+    "ink": 0.5,
+    "travel": 0.4
+   }
+  },
+  {
+   "text": "minecraft:chests/abandoned_camp",
+   "pools": {
+    "ink": 0.4,
+    "travel": 0.7,
+    "arms": 0.25,
+    "map": 0.2
+   }
+  },
+  {
+   "text": "minecraft:chests/shipwreck_treasure",
+   "pools": {
+    "ink": 0.4,
+    "myth": 0.6,
+    "dust": 0.4,
+    "curio": 0.3,
+    "map": 0.3
+   }
+  },
+  {
+   "text": "minecraft:chests/shipwreck",
+   "pools": {
+    "ink": 0.45,
+    "travel": 0.5,
+    "myth": 0.2,
+    "map": 0.3
+   }
+  },
+  {
+   "text": "minecraft:chests/underwater_ruin",
+   "pools": {
+    "ink": 0.4,
+    "myth": 0.55,
+    "dust": 0.3,
+    "map": 0.2
+   }
+  },
+  {
+   "text": "minecraft:chests/buried_treasure",
+   "pools": {
+    "ink": 0.5,
+    "myth": 0.8,
+    "dust": 0.8,
+    "fine_arms": 0.15,
+    "dragon": 0.4
+   }
+  },
+  {
+   "text": "minecraft:chests/ruined_portal",
+   "pools": {
+    "ink": 0.35,
+    "arms": 0.25,
+    "dust": 0.3
+   }
+  },
+  {
+   "text": "minecraft:chests/desert_pyramid",
+   "pools": {
+    "ink": 0.6,
+    "myth": 0.6,
+    "dust": 0.6,
+    "dragon": 0.3,
+    "shard": 0.25,
+    "map": 0.15
+   }
+  },
+  {
+   "text": "minecraft:chests/jungle_temple",
+   "pools": {
+    "ink": 0.6,
+    "myth": 0.6,
+    "dust": 0.6,
+    "dragon": 0.3,
+    "shard": 0.25,
+    "map": 0.15
+   }
+  },
+  {
+   "text": "minecraft:chests/stronghold",
+   "pools": {
+    "ink": 0.6,
+    "dust": 0.6,
+    "arms": 0.3,
+    "shard": 0.4
+   }
+  },
+  {
+   "text": "minecraft:chests/nether_bridge",
+   "pools": {
+    "ink": 0.5,
+    "arms": 0.4,
+    "dust": 0.6,
+    "myth": 0.25
+   }
+  },
+  {
+   "text": "minecraft:chests/bastion_treasure",
+   "pools": {
+    "ink": 0.6,
+    "fine_arms": 0.4,
+    "dust": 1,
+    "dragon": 0.4
+   }
+  },
+  {
+   "text": "minecraft:chests/bastion",
+   "pools": {
+    "ink": 0.35,
+    "arms": 0.5,
+    "dust": 0.5
+   }
+  },
+  {
+   "text": "minecraft:chests/ancient_city",
+   "pools": {
+    "ink": 1,
+    "dust": 1,
+    "fine_arms": 0.3,
+    "shard": 0.5,
+    "arcana": 0.5
+   }
+  },
+  {
+   "text": "minecraft:chests/woodland_mansion",
+   "pools": {
+    "ink": 0.9,
+    "dust": 0.8,
+    "fine_arms": 0.25,
+    "arcana": 0.5,
+    "dragon": 0.4,
+    "map": 0.2
+   }
+  },
+  {
+   "text": "minecraft:chests/end_city",
+   "pools": {
+    "ink": 0.8,
+    "dust": 1.2,
+    "fine_arms": 0.5,
+    "dragon": 0.6
+   }
+  },
+  {
+   "text": "minecraft:chests/trial_chambers/reward_ominous",
+   "pools": {
+    "ink": 0.7,
+    "dust": 1,
+    "fine_arms": 0.3
+   }
+  },
+  {
+   "text": "minecraft:chests/trial_chambers",
+   "pools": {
+    "ink": 0.35,
+    "dust": 0.4,
+    "arms": 0.25,
+    "shard": 0.2
+   }
+  },
+  {
+   "text": ":chests/",
+   "pools": {
+    "ink": 0.35,
+    "dust": 0.25,
+    "travel": 0.2,
+    "arms": 0.12,
+    "shard": 0.1
+   }
+  },
+  {
+   "text": ":chest/",
+   "pools": {
+    "ink": 0.35,
+    "dust": 0.25,
+    "travel": 0.2,
+    "arms": 0.12,
+    "shard": 0.1
+   }
+  },
+  {
+   "text": "minecraft:entities/witch",
+   "pools": {
+    "ink": 0.35
+   }
+  },
+  {
+   "text": "minecraft:entities/evoker",
+   "pools": {
+    "ink": 0.7,
+    "arcana": 0.3
+   }
+  },
+  {
+   "text": "minecraft:entities/illusioner",
+   "pools": {
+    "ink": 0.7,
+    "arcana": 0.3
+   }
+  },
+  {
+   "text": "dragon_dungeons:entities/rogue_mage",
+   "pools": {
+    "ink": 0.35,
+    "arcana": 0.12
+   }
+  },
+  {
+   "text": "dragon_dungeons:entities/necromancer",
+   "pools": {
+    "ink": 0.3,
+    "arcana": 0.08
+   }
+  },
+  {
+   "text": "dragon_dungeons:entities/root_shaman",
+   "pools": {
+    "ink": 0.2
+   }
+  },
+  {
+   "text": "iceandfire:entities/dread_lich",
+   "pools": {
+    "ink": 0.5,
+    "arcana": 0.2
+   }
+  },
+  {
+   "text": "minecraft:entities/glow_squid",
+   "pools": {
+    "ink": 0.12
+   }
+  }
+ ]
+}

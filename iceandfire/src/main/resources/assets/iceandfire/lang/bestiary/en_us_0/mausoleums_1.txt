@@ -1,0 +1,22 @@
+<item><iceandfire:dragonforge_fire_brick 0 11 21 0.625>
+<text><39.2 32 0.945 A0301C 0 §lFire>
+<text><14.2 50 0.945 303030 0 A black mountain that smokes, in>
+<text><14.2 59.45 0.945 303030 0 deserts and plains. Forge imps,>
+<text><14.2 68.9 0.945 303030 0 empusas, magma cubes and slag>
+<text><14.2 78.35 0.945 303030 0 golems.>
+<item><iceandfire:dragonforge_ice_brick 0 11 94 0.625>
+<text><39.2 124 0.945 2A7396 0 §lIce>
+<text><14.2 142 0.945 303030 0 The oldest, under the snow of the>
+<text><14.2 151.45 0.945 303030 0 frozen lands. The Dread guard it.>
+<item><iceandfire:dragonforge_lightning_brick 0 166 14 0.625>
+<text><232.9 24 0.945 6A3FB0 0 §lLightning>
+<text><207.9 42 0.945 303030 0 A dome of green copper among>
+<text><207.9 51.45 0.945 303030 0 eight obelisks, in savannas,>
+<text><207.9 60.9 0.945 303030 0 sunflowers and swamps. Bone>
+<text><207.9 70.35 0.945 303030 0 guards, watchers and automatons.>
+<item><iceandfire:dragonforge_water_brick 0 166 88 0.625>
+<text><232.9 116 0.945 1F55A8 0 §lWater>
+<text><207.9 134 0.945 303030 0 A well in the sea, under a ring of>
+<text><207.9 143.45 0.945 303030 0 arches. One climbs down the wall,>
+<text><207.9 152.9 0.945 303030 0 by a waterfall. Drowned and>
+<text><207.9 162.35 0.945 303030 0 abyssal guards.>

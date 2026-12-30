@@ -1,0 +1,18 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 70447929,
+    "spacing": 24,
+    "separation": 9
+  },
+  "structures": [
+    {
+      "structure": "olympus_wrath:underworld_gate",
+      "weight": 3
+    },
+    {
+      "structure": "olympus_wrath:palace_of_hades",
+      "weight": 3
+    }
+  ]
+}

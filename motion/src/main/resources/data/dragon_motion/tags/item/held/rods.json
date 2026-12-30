@@ -1,0 +1,36 @@
+{
+  "values": [
+    "minecraft:stick",
+    "minecraft:bone",
+    "minecraft:blaze_rod",
+    "minecraft:breeze_rod",
+    {
+      "id": "iceandfire:dragonbone",
+      "required": false
+    },
+    {
+      "id": "iceandfire:witherbone",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragon_stick",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragon_seeker",
+      "required": false
+    },
+    {
+      "id": "iceandfire:epic_dragon_seeker",
+      "required": false
+    },
+    {
+      "id": "iceandfire:legendary_dragon_seeker",
+      "required": false
+    },
+    {
+      "id": "iceandfire:godly_dragon_seeker",
+      "required": false
+    }
+  ]
+}

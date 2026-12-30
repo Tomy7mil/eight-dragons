@@ -1,0 +1,16 @@
+{
+ "variants": {
+  "axis=x": {
+   "model": "dragon_aether:block/stripped_dusk_hyphae",
+   "x": 90,
+   "y": 90
+  },
+  "axis=y": {
+   "model": "dragon_aether:block/stripped_dusk_hyphae"
+  },
+  "axis=z": {
+   "model": "dragon_aether:block/stripped_dusk_hyphae",
+   "x": 90
+  }
+ }
+}

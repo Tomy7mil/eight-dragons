@@ -1,0 +1,28 @@
+{
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "dragon_realms:crusader_seal"
+    },
+    "title": {
+      "translate": "advancement.dragon_realms.faith.rank_three"
+    },
+    "description": {
+      "translate": "advancement.dragon_realms.faith.rank_three.desc"
+    },
+    "frame": "goal"
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "dragon_realms:faith/root",
+  "rewards": {
+    "experience": 150
+  }
+}

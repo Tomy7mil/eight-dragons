@@ -1,0 +1,57 @@
+<item><iceandfire:dragonscales_terracotta,iceandfire:dragonscales_granite,iceandfire:dragonscales_geode,iceandfire:dragonscales_malachite 0 208 16 0.5>
+<item><iceandfire:dragonbone 0 226 16 0.5>
+<item><iceandfire:earth_dragon_blood 0 244 16 0.5>
+<item><iceandfire:earth_dragon_heart 0 262 16 0.5>
+<item><iceandfire:earth_dragon_flesh 0 280 16 0.5>
+<item><iceandfire:dragon_skull_earth 0 298 16 0.5>
+<item><iceandfire:stone_lily 0 316 16 0.5>
+<item><iceandfire:earth_stew 0 334 16 0.5>
+<item><iceandfire:summoning_crystal_earth 0 352 16 0.5>
+<item><iceandfire:armor_terracotta_helmet,iceandfire:armor_granite_helmet,iceandfire:armor_geode_helmet,iceandfire:armor_malachite_helmet 0 208 35 0.5>
+<item><iceandfire:armor_terracotta_chestplate,iceandfire:armor_granite_chestplate,iceandfire:armor_geode_chestplate,iceandfire:armor_malachite_chestplate 0 226 35 0.5>
+<item><iceandfire:armor_terracotta_leggings,iceandfire:armor_granite_leggings,iceandfire:armor_geode_leggings,iceandfire:armor_malachite_leggings 0 244 35 0.5>
+<item><iceandfire:armor_terracotta_boots,iceandfire:armor_granite_boots,iceandfire:armor_geode_boots,iceandfire:armor_malachite_boots 0 262 35 0.5>
+<item><iceandfire:dragonbone_sword_earth 0 280 35 0.5>
+<item><iceandfire:dragonsteel_earth_ingot 0 298 35 0.5>
+<item><iceandfire:dragonsteel_earth_sword 0 316 35 0.5>
+<item><iceandfire:dragonforge_earth_core 0 334 35 0.5>
+<item><iceandfire:dragonforge_earth_brick 0 352 35 0.5>
+§lLo que queda.§r Un cuerpo da
+escamas, huesos, carne, un
+corazón y el cráneo, con la mano
+vacía. La sangre se saca con
+frascos, antes de llegar al
+corazón.
+
+Su carne te hace duro como una
+piedra, y casi igual de lento.
+
+§lCon su sangre,§r las armas de
+hueso agrietan la armadura y
+sacuden el suelo.
+
+Su lirio, el de piedra, crece en
+tierras baldías y cumbres
+rocosas.
+
+
+
+
+
+
+
+
+§lCuatro piezas§r de su armadura
+dan un 25 % más de daño con su
+elemento, la mitad del que recibes
+de él, y además: picas más rápido,
+las caídas hacen la mitad y nada
+agrieta tu armadura.
+
+§lSu forja§r pide ladrillos de sus
+escamas y su propio aliento. Con
+hierro y su sangre da acero
+dracónico.
+
+§lSu mausoleo§r es un foso con un
+edificio dentro.

@@ -1,0 +1,26 @@
+{
+  "parent": "iceandfire:iceandfire/root",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "dragon_realms:candelabra"
+    },
+    "title": {
+      "translate": "advancement.dragon_realms.faith.root"
+    },
+    "description": {
+      "translate": "advancement.dragon_realms.faith.root.desc"
+    },
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

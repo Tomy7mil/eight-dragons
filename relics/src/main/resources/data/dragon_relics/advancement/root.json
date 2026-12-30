@@ -1,0 +1,135 @@
+{
+  "parent": "iceandfire:iceandfire/root",
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "dragon_relics:fire_ring",
+              "dragon_relics:fire_bracelet",
+              "dragon_relics:fire_necklace",
+              "dragon_relics:fire_belt",
+              "dragon_relics:ice_ring",
+              "dragon_relics:ice_bracelet",
+              "dragon_relics:ice_necklace",
+              "dragon_relics:ice_belt",
+              "dragon_relics:lightning_ring",
+              "dragon_relics:lightning_bracelet",
+              "dragon_relics:lightning_necklace",
+              "dragon_relics:lightning_belt",
+              "dragon_relics:water_ring",
+              "dragon_relics:water_bracelet",
+              "dragon_relics:water_necklace",
+              "dragon_relics:water_belt",
+              "dragon_relics:plant_ring",
+              "dragon_relics:plant_bracelet",
+              "dragon_relics:plant_necklace",
+              "dragon_relics:plant_belt",
+              "dragon_relics:earth_ring",
+              "dragon_relics:earth_bracelet",
+              "dragon_relics:earth_necklace",
+              "dragon_relics:earth_belt",
+              "dragon_relics:wind_ring",
+              "dragon_relics:wind_bracelet",
+              "dragon_relics:wind_necklace",
+              "dragon_relics:wind_belt",
+              "dragon_relics:blood_ring",
+              "dragon_relics:magnet_ring",
+              "dragon_relics:greed_ring",
+              "dragon_relics:mana_ring",
+              "dragon_relics:echo_ring",
+              "dragon_relics:twin_seal",
+              "dragon_relics:titan_seal",
+              "dragon_relics:hawk_ring",
+              "dragon_relics:shadow_ring",
+              "dragon_relics:rider_ring",
+              "dragon_relics:void_ring",
+              "dragon_relics:fang_necklace",
+              "dragon_relics:phoenix_amulet",
+              "dragon_relics:hydra_necklace",
+              "dragon_relics:gorgon_medallion",
+              "dragon_relics:siren_tear",
+              "dragon_relics:treasure_necklace",
+              "dragon_relics:soul_gem",
+              "dragon_relics:mana_pendant",
+              "dragon_relics:thorn_bracelet",
+              "dragon_relics:berserk_bracelet",
+              "dragon_relics:archer_bracelet",
+              "dragon_relics:smith_bracelet",
+              "dragon_relics:hook_bracelet",
+              "dragon_relics:rune_bracelet",
+              "dragon_relics:alchemist_belt",
+              "dragon_relics:giant_belt",
+              "dragon_relics:tool_belt",
+              "dragon_relics:serpent_belt",
+              "dragon_relics:feast_belt",
+              "dragon_relics:dragon_heart",
+              "dragon_relics:soul_lantern",
+              "dragon_relics:pixie_lamp",
+              "dragon_relics:dragon_eye",
+              "dragon_relics:dragon_whistle",
+              "dragon_relics:hourglass",
+              "dragon_relics:lucky_die",
+              "dragon_relics:mirror_charm",
+              "dragon_relics:blood_vial",
+              "dragon_relics:amphithere_cape",
+              "dragon_relics:hippogryph_cape",
+              "dragon_relics:shadow_cape",
+              "dragon_relics:dragon_mantle",
+              "dragon_relics:spider_cape",
+              "dragon_relics:troll_cape",
+              "dragon_relics:stymphalian_cape",
+              "dragon_relics:dragon_crown",
+              "dragon_relics:arcane_circlet",
+              "dragon_relics:miner_lamp",
+              "dragon_relics:dread_crown",
+              "dragon_relics:laurel_crown",
+              "dragon_relics:ram_horns",
+              "dragon_relics:cyclops_eye",
+              "dragon_relics:forge_gloves",
+              "dragon_relics:thief_gloves",
+              "dragon_relics:duelist_gloves",
+              "dragon_relics:rain_gloves",
+              "dragon_relics:gardener_gloves",
+              "dragon_relics:stone_fists",
+              "dragon_relics:dragon_claws",
+              "dragon_relics:water_striders",
+              "dragon_relics:seven_league_boots",
+              "dragon_relics:wind_anklets",
+              "dragon_relics:frost_boots",
+              "dragon_relics:ember_boots",
+              "dragon_relics:goat_sandals",
+              "dragon_relics:silent_boots",
+              "dragon_relics:quake_boots",
+              "dragon_relics:moss_slippers",
+              "dragon_relics:resonant_heart",
+              "dragon_relics:deep_voice",
+              "dragon_relics:relic_dust"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "dragon_relics:dragon_crown"
+    },
+    "title": {
+      "translate": "advancement.dragon_relics.root"
+    },
+    "description": {
+      "translate": "advancement.dragon_relics.root.desc"
+    },
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "requirements": [
+    [
+      "has"
+    ]
+  ]
+}

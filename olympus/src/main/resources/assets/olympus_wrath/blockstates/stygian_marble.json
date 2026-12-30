@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "olympus_wrath:block/stygian_marble"
+      },
+      {
+        "model": "olympus_wrath:block/stygian_marble",
+        "y": 180
+      }
+    ]
+  }
+}

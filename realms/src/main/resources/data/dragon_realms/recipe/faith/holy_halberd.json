@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "SSW",
+    "SI ",
+    " I "
+  ],
+  "key": {
+    "S": "minecraft:iron_ingot",
+    "W": "dragon_realms:crusader_seal",
+    "I": "minecraft:stick"
+  },
+  "result": {
+    "id": "dragon_realms:holy_halberd",
+    "count": 1
+  }
+}

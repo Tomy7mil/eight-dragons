@@ -1,0 +1,34 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "quarterstaff",
+        "bronze"
+      ]
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:ingots/bronze"
+      }
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "spartan_weaponry_unofficial:quarterstaff",
+  "key": {
+    "#": "#c:ingots/bronze",
+    "/": "spartan_weaponry_unofficial:pole"
+  },
+  "pattern": [
+    "  #",
+    " / ",
+    "#  "
+  ],
+  "result": {
+    "count": 1,
+    "id": "spartan_weaponry_unofficial:bronze_quarterstaff"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "dragon_grimoires:item/wand",
+  "textures": {
+    "layer0": "dragon_grimoires:item/fire_wand"
+  }
+}

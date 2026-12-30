@@ -1,0 +1,32 @@
+{
+  "values": [
+    {
+      "id": "dragon_relics:relic_dust",
+      "required": false
+    },
+    {
+      "id": "dragon_dungeons:dungeon_shard",
+      "required": false
+    },
+    {
+      "id": "dragon_relics:miner_lamp",
+      "required": false
+    },
+    {
+      "id": "dragon_relics:tool_belt",
+      "required": false
+    },
+    {
+      "id": "dragon_relics:gardener_gloves",
+      "required": false
+    },
+    {
+      "id": "dragon_packs:satchel",
+      "required": false
+    },
+    {
+      "id": "dragon_dungeons:escape_rope",
+      "required": false
+    }
+  ]
+}

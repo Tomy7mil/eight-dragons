@@ -1,0 +1,84 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 2
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "dragon_realms:holy_water",
+          "weight": 6,
+          "modifier": [
+            {
+              "type": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_realms:crusader_seal",
+          "weight": 6,
+          "modifier": [
+            {
+              "type": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_realms:holy_longsword",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_realms:holy_halberd",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_realms:templar_helmet",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_realms:templar_chestplate",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_realms:templar_leggings",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_realms:templar_boots",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_realms:rosary",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_realms:prayer_book",
+          "weight": 3
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " G ",
+    "M M",
+    " M "
+  ],
+  "key": {
+    "M": "minecraft:gold_block",
+    "G": "minecraft:emerald_block"
+  },
+  "result": {
+    "id": "dragon_relics:greed_ring"
+  }
+}

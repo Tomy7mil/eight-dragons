@@ -1,0 +1,10 @@
+{
+ "variants": {
+  "hanging=false": {
+   "model": "dragon_aether:block/aether_lantern"
+  },
+  "hanging=true": {
+   "model": "dragon_aether:block/aether_lantern_hanging"
+  }
+ }
+}

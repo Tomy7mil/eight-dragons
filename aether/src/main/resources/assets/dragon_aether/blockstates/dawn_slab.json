@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "type=bottom": {
+   "model": "dragon_aether:block/dawn_slab"
+  },
+  "type=double": {
+   "model": "dragon_aether:block/dawn_planks"
+  },
+  "type=top": {
+   "model": "dragon_aether:block/dawn_slab_top"
+  }
+ }
+}

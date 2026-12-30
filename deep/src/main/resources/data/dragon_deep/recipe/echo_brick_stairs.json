@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "pattern": [
+  "#  ",
+  "## ",
+  "###"
+ ],
+ "key": {
+  "#": "dragon_deep:echo_bricks"
+ },
+ "result": {
+  "id": "dragon_deep:echo_brick_stairs",
+  "count": 4
+ }
+}

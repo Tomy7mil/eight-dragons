@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "olympus_wrath:celestial_bronze"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "olympus_wrath:celestial_bronze"
+      }
+    ]
+  }
+}

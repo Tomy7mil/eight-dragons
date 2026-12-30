@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PPP",
+    " S "
+  ],
+  "key": {
+    "P": "minecraft:paper",
+    "S": "minecraft:string"
+  },
+  "result": {
+    "id": "dragon_grimoires:blank_scroll",
+    "count": 3
+  }
+}

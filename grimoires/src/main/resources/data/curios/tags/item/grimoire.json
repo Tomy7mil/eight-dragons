@@ -1,0 +1,20 @@
+{
+  "values": [
+    "dragon_grimoires:novice_grimoire",
+    "dragon_grimoires:fire_grimoire",
+    "dragon_grimoires:ice_grimoire",
+    "dragon_grimoires:lightning_grimoire",
+    "dragon_grimoires:water_grimoire",
+    "dragon_grimoires:plant_grimoire",
+    "dragon_grimoires:earth_grimoire",
+    "dragon_grimoires:wind_grimoire",
+    "dragon_grimoires:arcane_grimoire",
+    "dragon_grimoires:draconic_grimoire",
+    "dragon_grimoires:leather_codex",
+    "dragon_grimoires:gilded_codex",
+    "dragon_grimoires:dragonbone_codex",
+    "dragon_grimoires:dragonsteel_codex",
+    "dragon_grimoires:celestial_codex",
+    "dragon_grimoires:eternal_codex"
+  ]
+}

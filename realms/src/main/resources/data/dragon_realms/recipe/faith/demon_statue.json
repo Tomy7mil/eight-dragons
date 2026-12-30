@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "BKB",
+    "KKK",
+    " K "
+  ],
+  "key": {
+    "B": "minecraft:bone",
+    "K": "minecraft:polished_blackstone"
+  },
+  "result": {
+    "id": "dragon_realms:demon_statue",
+    "count": 1
+  }
+}

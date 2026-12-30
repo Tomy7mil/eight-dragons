@@ -1,0 +1,30 @@
+{
+ "variants": {
+  "facing=down": {
+   "model": "dragon_deep:block/crystal_cluster",
+   "x": 180
+  },
+  "facing=east": {
+   "model": "dragon_deep:block/crystal_cluster",
+   "x": 90,
+   "y": 90
+  },
+  "facing=north": {
+   "model": "dragon_deep:block/crystal_cluster",
+   "x": 90
+  },
+  "facing=south": {
+   "model": "dragon_deep:block/crystal_cluster",
+   "x": 90,
+   "y": 180
+  },
+  "facing=up": {
+   "model": "dragon_deep:block/crystal_cluster"
+  },
+  "facing=west": {
+   "model": "dragon_deep:block/crystal_cluster",
+   "x": 90,
+   "y": 270
+  }
+ }
+}

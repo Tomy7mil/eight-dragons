@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dragonlegends.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": ["EnderDragonMixin"],
+  "client": ["ModelPartAccess", "EntityRenderersMixin", "BodiesMixin", "BodySkinMixin", "BodyLifeMixin", "ClothingMixin", "NightLifeMixin", "NightArmsMixin", "NightLayersMixin", "NightSlimeMixin", "NightSulfurMixin", "NightClothesMixin",
+    "NetherLifeMixin", "NetherEmissiveMixin", "NetherCracksMixin", "NetherWindMixin", "NetherBreezeEyesMixin", "NetherFangsMixin", "NetherStatueMixin", "NetherStatueItemMixin", "NetherGuardianFaceMixin",
+    "WildClothesMixin", "WildCollarMixin", "WildCracksMixin", "WildEquipmentMixin", "WildLifeMixin", "WildMushroomMixin", "WildOverlayMixin", "WildPufferMixin", "WildShoulderMixin", "WildVillagerMixin"],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

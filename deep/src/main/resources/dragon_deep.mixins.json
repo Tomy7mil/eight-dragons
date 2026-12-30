@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dragondeep.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": ["ChunkMapMixin", "WorldDimensionsMixin"],
+  "client": ["ShaderHandMixin", "ShaderLightMixin", "ShaderSkyMixin"],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

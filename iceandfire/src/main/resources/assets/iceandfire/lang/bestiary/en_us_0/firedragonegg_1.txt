@@ -1,0 +1,39 @@
+<image><drawings_hatchlings.png 46 60 0 0 102 56 1>
+<link><12.2 135.9 168 22 dragoneggs>
+<text><207.9 163 0.945 A0301C 0 §lAll that works>
+<item><minecraft:netherrack 0 166 139 0.625>
+<image><drawings_signs.png 233 176 0 0 14 16 1>
+<item><minecraft:lava_bucket 0 205 139 0.625>
+After six minutes it opened, and
+out of the fire came a hatchling
+that already knew me.
+
+
+
+
+
+
+
+
+
+What it eats and how it grows is
+told in "Eggs and Hatchlings".
+
+
+
+
+
+
+§lWhere:§r inside a fire. On
+netherrack it never goes out; on
+wood it soon does. Lava will do as
+well.
+
+§lHow long:§r six minutes with
+somebody near.
+
+§lIt stops:§r if the fire goes out.
+Light it again and it goes on.
+
+§lDoes not work:§r a campfire, soul
+fire or a magma block.

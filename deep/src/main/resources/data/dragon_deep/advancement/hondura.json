@@ -1,0 +1,28 @@
+{
+ "parent": "dragon_deep:root",
+ "display": {
+  "icon": {
+   "id": "dragon_deep:resonant_shard"
+  },
+  "title": {
+   "translate": "advancement.dragon_deep.hondura"
+  },
+  "description": {
+   "translate": "advancement.dragon_deep.hondura.desc"
+  },
+  "frame": "challenge"
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "requirements": [
+  [
+   "done"
+  ]
+ ],
+ "rewards": {
+  "experience": 500
+ }
+}

@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "dragon_realms:templar_helmet",
+      "required": false
+    },
+    {
+      "id": "dragon_realms:infernal_helmet",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:celestial_bronze_helmet",
+      "required": false
+    }
+  ]
+}

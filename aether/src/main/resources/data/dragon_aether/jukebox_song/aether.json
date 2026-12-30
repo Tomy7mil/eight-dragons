@@ -1,0 +1,8 @@
+{
+ "sound_event": "dragon_aether:music_disc.aether",
+ "description": {
+  "translate": "jukebox_song.dragon_aether.aether"
+ },
+ "length_in_seconds": 177.5,
+ "comparator_output": 12
+}

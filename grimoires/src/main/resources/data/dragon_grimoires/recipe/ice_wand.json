@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "  T",
+    " S ",
+    "G  "
+  ],
+  "key": {
+    "T": "dragon_grimoires:ice_gem",
+    "S": "dragon_grimoires:apprentice_wand",
+    "G": "iceandfire:dragonbone"
+  },
+  "result": {
+    "id": "dragon_grimoires:ice_wand"
+  }
+}

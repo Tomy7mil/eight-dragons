@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "olympus_wrath:stygian_marble_bricks",
+    "minecraft:moss_block"
+  ],
+  "result": {
+    "id": "olympus_wrath:mossy_stygian_marble_bricks"
+  }
+}

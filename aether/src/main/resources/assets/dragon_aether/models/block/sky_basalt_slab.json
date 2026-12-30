@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/slab",
+ "textures": {
+  "bottom": "dragon_aether:block/sky_basalt_block_top",
+  "side": "dragon_aether:block/sky_basalt_block_side",
+  "top": "dragon_aether:block/sky_basalt_block_top"
+ }
+}

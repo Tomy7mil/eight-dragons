@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " P ",
+    "CBC",
+    " C "
+  ],
+  "key": {
+    "P": "dragon_grimoires:arcane_gem",
+    "C": "minecraft:echo_shard",
+    "B": "dragon_grimoires:novice_grimoire"
+  },
+  "result": {
+    "id": "dragon_grimoires:arcane_grimoire"
+  }
+}

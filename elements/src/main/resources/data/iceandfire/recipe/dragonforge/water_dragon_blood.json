@@ -1,0 +1,10 @@
+{
+  "type": "iceandfire:dragonforge",
+  "dragonType": "water",
+  "cookTime": 750,
+  "input": "#iceandfire:scales/dragon/water",
+  "blood": "minecraft:glass_bottle",
+  "result": {
+    "id": "iceandfire:water_dragon_blood"
+  }
+}

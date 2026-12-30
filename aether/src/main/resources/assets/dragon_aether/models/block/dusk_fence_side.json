@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:block/fence_side",
+ "textures": {
+  "texture": "dragon_aether:block/dusk_planks"
+ }
+}

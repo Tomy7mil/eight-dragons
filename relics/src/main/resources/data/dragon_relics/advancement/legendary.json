@@ -1,0 +1,25 @@
+{
+  "parent": "dragon_relics:first_relic",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "dragon_relics:phoenix_amulet"
+    },
+    "title": {
+      "translate": "advancement.dragon_relics.legendary"
+    },
+    "description": {
+      "translate": "advancement.dragon_relics.legendary.desc"
+    },
+    "frame": "goal"
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

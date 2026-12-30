@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "SSS",
+    "SBS",
+    "K K"
+  ],
+  "key": {
+    "S": "minecraft:iron_ingot",
+    "B": "minecraft:bell",
+    "K": "minecraft:polished_blackstone"
+  },
+  "result": {
+    "id": "dragon_realms:black_bell",
+    "count": 1
+  }
+}

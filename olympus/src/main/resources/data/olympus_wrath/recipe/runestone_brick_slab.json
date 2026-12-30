@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XXX"
+  ],
+  "key": {
+    "X": "olympus_wrath:runestone_bricks"
+  },
+  "result": {
+    "id": "olympus_wrath:runestone_brick_slab",
+    "count": 6
+  }
+}

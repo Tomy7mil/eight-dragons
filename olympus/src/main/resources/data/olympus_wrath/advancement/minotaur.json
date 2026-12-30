@@ -1,0 +1,31 @@
+{
+  "parent": "olympus_wrath:first",
+  "criteria": {
+    "beaten": {
+      "trigger": "olympus_wrath:defeated",
+      "conditions": {
+        "boss": "minotaur"
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "olympus_wrath:minotaur_trophy"
+    },
+    "title": {
+      "translate": "advancement.olympus_wrath.minotaur"
+    },
+    "description": {
+      "translate": "advancement.olympus_wrath.minotaur.desc"
+    },
+    "frame": "task"
+  },
+  "requirements": [
+    [
+      "beaten"
+    ]
+  ],
+  "rewards": {
+    "experience": 100
+  }
+}

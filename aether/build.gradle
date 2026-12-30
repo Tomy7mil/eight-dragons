@@ -1,0 +1,69 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.151'
+}
+
+version = "${minecraft_version}-${mod_version}"
+group = 'dragonaether'
+base { archivesName = mod_id }
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(25)
+
+repositories {
+    maven { url = 'https://maven.theillusivec4.top/' }
+    maven { url = 'https://maven.blamejared.com/' }
+}
+
+neoForge {
+    version = project.neo_version
+    runs {
+        client {
+            client()
+            // ./gradlew runClient -PquickWorld=<folder in run/saves> opens that world directly
+            if (project.hasProperty('quickWorld')) programArguments.addAll '--quickPlaySingleplayer', project.property('quickWorld')
+        }
+        server { server(); programArgument '--nogui' }
+    }
+    mods { "${mod_id}" { sourceSet(sourceSets.main) } }
+}
+
+dependencies {
+    // Built from the sibling folders of this repository (run ../build-all.sh first).
+    implementation files("../uranus/build/libs/uranus-${uranus_version}.jar")
+    implementation files("../jupiter/build/libs/jupiter-${jupiter_version}.jar")
+    implementation files("../iceandfire/build/libs/iceandfire-${iceandfire_version}.jar")
+    implementation files(fileTree("../spartanweaponry/build/libs").matching { include "spartan_weaponry_unofficial-*.jar" })
+    implementation files(fileTree("../spartanfire/build/libs").matching { include "*.jar" })
+    implementation files("../olympus/build/libs/olympus_wrath-${minecraft_version}-${olympus_version}.jar")
+    implementation files("../relics/build/libs/dragon_relics-${minecraft_version}-1.0.0.jar")
+    implementation files("../motion/build/libs/dragon_motion-${minecraft_version}-1.0.0.jar")
+    implementation files("../heroes/build/libs/dragon_heroes-${minecraft_version}-1.0.0.jar")
+    implementation files("../dungeons/build/libs/dragon_dungeons-${minecraft_version}-1.0.0.jar")
+    implementation files("../grimoires/build/libs/dragon_grimoires-${minecraft_version}-1.0.0.jar")
+    implementation files("../legends/build/libs/dragon_legends-${minecraft_version}-1.0.0.jar")
+    implementation files("../realms/build/libs/dragon_realms-${minecraft_version}-1.0.0.jar")
+    implementation files("../beasts/build/libs/dragon_beasts-${minecraft_version}-1.0.0.jar")
+    compileOnly "mezz.jei:jei-${minecraft_version}-common-api:${jei_version}"
+    compileOnly "mezz.jei:jei-${minecraft_version}-neoforge-api:${jei_version}"
+    implementation "top.theillusivec4.curios:curios-neoforge:${curios_version}"
+}
+
+var generateModMetadata = tasks.register('generateModMetadata', ProcessResources) {
+    var props = [minecraft_version_range: minecraft_version_range, neo_version: neo_version, mod_id: mod_id, mod_name: mod_name, mod_version: mod_version,
+                 mod_license: mod_license, mod_authors: mod_authors, mod_description: mod_description, iceandfire_version: iceandfire_version]
+    inputs.properties props
+    expand props
+    from 'src/main/templates'
+    into 'build/generated/sources/modMetadata'
+}
+sourceSets.main.resources.srcDir generateModMetadata
+neoForge.ideSyncTask generateModMetadata
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.compilerArgs += ['-Xmaxerrs', '1000']
+}
+
+jar {
+    from('LICENSE') { rename { "LICENSE_${mod_id}" } }
+}

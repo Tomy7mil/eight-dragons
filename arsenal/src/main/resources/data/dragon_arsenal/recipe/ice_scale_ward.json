@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  " M ",
+  "MGM",
+  "GMG"
+ ],
+ "key": {
+  "M": "#dragon_grimoires:ice_dragon_scales",
+  "G": "dragon_grimoires:ice_gem"
+ },
+ "result": {
+  "id": "dragon_arsenal:ice_scale_ward"
+ }
+}

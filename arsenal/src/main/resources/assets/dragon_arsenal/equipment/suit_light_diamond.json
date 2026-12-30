@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "dragon_arsenal:suit_light_diamond"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "dragon_arsenal:suit_light_diamond"
+   }
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 730218845,
+    "separation": 14,
+    "spacing": 34
+  },
+  "structures": [
+    {
+      "structure": "dragon_grimoires:mage_tower",
+      "weight": 1
+    }
+  ]
+}

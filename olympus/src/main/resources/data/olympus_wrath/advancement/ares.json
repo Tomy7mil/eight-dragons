@@ -1,0 +1,31 @@
+{
+  "parent": "olympus_wrath:achilles",
+  "criteria": {
+    "beaten": {
+      "trigger": "olympus_wrath:defeated",
+      "conditions": {
+        "boss": "ares"
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "olympus_wrath:ares_trophy"
+    },
+    "title": {
+      "translate": "advancement.olympus_wrath.ares"
+    },
+    "description": {
+      "translate": "advancement.olympus_wrath.ares.desc"
+    },
+    "frame": "challenge"
+  },
+  "requirements": [
+    [
+      "beaten"
+    ]
+  ],
+  "rewards": {
+    "experience": 600
+  }
+}

@@ -1,0 +1,8 @@
+{
+ "type": "dragon_deep:place",
+ "place": "hanging_house",
+ "biomes": "#dragon_deep:has_structure/hanging_house",
+ "spawn_overrides": {},
+ "step": "surface_structures",
+ "terrain_adaptation": "none"
+}

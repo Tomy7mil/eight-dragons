@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "BMB",
+    "MPM",
+    "BMB"
+  ],
+  "key": {
+    "B": "minecraft:leather",
+    "M": "minecraft:string",
+    "P": "minecraft:chest"
+  },
+  "result": {
+    "id": "dragon_packs:satchel"
+  }
+}

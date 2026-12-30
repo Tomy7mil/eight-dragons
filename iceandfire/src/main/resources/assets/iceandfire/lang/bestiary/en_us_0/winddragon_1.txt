@@ -1,0 +1,30 @@
+<image><drawings_winddragon.png 21 26 171 0 150 76 1>
+<text><96.2 104 0.945 6B5636 0.5 Cirrus>
+<image><drawings_winddragon.png 21 116 322 0 150 76 1>
+<text><96.2 194 0.945 6B5636 0.5 Dusk>
+<image><drawings_winddragon.png 215 34 0 87 150 76 1>
+<text><289.9 112 0.945 6B5636 0.5 Zephyr>
+<image><drawings_winddragon.png 215 124 151 87 150 76 1>
+<text><289.9 202 0.945 6B5636 0.5 Tempest>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All four are equally strong. Males
+have mottled wings.

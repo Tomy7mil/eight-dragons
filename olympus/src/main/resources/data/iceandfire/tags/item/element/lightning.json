@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "olympus_wrath:zeus_bolt",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:mjolnir",
+      "required": false
+    }
+  ]
+}

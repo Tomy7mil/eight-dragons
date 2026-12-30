@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:block/button_inventory",
+ "textures": {
+  "texture": "dragon_aether:block/polished_whitestone"
+ }
+}

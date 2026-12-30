@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "MMM",
+    "MGM"
+  ],
+  "key": {
+    "M": "#dragon_relics:troll_leathers",
+    "G": "iceandfire:cyclops_eye"
+  },
+  "result": {
+    "id": "dragon_relics:giant_belt"
+  }
+}

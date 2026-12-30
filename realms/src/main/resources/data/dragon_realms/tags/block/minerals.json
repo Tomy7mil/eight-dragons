@@ -1,0 +1,7 @@
+{
+  "values": [
+    "minecraft:amethyst_cluster",
+    { "id": "dragon_deep:resonant_vein", "required": false },
+    { "id": "dragon_aether:sky_basalt_ore", "required": false }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "WGW",
+    "W W"
+  ],
+  "key": {
+    "W": "#minecraft:wool",
+    "G": "minecraft:gold_ingot"
+  },
+  "result": {
+    "id": "dragon_realms:priest_helmet",
+    "count": 1
+  }
+}

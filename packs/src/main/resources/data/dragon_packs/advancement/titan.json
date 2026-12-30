@@ -1,0 +1,32 @@
+{
+  "parent": "dragon_packs:dragon",
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "dragon_packs:titan_pack"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "dragon_packs:titan_pack"
+    },
+    "title": {
+      "translate": "advancement.dragon_packs.titan"
+    },
+    "description": {
+      "translate": "advancement.dragon_packs.titan.desc"
+    },
+    "frame": "challenge"
+  },
+  "requirements": [
+    [
+      "has"
+    ]
+  ]
+}

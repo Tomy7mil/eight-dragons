@@ -1,0 +1,41 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_plant_dragonsteel": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/plant_dragonsteel"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "spartanfire:plant_dragonsteel_glaive"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_plant_dragonsteel",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "spartanfire:plant_dragonsteel_glaive"
+    ]
+  },
+  "sends_telemetry_event": true,
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "glaive"
+      ]
+    }
+  ]
+}

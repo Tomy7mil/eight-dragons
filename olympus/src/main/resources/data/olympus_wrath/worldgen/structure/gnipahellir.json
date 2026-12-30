@@ -1,0 +1,7 @@
+{
+  "type": "olympus_wrath:lair",
+  "lair": "gnipahellir",
+  "biomes": "#olympus_wrath:has_structure/gnipahellir",
+  "spawn_overrides": {},
+  "step": "top_layer_modification"
+}

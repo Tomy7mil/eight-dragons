@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "MGM",
+    "M M",
+    "D D"
+  ],
+  "key": {
+    "M": "minecraft:leather",
+    "G": "iceandfire:cyclops_eye",
+    "D": "dragon_relics:relic_dust"
+  },
+  "result": {
+    "id": "dragon_relics:cyclops_eye"
+  }
+}

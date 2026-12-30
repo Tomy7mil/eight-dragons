@@ -1,0 +1,7 @@
+{
+  "parent": "spartan_weaponry_unofficial:item/base/dagger",
+  "textures": {
+    "coating": "spartan_weaponry_unofficial:item/coating/dagger",
+    "layer0": "spartanfire:item/jungle_myrmex_stinger_dagger"
+  }
+}

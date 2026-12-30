@@ -1,0 +1,84 @@
+{
+  "values": [
+    {
+      "id": "olympus_wrath:minotaur",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:nemean_lion",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:chimera",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:medusa",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:arachne",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:talos",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:cerberus",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:hydra",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:scylla",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:achilles",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:ares",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:poseidon",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:hades",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:zeus",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:kronos",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:typhon",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:garm",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:loki",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:thor",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:odin",
+      "required": false
+    }
+  ]
+}

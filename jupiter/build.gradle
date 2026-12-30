@@ -1,0 +1,36 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.151'
+}
+
+// NeoForge-only build of Jupiter for Minecraft 26.4.1.
+// The upstream multi-loader (Stonecutter) build and the Fabric / Cloth Config parts were removed for this port.
+
+version = mod_version
+group = mod_group_id
+base { archivesName = mod_id }
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(25)
+
+neoForge {
+    version = project.neo_version
+    runs {
+        client { client() }
+        server { server(); programArgument '--nogui' }
+    }
+    mods {
+        "${mod_id}" { sourceSet(sourceSets.main) }
+    }
+}
+
+tasks.named('processResources', ProcessResources) {
+    def props = [
+        mod_id: mod_id, mod_name: mod_name, mod_description: mod_description, mod_version: mod_version,
+        mod_authors: mod_authors, mod_repo_url: mod_repo_url, mod_license: mod_license, mod_logo: mod_logo,
+        minecraft_version_range_neoforge: minecraft_version_range,
+    ]
+    inputs.properties props
+    filesMatching('META-INF/neoforge.mods.toml') { expand props }
+}
+
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }

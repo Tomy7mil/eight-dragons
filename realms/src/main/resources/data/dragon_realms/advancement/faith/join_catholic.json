@@ -1,0 +1,25 @@
+{
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "dragon_realms:rosary"
+    },
+    "title": {
+      "translate": "advancement.dragon_realms.faith.join_catholic"
+    },
+    "description": {
+      "translate": "advancement.dragon_realms.faith.join_catholic.desc"
+    },
+    "frame": "task"
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "dragon_realms:faith/root"
+}

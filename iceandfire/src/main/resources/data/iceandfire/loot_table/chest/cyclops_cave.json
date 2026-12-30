@@ -1,0 +1,107 @@
+{
+  "pools": [
+    {
+      "name": "cyclops_cave",
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 4
+      },
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:white_wool",
+          "modifier": {
+            "type": "set_count",
+            "count": 10
+          },
+          "weight": 30
+        },
+        {
+          "type": "item",
+          "name": "iceandfire:manuscript",
+          "modifier": {
+            "type": "set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 1,
+              "max": 6
+            }
+          },
+          "weight": 20
+        },
+        {
+          "type": "item",
+          "name": "minecraft:shears",
+          "modifier": {
+            "type": "set_count",
+            "count": 10
+          },
+          "weight": 10
+        },
+        {
+          "type": "item",
+          "name": "minecraft:mutton",
+          "modifier": {
+            "type": "set_count",
+            "count": 16
+          },
+          "weight": 20
+        },
+        {
+          "type": "item",
+          "name": "minecraft:cooked_mutton",
+          "modifier": {
+            "type": "set_count",
+            "count": 1
+          },
+          "weight": 10
+        },
+        {
+          "type": "item",
+          "name": "minecraft:cobweb",
+          "modifier": {
+            "type": "set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 1,
+              "max": 6
+            }
+          },
+          "weight": 15
+        },
+        {
+          "type": "item",
+          "name": "minecraft:wheat",
+          "modifier": {
+            "type": "set_count",
+            "count": 1
+          },
+          "weight": 5
+        },
+        {
+          "type": "item",
+          "name": "minecraft:apple",
+          "modifier": {
+            "type": "set_count",
+            "count": 1
+          },
+          "weight": 5
+        },
+        {
+          "type": "item",
+          "name": "minecraft:experience_bottle",
+          "modifier": {
+            "type": "set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 1,
+              "max": 5
+            }
+          },
+          "weight": 5
+        }
+      ]
+    }
+  ]
+}

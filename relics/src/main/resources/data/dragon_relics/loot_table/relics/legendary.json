@@ -1,0 +1,50 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:void_ring"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:phoenix_amulet"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:gorgon_medallion"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:soul_gem"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:dragon_heart"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:hourglass"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:dragon_mantle"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:dragon_crown"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:dread_crown"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:dragon_claws"
+        }
+      ]
+    }
+  ]
+}

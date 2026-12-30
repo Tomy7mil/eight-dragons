@@ -1,0 +1,18 @@
+{
+ "structures": [
+  {
+   "structure": "dragon_deep:crystal_organ",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 15,
+  "separation": 6,
+  "salt": 640811291,
+  "exclusion_zone": {
+   "other_set": "dragon_deep:cradle",
+   "chunk_count": 7
+  }
+ }
+}

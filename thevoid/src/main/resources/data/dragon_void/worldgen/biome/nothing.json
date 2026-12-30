@@ -1,0 +1,18 @@
+{
+ "has_precipitation": false,
+ "temperature": 0.5,
+ "downfall": 0.0,
+ "carvers": [],
+ "features": [],
+ "effects": {
+  "water_color": "#0a0a12"
+ },
+ "attributes": {
+  "minecraft:visual/fog_color": "#040407",
+  "minecraft:visual/sky_color": "#000000",
+  "minecraft:visual/water_fog_color": "#020204",
+  "minecraft:audio/ambient_sounds": {
+   "loop": "dragon_void:drone"
+  }
+ }
+}

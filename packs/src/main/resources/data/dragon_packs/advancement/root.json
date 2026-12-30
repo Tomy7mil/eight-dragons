@@ -1,0 +1,61 @@
+{
+  "parent": "iceandfire:iceandfire/root",
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "dragon_packs:satchel",
+              "dragon_packs:adventurer_pack",
+              "dragon_packs:explorer_pack",
+              "dragon_packs:dragon_pack_fire",
+              "dragon_packs:dragon_pack_ice",
+              "dragon_packs:dragon_pack_lightning",
+              "dragon_packs:dragon_pack_water",
+              "dragon_packs:dragon_pack_plant",
+              "dragon_packs:dragon_pack_earth",
+              "dragon_packs:dragon_pack_wind",
+              "dragon_packs:dragon_pack_arcane",
+              "dragon_packs:titan_pack",
+              "dragon_packs:mimic_pack",
+              "dragon_packs:dwarven_pack",
+              "dragon_packs:herbalist_basket",
+              "dragon_packs:quiver_pack",
+              "dragon_packs:alchemist_rack",
+              "dragon_packs:void_pack",
+              "dragon_packs:magnet",
+              "dragon_packs:collector",
+              "dragon_packs:feeder",
+              "dragon_packs:potion_belt",
+              "dragon_packs:torch_keeper",
+              "dragon_packs:workbench",
+              "dragon_packs:fire_lining",
+              "dragon_packs:soul_charm"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "dragon_packs:explorer_pack"
+    },
+    "title": {
+      "translate": "advancement.dragon_packs.root"
+    },
+    "description": {
+      "translate": "advancement.dragon_packs.root.desc"
+    },
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "requirements": [
+    [
+      "has"
+    ]
+  ]
+}

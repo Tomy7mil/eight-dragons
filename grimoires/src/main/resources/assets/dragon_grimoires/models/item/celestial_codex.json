@@ -1,0 +1,8 @@
+{
+  "parent": "dragon_grimoires:item/book",
+  "textures": {
+    "layer0": "dragon_grimoires:item/celestial_codex_cover",
+    "layer1": "dragon_grimoires:item/celestial_codex_trim",
+    "layer2": "dragon_grimoires:item/celestial_codex_gem"
+  }
+}

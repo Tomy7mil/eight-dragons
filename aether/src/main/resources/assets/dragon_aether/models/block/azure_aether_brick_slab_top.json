@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/slab_top",
+ "textures": {
+  "bottom": "dragon_aether:block/azure_aether_bricks",
+  "side": "dragon_aether:block/azure_aether_bricks",
+  "top": "dragon_aether:block/azure_aether_bricks"
+ }
+}

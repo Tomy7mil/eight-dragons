@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XX",
+    "XX"
+  ],
+  "key": {
+    "X": "minecraft:terracotta"
+  },
+  "result": {
+    "id": "olympus_wrath:roof_tiles",
+    "count": 4
+  }
+}

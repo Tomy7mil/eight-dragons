@@ -1,0 +1,23 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "dragon_elements"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "MMM",
+    "M M",
+    "DGD"
+  ],
+  "key": {
+    "M": "minecraft:gold_ingot",
+    "G": "iceandfire:plant_dragon_heart",
+    "D": "dragon_relics:relic_dust"
+  },
+  "result": {
+    "id": "dragon_relics:plant_necklace"
+  }
+}

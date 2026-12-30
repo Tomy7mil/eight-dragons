@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "MGM",
+    "M M",
+    " M "
+  ],
+  "key": {
+    "M": "#iceandfire:scales/dragon/lightning",
+    "G": "iceandfire:lightning_dragon_blood"
+  },
+  "result": {
+    "id": "dragon_relics:lightning_bracelet"
+  }
+}

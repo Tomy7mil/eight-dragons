@@ -1,0 +1,75 @@
+<item><iceandfire:fire_dragon_blood 0 14 62 0.5>
+<text><34.2 67 0.945 A0301C 0 §lFuego>
+<image><drawings_signs.png 86 66 51 0 14 9 1>
+<item><iceandfire:ice_dragon_blood 0 106 62 0.5>
+<item><iceandfire:plant_dragon_blood 0 142 62 0.5>
+<item><iceandfire:ice_dragon_blood 0 14 82 0.5>
+<text><34.2 87 0.945 2A7396 0 §lHielo>
+<image><drawings_signs.png 86 86 51 0 14 9 1>
+<item><iceandfire:water_dragon_blood 0 106 82 0.5>
+<item><iceandfire:plant_dragon_blood 0 142 82 0.5>
+<item><iceandfire:lightning_dragon_blood 0 14 102 0.5>
+<text><34.2 107 0.945 6A3FB0 0 §lRayo>
+<image><drawings_signs.png 86 106 51 0 14 9 1>
+<item><iceandfire:water_dragon_blood 0 106 102 0.5>
+<item><iceandfire:wind_dragon_blood 0 142 102 0.5>
+<item><iceandfire:water_dragon_blood 0 14 122 0.5>
+<text><34.2 127 0.945 1F55A8 0 §lAgua>
+<image><drawings_signs.png 86 126 51 0 14 9 1>
+<item><iceandfire:fire_dragon_blood 0 106 122 0.5>
+<item><iceandfire:earth_dragon_blood 0 142 122 0.5>
+<item><iceandfire:plant_dragon_blood 0 14 142 0.5>
+<text><34.2 147 0.945 3A741C 0 §lPlanta>
+<image><drawings_signs.png 86 146 51 0 14 9 1>
+<item><iceandfire:earth_dragon_blood 0 106 142 0.5>
+<item><iceandfire:lightning_dragon_blood 0 142 142 0.5>
+<item><iceandfire:earth_dragon_blood 0 14 162 0.5>
+<text><34.2 167 0.945 8A5A22 0 §lTierra>
+<image><drawings_signs.png 86 166 51 0 14 9 1>
+<item><iceandfire:lightning_dragon_blood 0 106 162 0.5>
+<item><iceandfire:wind_dragon_blood 0 142 162 0.5>
+<item><iceandfire:wind_dragon_blood 0 14 182 0.5>
+<text><34.2 187 0.945 3F7583 0 §lViento>
+<image><drawings_signs.png 86 186 51 0 14 9 1>
+<item><iceandfire:fire_dragon_blood 0 106 182 0.5>
+<item><iceandfire:ice_dragon_blood 0 142 182 0.5>
+Cada elemento vence a otros dos,
+y otros dos lo vencen a él. Es así
+para dragones, armas, hechizos y
+criaturas.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+§lQuien vence§r hace la mitad más
+de daño, y saltan chispas. §lQuien
+§lpierde§r hace un tercio menos, y
+sale humo.
+
+§lLas armas con sangre§r de un
+elemento hacen 8 de daño más a
+los dragones de los dos que
+vence.
+
+§lEl arcano§r está en el centro: ni
+vence ni lo vencen. Sus armas
+hacen 3 de daño más a cualquier
+dragón.
+
+§lUn consejo.§r Mira en qué tierra
+vive un dragón: ya sabes su
+elemento, y qué sangre llevar.
+Entre guarida y guarida hay
+siempre más de 250 bloques.

@@ -1,0 +1,17 @@
+{
+  "type": "dragon_packs:pack_upgrade",
+  "category": "equipment",
+  "pattern": [
+    "BMB",
+    "MPM",
+    "BMB"
+  ],
+  "key": {
+    "B": "minecraft:leather",
+    "M": "minecraft:diamond",
+    "P": "dragon_packs:adventurer_pack"
+  },
+  "result": {
+    "id": "dragon_packs:explorer_pack"
+  }
+}

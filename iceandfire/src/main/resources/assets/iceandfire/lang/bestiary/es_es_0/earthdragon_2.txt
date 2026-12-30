@@ -1,0 +1,41 @@
+<image><drawings_earthdragon.png 15 22 276 95 169 63 1>
+<image><drawings_earthdragon.png 82 155 446 95 30 30 1>
+<image><drawings_earthdragon.png 254 13 0 172 72 52 1>
+
+
+
+
+
+
+
+§lSu aliento§r es una tormenta de
+arena y piedras. Frena y agrieta
+la armadura: así protege menos, y
+el agua y la planta te hacen un
+25 % más.
+
+Y lanza peñascos enteros.
+
+
+
+
+
+
+
+
+
+
+
+
+§lPúas y temblores.§r Hace salir
+púas del suelo, y si te acercas
+pisa fuerte y la tierra ondula a
+su alrededor. La onda solo hiere
+a quien la pisa: salta.
+
+§lAntes de cada aliento§r se le
+hincha el pecho un segundo. Es el
+momento de apartarse.
+
+§lVence§r al rayo y al viento. §lTeme§r
+al agua y a la planta.

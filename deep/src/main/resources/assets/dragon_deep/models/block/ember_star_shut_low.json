@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/cube_bottom_top",
+ "textures": {
+  "side": "dragon_deep:block/ember_star_shut_low",
+  "top": "dragon_deep:block/polished_echo_stone",
+  "bottom": "dragon_deep:block/polished_echo_stone"
+ }
+}

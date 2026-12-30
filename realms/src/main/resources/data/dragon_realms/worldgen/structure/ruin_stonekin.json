@@ -1,0 +1,11 @@
+{
+  "type": "dragon_realms:sight",
+  "sort": "ruin",
+  "races": [
+    "stonekin"
+  ],
+  "biomes": "#dragon_realms:has_structure/ruin_stonekin",
+  "step": "surface_structures",
+  "terrain_adaptation": "none",
+  "spawn_overrides": {}
+}

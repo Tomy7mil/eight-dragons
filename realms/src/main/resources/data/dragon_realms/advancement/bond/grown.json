@@ -1,0 +1,27 @@
+{
+  "parent": "dragon_realms:bond/child",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "dragon_realms:toy_horse"
+    },
+    "title": {
+      "translate": "advancement.dragon_realms.bond.grown"
+    },
+    "description": {
+      "translate": "advancement.dragon_realms.bond.grown.desc"
+    },
+    "show_toast": true,
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

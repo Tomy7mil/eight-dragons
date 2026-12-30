@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "J J",
+  "MMM",
+  "MMM"
+ ],
+ "key": {
+  "M": "minecraft:gold_ingot",
+  "J": "dragon_arsenal:feathered_leather"
+ },
+ "result": {
+  "id": "dragon_arsenal:gold_archer_chestplate"
+ }
+}

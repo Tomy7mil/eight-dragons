@@ -1,0 +1,36 @@
+{
+  "values": [
+    {
+      "id": "dragon_grimoires:fire_gem",
+      "required": false
+    },
+    {
+      "id": "dragon_grimoires:ice_gem",
+      "required": false
+    },
+    {
+      "id": "dragon_grimoires:lightning_gem",
+      "required": false
+    },
+    {
+      "id": "dragon_grimoires:earth_gem",
+      "required": false
+    },
+    {
+      "id": "dragon_grimoires:plant_gem",
+      "required": false
+    },
+    {
+      "id": "dragon_grimoires:water_gem",
+      "required": false
+    },
+    {
+      "id": "dragon_grimoires:wind_gem",
+      "required": false
+    },
+    {
+      "id": "dragon_grimoires:arcane_gem",
+      "required": false
+    }
+  ]
+}

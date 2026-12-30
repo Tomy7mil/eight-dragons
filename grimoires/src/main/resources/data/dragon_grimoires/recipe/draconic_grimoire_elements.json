@@ -1,0 +1,23 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "dragon_elements"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "minecraft:nether_star",
+    "dragon_grimoires:fire_grimoire",
+    "dragon_grimoires:ice_grimoire",
+    "dragon_grimoires:lightning_grimoire",
+    "dragon_grimoires:water_grimoire",
+    "dragon_grimoires:plant_grimoire",
+    "dragon_grimoires:earth_grimoire",
+    "dragon_grimoires:wind_grimoire"
+  ],
+  "result": {
+    "id": "dragon_grimoires:draconic_grimoire"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "iceandfire:dragonforge",
+  "dragonType": "plant",
+  "cookTime": 750,
+  "input": "#iceandfire:scales/dragon/plant",
+  "blood": "minecraft:glass_bottle",
+  "result": {
+    "id": "iceandfire:plant_dragon_blood"
+  }
+}

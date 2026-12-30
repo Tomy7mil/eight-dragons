@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "KLK",
+    " K ",
+    "KKK"
+  ],
+  "key": {
+    "K": "minecraft:polished_blackstone",
+    "L": "minecraft:lava_bucket"
+  },
+  "result": {
+    "id": "dragon_realms:ember_font",
+    "count": 1
+  }
+}

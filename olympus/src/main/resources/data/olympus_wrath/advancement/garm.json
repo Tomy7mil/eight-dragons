@@ -1,0 +1,31 @@
+{
+  "parent": "olympus_wrath:edda",
+  "criteria": {
+    "beaten": {
+      "trigger": "olympus_wrath:defeated",
+      "conditions": {
+        "boss": "garm"
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "olympus_wrath:garm_trophy"
+    },
+    "title": {
+      "translate": "advancement.olympus_wrath.garm"
+    },
+    "description": {
+      "translate": "advancement.olympus_wrath.garm.desc"
+    },
+    "frame": "task"
+  },
+  "requirements": [
+    [
+      "beaten"
+    ]
+  ],
+  "rewards": {
+    "experience": 100
+  }
+}

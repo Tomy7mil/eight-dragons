@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "key": {
+  "G": "minecraft:glass",
+  "O": "minecraft:blue_ice",
+  "S": "dragon_aether:solstice_star"
+ },
+ "pattern": [
+  "GGG",
+  "GSG",
+  "OOO"
+ ],
+ "result": {
+  "id": "dragon_aether:daystar"
+ }
+}

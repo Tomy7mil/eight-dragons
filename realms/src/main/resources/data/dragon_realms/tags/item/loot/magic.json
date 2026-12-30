@@ -1,0 +1,32 @@
+{
+  "values": [
+    {
+      "id": "dragon_grimoires:novice_grimoire",
+      "required": false
+    },
+    {
+      "id": "dragon_grimoires:apprentice_wand",
+      "required": false
+    },
+    {
+      "id": "dragon_grimoires:arcane_ink",
+      "required": false
+    },
+    {
+      "id": "dragon_grimoires:blank_scroll",
+      "required": false
+    },
+    {
+      "id": "dragon_grimoires:leather_codex",
+      "required": false
+    },
+    {
+      "id": "dragon_grimoires:apprentice_hat",
+      "required": false
+    },
+    {
+      "id": "dragon_grimoires:apprentice_robe",
+      "required": false
+    }
+  ]
+}

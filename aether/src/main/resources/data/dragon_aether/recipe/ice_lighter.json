@@ -1,0 +1,11 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "equipment",
+ "ingredients": [
+  "minecraft:iron_ingot",
+  "dragon_aether:ice_flint"
+ ],
+ "result": {
+  "id": "dragon_aether:ice_lighter"
+ }
+}

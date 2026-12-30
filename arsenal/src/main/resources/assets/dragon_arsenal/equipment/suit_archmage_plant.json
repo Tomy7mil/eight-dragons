@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "dragon_arsenal:suit_archmage_plant"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "dragon_arsenal:suit_archmage_plant"
+   }
+  ]
+ }
+}

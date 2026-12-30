@@ -1,0 +1,42 @@
+<image><drawings_earthdragon.png 15 22 276 95 169 63 1>
+<image><drawings_earthdragon.png 82 155 446 95 30 30 1>
+<image><drawings_earthdragon.png 254 13 0 172 72 52 1>
+
+
+
+
+
+
+
+§lIts breath§r is a storm of sand
+and stones. It slows and cracks
+armour: it protects less, and
+water and plant hurt you 25%
+more.
+
+And it throws whole boulders.
+
+
+
+
+
+
+
+
+
+
+
+
+§lSpikes and quakes.§r It calls
+spikes out of the ground, and if
+you come near it stomps and the
+earth rolls around it. The wave
+only hurts those who stand on it:
+jump.
+
+§lBefore every breath§r its chest
+swells for a second. That is the
+moment to get away.
+
+§lIt beats§r lightning and wind. §lIt
+§lfears§r water and plant.

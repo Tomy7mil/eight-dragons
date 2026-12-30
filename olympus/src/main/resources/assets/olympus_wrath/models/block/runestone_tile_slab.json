@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "olympus_wrath:block/runestone_tiles",
+    "top": "olympus_wrath:block/runestone_tiles",
+    "side": "olympus_wrath:block/runestone_tiles"
+  }
+}

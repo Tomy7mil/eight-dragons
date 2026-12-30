@@ -1,0 +1,8 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": "dragon_aether:aetherrack",
+ "result": {
+  "id": "dragon_aether:aetherrack_slab",
+  "count": 2
+ }
+}

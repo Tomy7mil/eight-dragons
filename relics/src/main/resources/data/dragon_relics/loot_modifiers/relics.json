@@ -1,0 +1,547 @@
+{
+  "type": "dragon_relics:relics",
+  "sources": [
+    {
+      "tables": [
+        "minecraft:chests/spawn_bonus_chest",
+        "minecraft:chests/igloo_chest",
+        "minecraft:chests/shipwreck_supply",
+        "minecraft:chests/shipwreck_map",
+        "minecraft:chests/underwater_ruin_small",
+        "minecraft:chests/abandoned_camp_common_chest",
+        "minecraft:chests/trial_chambers/corridor",
+        "minecraft:chests/trial_chambers/entrance",
+        "minecraft:chests/trial_chambers/supply"
+      ],
+      "common": 0.08,
+      "rare": 0.02
+    },
+    {
+      "tables": [
+        "minecraft:chests/village/village_armorer",
+        "minecraft:chests/village/village_cartographer",
+        "minecraft:chests/village/village_fletcher",
+        "minecraft:chests/village/village_mason",
+        "minecraft:chests/village/village_shepherd",
+        "minecraft:chests/village/village_tannery",
+        "minecraft:chests/village/village_temple",
+        "minecraft:chests/village/village_toolsmith",
+        "minecraft:chests/village/village_weaponsmith"
+      ],
+      "common": 0.08,
+      "rare": 0.015
+    },
+    {
+      "tables": [
+        "minecraft:chests/simple_dungeon",
+        "minecraft:chests/abandoned_mineshaft",
+        "minecraft:chests/pillager_outpost",
+        "minecraft:chests/ruined_portal",
+        "minecraft:chests/underwater_ruin_big",
+        "minecraft:chests/jungle_temple",
+        "minecraft:chests/trial_chambers/intersection",
+        "minecraft:chests/trial_chambers/reward_common",
+        "minecraft:chests/stronghold_corridor",
+        "minecraft:chests/stronghold_crossing",
+        "minecraft:chests/abandoned_camp_secret_chest"
+      ],
+      "common": 0.16,
+      "rare": 0.06,
+      "epic": 0.01
+    },
+    {
+      "tables": [
+        "minecraft:chests/desert_pyramid",
+        "minecraft:chests/shipwreck_treasure",
+        "minecraft:chests/buried_treasure",
+        "minecraft:chests/nether_bridge",
+        "minecraft:chests/bastion_bridge",
+        "minecraft:chests/bastion_other",
+        "minecraft:chests/bastion_hoglin_stable",
+        "minecraft:chests/stronghold_library",
+        "minecraft:chests/trial_chambers/reward_rare",
+        "minecraft:chests/trial_chambers/reward_ominous_common",
+        "iceandfire:chest/graveyard"
+      ],
+      "common": 0.12,
+      "rare": 0.14,
+      "epic": 0.03,
+      "legendary": 0.004
+    },
+    {
+      "tables": [
+        "minecraft:chests/woodland_mansion",
+        "minecraft:chests/end_city_treasure",
+        "minecraft:chests/ancient_city",
+        "minecraft:chests/ancient_city_ice_box",
+        "minecraft:chests/bastion_treasure",
+        "minecraft:chests/trial_chambers/reward_unique",
+        "minecraft:chests/trial_chambers/reward_ominous_rare",
+        "iceandfire:chest/cyclops_cave",
+        "iceandfire:chest/hydra_cave",
+        "iceandfire:chest/mausoleum_chest",
+        "iceandfire:chest/mausoleum_fire",
+        "iceandfire:chest/mausoleum_lightning",
+        "iceandfire:chest/mausoleum_water",
+        "iceandfire:chest/mausoleum_plant",
+        "iceandfire:chest/mausoleum_earth",
+        "iceandfire:chest/mausoleum_wind",
+        "iceandfire:chest/mausoleum_arcane"
+      ],
+      "common": 0.06,
+      "rare": 0.16,
+      "epic": 0.09,
+      "legendary": 0.02
+    },
+    {
+      "tables": [
+        "minecraft:chests/trial_chambers/reward_ominous_unique"
+      ],
+      "rare": 0.2,
+      "epic": 0.3,
+      "legendary": 0.08
+    },
+    {
+      "tables": [
+        "dragon_deep:chests/titan_skull",
+        "dragon_deep:chests/lighthouse",
+        "dragon_deep:chests/hanging_house"
+      ],
+      "common": 0.06,
+      "rare": 0.12,
+      "epic": 0.06,
+      "legendary": 0.012
+    },
+    {
+      "tables": [
+        "iceandfire:chest/fire_dragon_roost",
+        "iceandfire:chest/ice_dragon_roost",
+        "iceandfire:chest/lightning_dragon_roost",
+        "iceandfire:chest/water_dragon_roost",
+        "iceandfire:chest/plant_dragon_roost",
+        "iceandfire:chest/earth_dragon_roost",
+        "iceandfire:chest/wind_dragon_roost"
+      ],
+      "common": 0.12,
+      "rare": 0.1,
+      "epic": 0.02
+    },
+    {
+      "tables": [
+        "iceandfire:chest/fire_dragon_male_cave",
+        "iceandfire:chest/ice_dragon_male_cave",
+        "iceandfire:chest/lightning_dragon_male_cave",
+        "iceandfire:chest/water_dragon_male_cave",
+        "iceandfire:chest/plant_dragon_male_cave",
+        "iceandfire:chest/earth_dragon_male_cave",
+        "iceandfire:chest/wind_dragon_male_cave"
+      ],
+      "common": 0.08,
+      "rare": 0.16,
+      "epic": 0.06,
+      "legendary": 0.01
+    },
+    {
+      "tables": [
+        "iceandfire:chest/fire_dragon_female_cave",
+        "iceandfire:chest/ice_dragon_female_cave",
+        "iceandfire:chest/lightning_dragon_female_cave",
+        "iceandfire:chest/water_dragon_female_cave",
+        "iceandfire:chest/plant_dragon_female_cave",
+        "iceandfire:chest/earth_dragon_female_cave",
+        "iceandfire:chest/wind_dragon_female_cave"
+      ],
+      "common": 0.08,
+      "rare": 0.18,
+      "epic": 0.08,
+      "legendary": 0.015
+    },
+    {
+      "tables": [
+        "iceandfire:chest/fire_dragon_male_cave",
+        "iceandfire:chest/fire_dragon_female_cave"
+      ],
+      "own": "dragon_relics:relics/set_fire",
+      "chance": 0.1
+    },
+    {
+      "tables": [
+        "iceandfire:chest/ice_dragon_male_cave",
+        "iceandfire:chest/ice_dragon_female_cave"
+      ],
+      "own": "dragon_relics:relics/set_ice",
+      "chance": 0.1
+    },
+    {
+      "tables": [
+        "iceandfire:chest/lightning_dragon_male_cave",
+        "iceandfire:chest/lightning_dragon_female_cave"
+      ],
+      "own": "dragon_relics:relics/set_lightning",
+      "chance": 0.1
+    },
+    {
+      "tables": [
+        "iceandfire:chest/water_dragon_male_cave",
+        "iceandfire:chest/water_dragon_female_cave"
+      ],
+      "own": "dragon_relics:relics/set_water",
+      "chance": 0.1
+    },
+    {
+      "tables": [
+        "iceandfire:chest/plant_dragon_male_cave",
+        "iceandfire:chest/plant_dragon_female_cave"
+      ],
+      "own": "dragon_relics:relics/set_plant",
+      "chance": 0.1
+    },
+    {
+      "tables": [
+        "iceandfire:chest/earth_dragon_male_cave",
+        "iceandfire:chest/earth_dragon_female_cave"
+      ],
+      "own": "dragon_relics:relics/set_earth",
+      "chance": 0.1
+    },
+    {
+      "tables": [
+        "iceandfire:chest/wind_dragon_male_cave",
+        "iceandfire:chest/wind_dragon_female_cave"
+      ],
+      "own": "dragon_relics:relics/set_wind",
+      "chance": 0.1
+    },
+    {
+      "tables": [
+        "iceandfire:entities/dragon/fire_dragon_male",
+        "iceandfire:entities/dragon/fire_dragon_female",
+        "iceandfire:entities/dragon/ice_dragon_male",
+        "iceandfire:entities/dragon/ice_dragon_female",
+        "iceandfire:entities/dragon/lightning_dragon_male",
+        "iceandfire:entities/dragon/lightning_dragon_female",
+        "iceandfire:entities/dragon/water_dragon_male",
+        "iceandfire:entities/dragon/water_dragon_female",
+        "iceandfire:entities/dragon/plant_dragon_male",
+        "iceandfire:entities/dragon/plant_dragon_female",
+        "iceandfire:entities/dragon/earth_dragon_male",
+        "iceandfire:entities/dragon/earth_dragon_female",
+        "iceandfire:entities/dragon/wind_dragon_male",
+        "iceandfire:entities/dragon/wind_dragon_female"
+      ],
+      "creature": true,
+      "rare": 0.2,
+      "epic": 0.12,
+      "legendary": 0.03
+    },
+    {
+      "tables": [
+        "iceandfire:entities/dragon/fire_dragon_male",
+        "iceandfire:entities/dragon/fire_dragon_female"
+      ],
+      "creature": true,
+      "own": "dragon_relics:relics/set_fire",
+      "chance": 0.3
+    },
+    {
+      "tables": [
+        "iceandfire:entities/dragon/ice_dragon_male",
+        "iceandfire:entities/dragon/ice_dragon_female"
+      ],
+      "creature": true,
+      "own": "dragon_relics:relics/set_ice",
+      "chance": 0.3
+    },
+    {
+      "tables": [
+        "iceandfire:entities/dragon/lightning_dragon_male",
+        "iceandfire:entities/dragon/lightning_dragon_female"
+      ],
+      "creature": true,
+      "own": "dragon_relics:relics/set_lightning",
+      "chance": 0.3
+    },
+    {
+      "tables": [
+        "iceandfire:entities/dragon/water_dragon_male",
+        "iceandfire:entities/dragon/water_dragon_female"
+      ],
+      "creature": true,
+      "own": "dragon_relics:relics/set_water",
+      "chance": 0.3
+    },
+    {
+      "tables": [
+        "iceandfire:entities/dragon/plant_dragon_male",
+        "iceandfire:entities/dragon/plant_dragon_female"
+      ],
+      "creature": true,
+      "own": "dragon_relics:relics/set_plant",
+      "chance": 0.3
+    },
+    {
+      "tables": [
+        "iceandfire:entities/dragon/earth_dragon_male",
+        "iceandfire:entities/dragon/earth_dragon_female"
+      ],
+      "creature": true,
+      "own": "dragon_relics:relics/set_earth",
+      "chance": 0.3
+    },
+    {
+      "tables": [
+        "iceandfire:entities/dragon/wind_dragon_male",
+        "iceandfire:entities/dragon/wind_dragon_female"
+      ],
+      "creature": true,
+      "own": "dragon_relics:relics/set_wind",
+      "chance": 0.3
+    },
+    {
+      "tables": [
+        "minecraft:entities/wither",
+        "minecraft:entities/warden"
+      ],
+      "creature": true,
+      "epic": 1,
+      "legendary": 0.3
+    },
+    {
+      "tables": [
+        "minecraft:entities/elder_guardian",
+        "iceandfire:entities/hydra",
+        "iceandfire:entities/gorgon"
+      ],
+      "creature": true,
+      "rare": 0.5,
+      "epic": 0.15,
+      "legendary": 0.02
+    },
+    {
+      "tables": [
+        "iceandfire:entities/cyclops",
+        "iceandfire:entities/sea_serpent",
+        "iceandfire:entities/dread_lich",
+        "minecraft:entities/evoker",
+        "minecraft:entities/ravager"
+      ],
+      "creature": true,
+      "common": 0.1,
+      "rare": 0.15,
+      "epic": 0.04,
+      "legendary": 0.005
+    },
+    {
+      "tables": [
+        "iceandfire:entities/gorgon"
+      ],
+      "creature": true,
+      "own": "dragon_relics:relics/one/gorgon_medallion",
+      "chance": 0.2
+    },
+    {
+      "tables": [
+        "iceandfire:entities/siren"
+      ],
+      "creature": true,
+      "own": "dragon_relics:relics/one/siren_tear",
+      "chance": 0.08
+    },
+    {
+      "tables": [
+        "iceandfire:entities/hydra"
+      ],
+      "creature": true,
+      "own": "dragon_relics:relics/one/hydra_necklace",
+      "chance": 0.2
+    },
+    {
+      "tables": [
+        "iceandfire:entities/cyclops"
+      ],
+      "creature": true,
+      "own": "dragon_relics:relics/one/cyclops_eye",
+      "chance": 0.2
+    },
+    {
+      "tables": [
+        "iceandfire:entities/dread_lich"
+      ],
+      "creature": true,
+      "own": "dragon_relics:relics/one/dread_crown",
+      "chance": 0.1
+    },
+    {
+      "tables": [
+        "iceandfire:entities/amphithere"
+      ],
+      "creature": true,
+      "own": "dragon_relics:relics/one/amphithere_cape",
+      "chance": 0.06
+    },
+    {
+      "tables": [
+        "iceandfire:entities/hippogryph"
+      ],
+      "creature": true,
+      "own": "dragon_relics:relics/one/hippogryph_cape",
+      "chance": 0.06
+    },
+    {
+      "tables": [
+        "iceandfire:entities/stymphalian_bird"
+      ],
+      "creature": true,
+      "own": "dragon_relics:relics/one/stymphalian_cape",
+      "chance": 0.05
+    },
+    {
+      "tables": [
+        "iceandfire:entities/troll_forest",
+        "iceandfire:entities/troll_frost",
+        "iceandfire:entities/troll_mountain"
+      ],
+      "creature": true,
+      "own": "dragon_relics:relics/one/troll_cape",
+      "chance": 0.08
+    },
+    {
+      "tables": [
+        "iceandfire:entities/ghost"
+      ],
+      "creature": true,
+      "own": "dragon_relics:relics/one/soul_lantern",
+      "chance": 0.05
+    },
+    {
+      "tables": [
+        "iceandfire:entities/pixie"
+      ],
+      "creature": true,
+      "own": "dragon_relics:relics/one/pixie_lamp",
+      "chance": 0.04
+    },
+    {
+      "tables": [
+        "iceandfire:entities/sea_serpent"
+      ],
+      "creature": true,
+      "own": "dragon_relics:relics/one/serpent_belt",
+      "chance": 0.15
+    },
+    {
+      "tables": [
+        "iceandfire:entities/deathworm_red_giant",
+        "iceandfire:entities/deathworm_tan_giant",
+        "iceandfire:entities/deathworm_white_giant"
+      ],
+      "creature": true,
+      "own": "dragon_relics:relics/one/quake_boots",
+      "chance": 0.12
+    },
+    {
+      "tables": [
+        "iceandfire:entities/cockatrice"
+      ],
+      "creature": true,
+      "own": "dragon_relics:relics/one/mirror_charm",
+      "chance": 0.06
+    },
+    {
+      "tables": [
+        "minecraft:entities/warden"
+      ],
+      "creature": true,
+      "own": "dragon_relics:relics/one/silent_boots",
+      "chance": 0.5
+    },
+    {
+      "tables": [
+        "minecraft:entities/elder_guardian"
+      ],
+      "creature": true,
+      "own": "dragon_relics:relics/one/water_necklace",
+      "chance": 0.25
+    },
+    {
+      "tables": [
+        "minecraft:entities/wither"
+      ],
+      "creature": true,
+      "own": "dragon_relics:relics/one/blood_vial",
+      "chance": 0.5
+    },
+    {
+      "tables": [
+        "minecraft:entities/breeze"
+      ],
+      "creature": true,
+      "own": "dragon_relics:relics/one/wind_anklets",
+      "chance": 0.03
+    },
+    {
+      "tables": [
+        "minecraft:entities/ravager"
+      ],
+      "creature": true,
+      "own": "dragon_relics:relics/one/ram_horns",
+      "chance": 0.15
+    },
+    {
+      "tables": [
+        "minecraft:entities/piglin_brute"
+      ],
+      "creature": true,
+      "own": "dragon_relics:relics/one/greed_ring",
+      "chance": 0.1
+    },
+    {
+      "tables": [
+        "minecraft:entities/evoker"
+      ],
+      "creature": true,
+      "own": "dragon_relics:relics/one/lucky_die",
+      "chance": 0.15
+    },
+    {
+      "tables": [
+        "minecraft:entities/cave_spider"
+      ],
+      "creature": true,
+      "own": "dragon_relics:relics/one/spider_cape",
+      "chance": 0.01
+    },
+    {
+      "tables": [
+        "minecraft:entities/witch"
+      ],
+      "creature": true,
+      "own": "dragon_relics:relics/one/alchemist_belt",
+      "chance": 0.03
+    },
+    {
+      "tables": [
+        "minecraft:entities/enderman"
+      ],
+      "creature": true,
+      "own": "dragon_relics:relics/one/void_ring",
+      "chance": 0.001
+    },
+    {
+      "tables": [
+        "minecraft:entities/blaze"
+      ],
+      "creature": true,
+      "own": "dragon_relics:relics/one/ember_boots",
+      "chance": 0.01
+    },
+    {
+      "tables": [
+        "minecraft:entities/stray"
+      ],
+      "creature": true,
+      "own": "dragon_relics:relics/one/hawk_ring",
+      "chance": 0.01
+    }
+  ]
+}

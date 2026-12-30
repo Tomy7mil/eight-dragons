@@ -1,0 +1,150 @@
+{
+ "type": "minecraft:entity",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "dragon_aether:solstice_star"
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "dragon_aether:aetherite_scrap",
+     "modifier": [
+      {
+       "type": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 2,
+        "max": 4
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rolls": {
+    "type": "minecraft:uniform",
+    "min": 2,
+    "max": 3
+   },
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "dragon_aether:aetherite_ingot",
+     "weight": 3
+    },
+    {
+     "type": "minecraft:item",
+     "name": "iceandfire:silver_block",
+     "weight": 5,
+     "modifier": [
+      {
+       "type": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 3,
+        "max": 8
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:diamond_block",
+     "weight": 4,
+     "modifier": [
+      {
+       "type": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 2
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "dragon_aether:starstone",
+     "weight": 3,
+     "modifier": [
+      {
+       "type": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 8,
+        "max": 20
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:enchanted_golden_apple",
+     "weight": 2
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:book",
+     "weight": 3,
+     "modifier": [
+      {
+       "type": "minecraft:enchant_with_levels",
+       "levels": {
+        "type": "minecraft:uniform",
+        "min": 30,
+        "max": 40
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "condition": {
+    "type": "minecraft:random_chance",
+    "chance": 0.5
+   },
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "dragon_relics:ice_necklace"
+    },
+    {
+     "type": "minecraft:item",
+     "name": "dragon_relics:ice_belt"
+    },
+    {
+     "type": "minecraft:item",
+     "name": "dragon_relics:echo_ring"
+    },
+    {
+     "type": "minecraft:item",
+     "name": "dragon_relics:phoenix_amulet"
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "condition": {
+    "type": "minecraft:random_chance",
+    "chance": 0.35
+   },
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "dragon_aether:disc_aether"
+    }
+   ]
+  }
+ ]
+}

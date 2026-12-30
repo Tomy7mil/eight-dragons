@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:brewing",
+ "input": {
+  "item": "minecraft:splash_potion",
+  "potion_contents": {
+   "potions": "dragon_aether:rime_edge"
+  }
+ },
+ "output": {
+  "components": {
+   "minecraft:potion_contents": {
+    "potion": "dragon_aether:strong_rime_edge"
+   }
+  },
+  "id": "minecraft:splash_potion"
+ },
+ "reagent": {
+  "item": "dragon_aether:starstone_dust"
+ }
+}

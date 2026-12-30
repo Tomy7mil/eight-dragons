@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "spartan_weaponry_unofficial:javelin",
+  "ingredients": [
+    "spartanfire:dragon_bone_javelin",
+    "iceandfire:plant_dragon_blood"
+  ],
+  "result": {
+    "count": 1,
+    "id": "spartanfire:plant_dragon_bone_javelin"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "javelin"
+      ]
+    }
+  ]
+}

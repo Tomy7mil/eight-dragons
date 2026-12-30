@@ -1,0 +1,29 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "oil"
+      ]
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "minecraft:slime_ball",
+    "minecraft:glass_bottle",
+    "minecraft:glass_bottle",
+    "minecraft:glass_bottle"
+  ],
+  "result": {
+    "components": {
+      "minecraft:custom_data": {
+        "Oil": {
+          "Effect": "spartan_weaponry_unofficial:none"
+        }
+      }
+    },
+    "count": 3,
+    "id": "spartan_weaponry_unofficial:weapon_oil"
+  }
+}

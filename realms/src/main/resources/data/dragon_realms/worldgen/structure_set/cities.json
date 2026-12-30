@@ -1,0 +1,18 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 918273643,
+    "spacing": 48,
+    "separation": 24
+  },
+  "structures": [
+    {
+      "structure": "dragon_realms:city_catholic",
+      "weight": 1
+    },
+    {
+      "structure": "dragon_realms:city_satanic",
+      "weight": 1
+    }
+  ]
+}

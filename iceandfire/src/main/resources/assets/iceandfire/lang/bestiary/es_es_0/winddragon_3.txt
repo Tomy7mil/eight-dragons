@@ -1,0 +1,57 @@
+<item><iceandfire:dragonscales_cirrus,iceandfire:dragonscales_dusk,iceandfire:dragonscales_zephyr,iceandfire:dragonscales_tempest 0 208 16 0.5>
+<item><iceandfire:dragonbone 0 226 16 0.5>
+<item><iceandfire:wind_dragon_blood 0 244 16 0.5>
+<item><iceandfire:wind_dragon_heart 0 262 16 0.5>
+<item><iceandfire:wind_dragon_flesh 0 280 16 0.5>
+<item><iceandfire:dragon_skull_wind 0 298 16 0.5>
+<item><iceandfire:breeze_lily 0 316 16 0.5>
+<item><iceandfire:wind_stew 0 334 16 0.5>
+<item><iceandfire:summoning_crystal_wind 0 352 16 0.5>
+<item><iceandfire:armor_cirrus_helmet,iceandfire:armor_dusk_helmet,iceandfire:armor_zephyr_helmet,iceandfire:armor_tempest_helmet 0 208 35 0.5>
+<item><iceandfire:armor_cirrus_chestplate,iceandfire:armor_dusk_chestplate,iceandfire:armor_zephyr_chestplate,iceandfire:armor_tempest_chestplate 0 226 35 0.5>
+<item><iceandfire:armor_cirrus_leggings,iceandfire:armor_dusk_leggings,iceandfire:armor_zephyr_leggings,iceandfire:armor_tempest_leggings 0 244 35 0.5>
+<item><iceandfire:armor_cirrus_boots,iceandfire:armor_dusk_boots,iceandfire:armor_zephyr_boots,iceandfire:armor_tempest_boots 0 262 35 0.5>
+<item><iceandfire:dragonbone_sword_wind 0 280 35 0.5>
+<item><iceandfire:dragonsteel_wind_ingot 0 298 35 0.5>
+<item><iceandfire:dragonsteel_wind_sword 0 316 35 0.5>
+<item><iceandfire:dragonforge_wind_core 0 334 35 0.5>
+<item><iceandfire:dragonforge_wind_brick 0 352 35 0.5>
+§lLo que queda.§r Un cuerpo da
+escamas, huesos, carne, un
+corazón y el cráneo, con la mano
+vacía. La sangre se saca con
+frascos, antes de llegar al
+corazón.
+
+Su carne da velocidad y te hace
+caer como una pluma.
+
+§lCon su sangre,§r las armas de
+hueso dejan a la deriva y lanzan
+por los aires.
+
+Su lirio, el de la brisa, crece en
+prados, cerezales y colinas
+ventosas.
+
+
+
+
+
+
+
+
+§lCuatro piezas§r de su armadura
+dan un 25 % más de daño con su
+elemento, la mitad del que recibes
+de él, y además: saltas más alto,
+las caídas no te hacen daño y
+nada te deja a la deriva.
+
+§lSu forja§r pide ladrillos de sus
+escamas y su propio aliento. Con
+hierro y su sangre da acero
+dracónico.
+
+§lSu mausoleo§r es una sala blanca
+sobre arcos.

@@ -1,0 +1,41 @@
+<image><drawings_hatchlings.png 46 60 0 61 102 71 1>
+<link><12.2 135.9 168 22 dragoneggs>
+<text><207.9 163 0.945 3A741C 0 §lTodo lo que vale>
+<item><minecraft:moss_block 0 166 139 0.625>
+<item><minecraft:pale_moss_block 0 186 139 0.625>
+<item><minecraft:moss_carpet 0 205 139 0.625>
+<item><minecraft:azalea 0 224 139 0.625>
+<item><minecraft:flowering_azalea 0 243 139 0.625>
+<item><minecraft:oak_leaves,minecraft:birch_leaves,minecraft:cherry_leaves,minecraft:mangrove_leaves 0 262 139 0.625>
+Con las hojas, cuidado: las de un
+árbol que has talado se secan, y
+el huevo acaba en el suelo.
+
+
+
+
+
+
+
+
+
+Lo que come y cómo crece está
+en «Huevos y crías».
+
+
+
+
+
+
+§lDónde:§r sobre musgo, una capa de
+musgo, una azalea u hojas que
+hayas puesto tú.
+
+§lCuánto:§r seis minutos con alguien
+cerca, también bajo techo.
+
+§lSe para:§r si el musgo o las hojas
+faltan.
+
+§lNo le sirven:§r la hierba, la tierra
+ni el heno.

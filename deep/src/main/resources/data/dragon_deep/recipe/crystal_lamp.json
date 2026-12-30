@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "pattern": [
+  " s ",
+  "scs",
+  " s "
+ ],
+ "key": {
+  "s": "dragon_deep:resonant_shard",
+  "c": "dragon_deep:singing_crystal"
+ },
+ "result": {
+  "id": "dragon_deep:crystal_lamp",
+  "count": 2
+ }
+}

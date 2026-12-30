@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "olympus_wrath:stygian_marble_tiles",
+  "result": {
+    "id": "olympus_wrath:stygian_marble_tile_slab",
+    "count": 2
+  }
+}

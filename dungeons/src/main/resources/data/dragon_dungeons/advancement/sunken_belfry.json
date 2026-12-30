@@ -1,0 +1,28 @@
+{
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "minecraft:bell"
+    },
+    "title": {
+      "translate": "advancement.dragon_dungeons.sunken_belfry"
+    },
+    "description": {
+      "translate": "advancement.dragon_dungeons.sunken_belfry.desc"
+    },
+    "frame": "goal"
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "dragon_dungeons:tenth_floor",
+  "rewards": {
+    "experience": 300
+  }
+}

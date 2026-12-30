@@ -1,0 +1,32 @@
+{
+  "parent": "olympus_wrath:minotaur",
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "olympus_wrath:ariadne_thread"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "olympus_wrath:ariadne_thread"
+    },
+    "title": {
+      "translate": "advancement.olympus_wrath.thread"
+    },
+    "description": {
+      "translate": "advancement.olympus_wrath.thread.desc"
+    },
+    "frame": "task"
+  },
+  "requirements": [
+    [
+      "has"
+    ]
+  ]
+}

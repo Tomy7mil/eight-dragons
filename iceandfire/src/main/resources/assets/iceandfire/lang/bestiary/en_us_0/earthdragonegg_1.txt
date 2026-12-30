@@ -1,0 +1,42 @@
+<image><drawings_hatchlings.png 46 60 103 61 102 57 1>
+<link><12.2 135.9 168 22 dragoneggs>
+<text><207.9 163 0.945 8A5A22 0 §lAll that works>
+<item><minecraft:mud 0 166 139 0.625>
+<item><minecraft:packed_mud 0 186 139 0.625>
+<item><minecraft:clay 0 205 139 0.625>
+<item><minecraft:terracotta,minecraft:red_terracotta,minecraft:yellow_terracotta,minecraft:light_blue_terracotta 0 224 139 0.625>
+<item><minecraft:calcite 0 243 139 0.625>
+<item><minecraft:dripstone_block 0 262 139 0.625>
+<item><minecraft:amethyst_block 0 282 139 0.625>
+Six minutes later it opened with the
+noise of a stone that splits, and
+two very small horns looked out.
+
+
+
+
+
+
+
+
+
+What it eats and how it grows is
+told in "Eggs and Hatchlings".
+
+
+
+
+
+
+§lWhere:§r on mud, packed mud, clay,
+terracotta of any colour, calcite,
+dripstone or amethyst.
+
+§lHow long:§r six minutes with
+somebody near, under a roof too.
+
+§lIt stops:§r if the block under it is
+taken away.
+
+§lDoes not work:§r stone, dirt, sand
+or gravel.

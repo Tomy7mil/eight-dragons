@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    [
+      "spartan_weaponry_unofficial:spider_head",
+      "spartan_weaponry_unofficial:cave_spider_head"
+    ]
+  ],
+  "result": {
+    "count": 4,
+    "id": "minecraft:spider_eye"
+  }
+}

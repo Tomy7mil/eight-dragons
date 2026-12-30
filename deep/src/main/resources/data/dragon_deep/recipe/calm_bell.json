@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "ggg",
+  "gng",
+  "fnf"
+ ],
+ "key": {
+  "g": "minecraft:gold_ingot",
+  "n": "dragon_deep:pure_note",
+  "f": "dragon_deep:hush_felt"
+ },
+ "result": {
+  "id": "dragon_deep:calm_bell"
+ }
+}

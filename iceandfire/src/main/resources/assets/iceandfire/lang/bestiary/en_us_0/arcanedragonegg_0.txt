@@ -1,0 +1,48 @@
+<item><minecraft:enchanting_table 0 89 40 1.5>
+<image><drawings_arcanedragon.png 279 100 148 169 24 33 1>
+<image><drawings_arcanedragon.png 236 99 173 169 110 66 1>
+<image><drawings_arcanedragon.png 28 69 73 169 24 33 1>
+<image><drawings_arcanedragon.png 66 69 98 169 24 33 1>
+<image><drawings_arcanedragon.png 104 69 123 169 24 33 1>
+<image><drawings_arcanedragon.png 142 69 148 169 24 33 1>
+Nobody has seen a nest of
+arcane dragons, because there is
+none. The father of them all is the
+dragon of the End.
+
+
+
+
+
+Each time that he falls, everyone
+who was on his island gets an egg,
+and so do those who died in the
+fight. There are midnight, starlight,
+astral and nebula ones.
+
+
+
+
+
+
+It hummed softly, and books
+opened by themselves as it went
+by.
+
+What this egg lacks is magic. I
+found some in two places: on an
+enchanting table and in the heart
+of a geode.
+
+
+
+
+
+
+
+
+
+Some stars began to turn around
+it: that is the sign that it is
+comfortable. After six minutes it
+opened.

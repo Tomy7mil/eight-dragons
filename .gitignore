@@ -1,0 +1,10 @@
+build/
+!realms/src/main/java/dragonrealms/build/
+.gradle/
+run/
+runs/
+out/
+.idea/
+*.iml
+.kotlin/
+__pycache__/

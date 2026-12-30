@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XXX",
+    "GGG",
+    "XXX"
+  ],
+  "key": {
+    "X": "olympus_wrath:polished_stygian_marble",
+    "G": "minecraft:gold_nugget"
+  },
+  "result": {
+    "id": "olympus_wrath:stygian_marble_frieze",
+    "count": 6
+  }
+}

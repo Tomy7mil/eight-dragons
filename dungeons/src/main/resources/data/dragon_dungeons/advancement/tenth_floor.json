@@ -1,0 +1,28 @@
+{
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "minecraft:ladder"
+    },
+    "title": {
+      "translate": "advancement.dragon_dungeons.tenth_floor"
+    },
+    "description": {
+      "translate": "advancement.dragon_dungeons.tenth_floor.desc"
+    },
+    "frame": "goal"
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "dragon_dungeons:root",
+  "rewards": {
+    "experience": 100
+  }
+}

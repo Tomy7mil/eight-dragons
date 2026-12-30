@@ -1,0 +1,15 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "MMM",
+  "J J"
+ ],
+ "key": {
+  "M": "minecraft:copper_ingot",
+  "J": "dragon_arsenal:feathered_leather"
+ },
+ "result": {
+  "id": "dragon_arsenal:copper_archer_helmet"
+ }
+}

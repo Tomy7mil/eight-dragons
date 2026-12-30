@@ -1,0 +1,71 @@
+<text><14.2 25 0.945 8A5A22 0 §l1>
+<text><25.2 25 0.945 8A5A22 0 §l0-24 días>
+<text><25.2 34.45 0.945 303030 0 Muerde, y poco más. Clic con la>
+<text><25.2 43.9 0.945 303030 0 mano vacía y sube a tu hombro;>
+<text><25.2 53.35 0.945 303030 0 si te agachas, baja.>
+<text><14.2 67.8 0.945 8A5A22 0 §l2>
+<text><25.2 67.8 0.945 8A5A22 0 §l25-49 días>
+<text><25.2 77.25 0.945 303030 0 Su primer aliento, aún débil. Se>
+<text><25.2 86.7 0.945 303030 0 deja acariciar.>
+<text><14.2 101.15 0.945 8A5A22 0 §l3>
+<text><25.2 101.15 0.945 8A5A22 0 §l50-74 días>
+<text><25.2 110.6 0.945 303030 0 Ya te lleva en el lomo, y ahora>
+<text><25.2 120.05 0.945 303030 0 también lanza bolas.>
+<text><14.2 134.5 0.945 8A5A22 0 §l4>
+<text><25.2 134.5 0.945 8A5A22 0 §l75-99 días>
+<text><25.2 143.95 0.945 303030 0 Adulto: ya puede tener crías.>
+<text><14.2 158.4 0.945 8A5A22 0 §l5>
+<text><25.2 158.4 0.945 8A5A22 0 §l100-128 días>
+<text><25.2 167.85 0.945 303030 0 Lo más grande y fuerte que>
+<text><25.2 177.3 0.945 303030 0 llegará a ser.>
+<text><14.2 192.75 0.945 6B5636 0 Su vida va subiendo de 24 a 500.>
+<item><minecraft:bone 0 246 81 0.5>
+<item><minecraft:porkchop,minecraft:beef,minecraft:mutton,minecraft:chicken 0 246 98 0.5>
+<item><minecraft:bone 0 246 115 0.5>
+<item><minecraft:porkchop,minecraft:beef,minecraft:mutton,minecraft:chicken 0 263 81 0.5>
+<item><minecraft:bone 0 263 98 0.5>
+<item><minecraft:porkchop,minecraft:beef,minecraft:mutton,minecraft:chicken 0 263 115 0.5>
+<item><minecraft:bone 0 280 81 0.5>
+<item><minecraft:porkchop,minecraft:beef,minecraft:mutton,minecraft:chicken 0 280 98 0.5>
+<item><minecraft:bone 0 280 115 0.5>
+<image><drawings_signs.png 302 101 51 0 14 9 1>
+<item><iceandfire:dragon_meal 0 215 62 0.75>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+§lQue crezca§r
+Un día suyo son 20 minutos
+contigo cerca. Cada comida de
+dragón que le das de la mano le
+suma un día: con 50 ya te lleva. La
+habilidad Crianza ayuda.
+
+
+
+
+
+
+
+§lQue coma§r
+Carne cruda o asada, de la mano
+o del suelo; los de hielo y agua,
+también pescado. Le cura, pero no
+le hace crecer. Con hambre no
+enferma: sale a cazar.

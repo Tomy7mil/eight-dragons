@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "olympus_wrath:silver_arm_ring"
+  ],
+  "result": {
+    "id": "iceandfire:silver_ingot",
+    "count": 3
+  }
+}

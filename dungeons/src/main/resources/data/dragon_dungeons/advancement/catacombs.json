@@ -1,0 +1,28 @@
+{
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "minecraft:skeleton_skull"
+    },
+    "title": {
+      "translate": "advancement.dragon_dungeons.catacombs"
+    },
+    "description": {
+      "translate": "advancement.dragon_dungeons.catacombs.desc"
+    },
+    "frame": "goal"
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "dragon_dungeons:tenth_floor",
+  "rewards": {
+    "experience": 300
+  }
+}

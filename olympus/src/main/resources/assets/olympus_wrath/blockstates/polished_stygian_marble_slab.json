@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "olympus_wrath:block/polished_stygian_marble_slab"
+    },
+    "type=top": {
+      "model": "olympus_wrath:block/polished_stygian_marble_slab_top"
+    },
+    "type=double": {
+      "model": "olympus_wrath:block/polished_stygian_marble"
+    }
+  }
+}

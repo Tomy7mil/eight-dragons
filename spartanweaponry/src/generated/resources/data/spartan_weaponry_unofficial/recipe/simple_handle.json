@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "#c:rods/wooden",
+    "#c:grass"
+  ],
+  "result": {
+    "count": 1,
+    "id": "spartan_weaponry_unofficial:simple_handle"
+  }
+}

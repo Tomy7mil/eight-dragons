@@ -1,0 +1,10 @@
+{
+  "type": "dragon_grimoires:add_scrolls",
+  "tier": 1,
+  "school": "arcane",
+  "tables": {
+    "minecraft:chests/end_city_treasure": 0.4,
+    "minecraft:chests/ancient_city": 0.35,
+    "minecraft:chests/stronghold_library": 0.4
+  }
+}

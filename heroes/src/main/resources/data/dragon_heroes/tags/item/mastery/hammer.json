@@ -1,0 +1,49 @@
+{
+  "values": [
+    "minecraft:mace",
+    {
+      "id": "#spartan_weaponry_unofficial:warhammers",
+      "required": false
+    },
+    {
+      "id": "#spartan_weaponry_unofficial:battle_hammers",
+      "required": false
+    },
+    {
+      "id": "#spartan_weaponry_unofficial:flanged_maces",
+      "required": false
+    },
+    {
+      "id": "#spartan_weaponry_unofficial:clubs",
+      "required": false
+    },
+    {
+      "id": "#spartan_weaponry_unofficial:quarterstaves",
+      "required": false
+    },
+    {
+      "id": "iceandfire:troll_weapon_column",
+      "required": false
+    },
+    {
+      "id": "iceandfire:troll_weapon_column_forest",
+      "required": false
+    },
+    {
+      "id": "iceandfire:troll_weapon_column_frost",
+      "required": false
+    },
+    {
+      "id": "iceandfire:troll_weapon_hammer",
+      "required": false
+    },
+    {
+      "id": "iceandfire:troll_weapon_trunk",
+      "required": false
+    },
+    {
+      "id": "iceandfire:troll_weapon_trunk_frost",
+      "required": false
+    }
+  ]
+}

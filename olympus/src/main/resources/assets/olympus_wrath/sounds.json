@@ -1,0 +1,138 @@
+{
+  "garm.howl": {
+    "subtitle": "subtitles.olympus_wrath.garm.howl",
+    "sounds": [
+      "olympus_wrath:north/garm_howl_1",
+      "olympus_wrath:north/garm_howl_2"
+    ]
+  },
+  "garm.growl": {
+    "subtitle": "subtitles.olympus_wrath.garm.growl",
+    "sounds": [
+      "olympus_wrath:north/garm_growl_1",
+      "olympus_wrath:north/garm_growl_2"
+    ]
+  },
+  "garm.chain": {
+    "subtitle": "subtitles.olympus_wrath.garm.chain",
+    "sounds": [
+      "olympus_wrath:north/garm_chain_1",
+      "olympus_wrath:north/garm_chain_2",
+      "olympus_wrath:north/garm_chain_3"
+    ]
+  },
+  "garm.chain_break": {
+    "subtitle": "subtitles.olympus_wrath.garm.chain_break",
+    "sounds": [
+      "olympus_wrath:north/garm_chain_break"
+    ]
+  },
+  "loki.laugh": {
+    "subtitle": "subtitles.olympus_wrath.loki.laugh",
+    "sounds": [
+      "olympus_wrath:north/loki_laugh_1",
+      "olympus_wrath:north/loki_laugh_2"
+    ]
+  },
+  "loki.cry": {
+    "subtitle": "subtitles.olympus_wrath.loki.cry",
+    "sounds": [
+      "olympus_wrath:north/loki_cry"
+    ]
+  },
+  "loki.snap": {
+    "subtitle": "subtitles.olympus_wrath.loki.snap",
+    "sounds": [
+      "olympus_wrath:north/loki_snap"
+    ]
+  },
+  "loki.buzz": {
+    "subtitle": "subtitles.olympus_wrath.loki.buzz",
+    "sounds": [
+      "olympus_wrath:north/loki_buzz"
+    ]
+  },
+  "thor.laugh": {
+    "subtitle": "subtitles.olympus_wrath.thor.laugh",
+    "sounds": [
+      "olympus_wrath:north/thor_laugh_1",
+      "olympus_wrath:north/thor_laugh_2"
+    ]
+  },
+  "thor.shout": {
+    "subtitle": "subtitles.olympus_wrath.thor.shout",
+    "sounds": [
+      "olympus_wrath:north/thor_shout_1",
+      "olympus_wrath:north/thor_shout_2"
+    ]
+  },
+  "thor.hammer": {
+    "subtitle": "subtitles.olympus_wrath.thor.hammer",
+    "sounds": [
+      "olympus_wrath:north/thor_hammer"
+    ]
+  },
+  "thor.throw": {
+    "subtitle": "subtitles.olympus_wrath.thor.throw",
+    "sounds": [
+      "olympus_wrath:north/thor_throw"
+    ]
+  },
+  "thor.goats": {
+    "subtitle": "subtitles.olympus_wrath.thor.goats",
+    "sounds": [
+      "olympus_wrath:north/thor_goats"
+    ]
+  },
+  "odin.horn": {
+    "subtitle": "subtitles.olympus_wrath.odin.horn",
+    "sounds": [
+      "olympus_wrath:north/odin_horn"
+    ]
+  },
+  "odin.raven": {
+    "subtitle": "subtitles.olympus_wrath.odin.raven",
+    "sounds": [
+      "olympus_wrath:north/odin_raven_1",
+      "olympus_wrath:north/odin_raven_2"
+    ]
+  },
+  "odin.rune": {
+    "subtitle": "subtitles.olympus_wrath.odin.rune",
+    "sounds": [
+      "olympus_wrath:north/odin_rune"
+    ]
+  },
+  "odin.spear": {
+    "subtitle": "subtitles.olympus_wrath.odin.spear",
+    "sounds": [
+      "olympus_wrath:north/odin_spear"
+    ]
+  },
+  "odin.throw": {
+    "subtitle": "subtitles.olympus_wrath.odin.throw",
+    "sounds": [
+      "olympus_wrath:north/odin_throw"
+    ]
+  },
+  "north.fiddle": {
+    "sounds": [
+      "olympus_wrath:north/north_fiddle"
+    ]
+  },
+  "north.lur": {
+    "sounds": [
+      "olympus_wrath:north/north_lur"
+    ]
+  },
+  "north.drum": {
+    "sounds": [
+      "olympus_wrath:north/north_drum"
+    ]
+  },
+  "north.lyre": {
+    "sounds": [
+      "olympus_wrath:north/north_lyre"
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "dragon_grimoires:item/book",
+  "textures": {
+    "layer0": "dragon_grimoires:item/novice_grimoire"
+  }
+}

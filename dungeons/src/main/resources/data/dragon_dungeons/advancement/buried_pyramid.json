@@ -1,0 +1,28 @@
+{
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "minecraft:gold_block"
+    },
+    "title": {
+      "translate": "advancement.dragon_dungeons.buried_pyramid"
+    },
+    "description": {
+      "translate": "advancement.dragon_dungeons.buried_pyramid.desc"
+    },
+    "frame": "goal"
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "dragon_dungeons:root",
+  "rewards": {
+    "experience": 300
+  }
+}

@@ -1,0 +1,30 @@
+<image><drawings_earthdragon.png 28 26 171 0 137 76 1>
+<text><96.2 104 0.945 6B5636 0.5 Terracota>
+<image><drawings_earthdragon.png 28 116 309 0 137 76 1>
+<text><96.2 194 0.945 6B5636 0.5 Granito>
+<image><drawings_earthdragon.png 221 34 0 95 137 76 1>
+<text><289.9 112 0.945 6B5636 0.5 Geoda>
+<image><drawings_earthdragon.png 221 124 138 95 137 76 1>
+<text><289.9 202 0.945 6B5636 0.5 Malaquita>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+El color no cambia su fuerza. Los
+machos tienen las alas moteadas.

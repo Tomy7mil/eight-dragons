@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "MGM",
+    "M M",
+    "DMD"
+  ],
+  "key": {
+    "M": "minecraft:leather",
+    "G": "iceandfire:troll_tusk",
+    "D": "dragon_relics:relic_dust"
+  },
+  "result": {
+    "id": "dragon_relics:berserk_bracelet"
+  }
+}

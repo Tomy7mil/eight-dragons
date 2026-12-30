@@ -1,0 +1,56 @@
+<item><iceandfire:dragonscales_electric,iceandfire:dragonscales_amethyst,iceandfire:dragonscales_copper,iceandfire:dragonscales_black 0 208 16 0.5>
+<item><iceandfire:dragonbone 0 226 16 0.5>
+<item><iceandfire:lightning_dragon_blood 0 244 16 0.5>
+<item><iceandfire:lightning_dragon_heart 0 262 16 0.5>
+<item><iceandfire:lightning_dragon_flesh 0 280 16 0.5>
+<item><iceandfire:dragon_skull_lightning 0 298 16 0.5>
+<item><iceandfire:lightning_lily 0 316 16 0.5>
+<item><iceandfire:lightning_stew 0 334 16 0.5>
+<item><iceandfire:summoning_crystal_lightning 0 352 16 0.5>
+<item><iceandfire:armor_electric_helmet,iceandfire:armor_amethyst_helmet,iceandfire:armor_copper_helmet,iceandfire:armor_black_helmet 0 208 35 0.5>
+<item><iceandfire:armor_electric_chestplate,iceandfire:armor_amethyst_chestplate,iceandfire:armor_copper_chestplate,iceandfire:armor_black_chestplate 0 226 35 0.5>
+<item><iceandfire:armor_electric_leggings,iceandfire:armor_amethyst_leggings,iceandfire:armor_copper_leggings,iceandfire:armor_black_leggings 0 244 35 0.5>
+<item><iceandfire:armor_electric_boots,iceandfire:armor_amethyst_boots,iceandfire:armor_copper_boots,iceandfire:armor_black_boots 0 262 35 0.5>
+<item><iceandfire:dragonbone_sword_lightning 0 280 35 0.5>
+<item><iceandfire:dragonsteel_lightning_ingot 0 298 35 0.5>
+<item><iceandfire:dragonsteel_lightning_sword 0 316 35 0.5>
+<item><iceandfire:dragonforge_lightning_core 0 334 35 0.5>
+<item><iceandfire:dragonforge_lightning_brick 0 352 35 0.5>
+§lWhere they live.§r In savannas,
+sunflower plains, swamps and
+mangrove swamps. The nests of
+the young ones are in plain sight,
+on a ring of crackled earth.
+
+The caves are not: they lie very
+deep, where deepslate begins, and
+nothing gives them away. A male
+guards half of them, and those
+have no egg.
+
+They sleep by day. If two of
+yours are to have young, feed
+them at night.
+
+§lIt beats§r water and wind. §lIt
+§lfears§r plant and earth.
+
+
+
+
+
+
+
+§lWith its blood,§r weapons of bone
+call down a bolt. Its flesh gives a
+good shock. Its lily grows in the
+savanna.
+
+§lFour pieces§r of its armour give
+25% more damage with its element,
+half of what you take from it, and
+also you run faster, and bolts do
+not hurt you.
+
+§lIts mausoleum§r is a dome of
+copper among obelisks.

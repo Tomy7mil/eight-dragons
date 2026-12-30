@@ -1,0 +1,36 @@
+{
+  "values": [
+    {
+      "id": "iceandfire:dragonsteel_fire_ingot",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonsteel_ice_ingot",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonsteel_lightning_ingot",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonsteel_water_ingot",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonsteel_plant_ingot",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonsteel_earth_ingot",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonsteel_wind_ingot",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonsteel_arcane_ingot",
+      "required": false
+    }
+  ]
+}

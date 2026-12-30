@@ -1,0 +1,19 @@
+{
+  "skull": "minecraft:player_head",
+  "type": "spartan_weaponry_unofficial:decapitate",
+  "condition": {
+    "type": "minecraft:all_of",
+    "terms": [
+      {
+        "type": "spartan_weaponry_unofficial:new_heads_enabled"
+      },
+      {
+        "type": "minecraft:entity_properties",
+        "predicate": {
+          "minecraft:entity_type": "minecraft:player"
+        },
+        "entity": "this"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    [
+      "iceandfire:tide_lily",
+      "iceandfire:bramble_lily",
+      "iceandfire:stone_lily",
+      "iceandfire:breeze_lily",
+      "iceandfire:fire_lily",
+      "iceandfire:frost_lily",
+      "iceandfire:lightning_lily"
+    ],
+    "minecraft:amethyst_shard",
+    "minecraft:ender_pearl"
+  ],
+  "result": {
+    "id": "iceandfire:star_lily",
+    "count": 1
+  }
+}

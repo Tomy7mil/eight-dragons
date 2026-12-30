@@ -1,0 +1,42 @@
+{
+ "textures": {
+  "particle": "dragon_deep:block/echo_portal",
+  "p": "dragon_deep:block/echo_portal"
+ },
+ "elements": [
+  {
+   "from": [
+    6,
+    0,
+    0
+   ],
+   "to": [
+    10,
+    16,
+    16
+   ],
+   "shade": false,
+   "light_emission": 12,
+   "faces": {
+    "west": {
+     "uv": [
+      8,
+      8,
+      12,
+      12
+     ],
+     "texture": "#p"
+    },
+    "east": {
+     "uv": [
+      12,
+      8,
+      8,
+      12
+     ],
+     "texture": "#p"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SSS",
+    "RDR",
+    "SSS"
+  ],
+  "key": {
+    "S": "dragon_dungeons:dungeon_shard",
+    "R": "dragon_dungeons:rare_casket",
+    "D": "minecraft:diamond"
+  },
+  "result": {
+    "id": "dragon_dungeons:epic_casket",
+    "count": 1
+  }
+}

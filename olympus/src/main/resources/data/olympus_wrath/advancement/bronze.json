@@ -1,0 +1,71 @@
+{
+  "parent": "olympus_wrath:altar",
+  "criteria": {
+    "helmet": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "olympus_wrath:celestial_bronze_helmet"
+          }
+        ]
+      }
+    },
+    "chestplate": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "olympus_wrath:celestial_bronze_chestplate"
+          }
+        ]
+      }
+    },
+    "leggings": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "olympus_wrath:celestial_bronze_leggings"
+          }
+        ]
+      }
+    },
+    "boots": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "olympus_wrath:celestial_bronze_boots"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "olympus_wrath:celestial_bronze_chestplate"
+    },
+    "title": {
+      "translate": "advancement.olympus_wrath.bronze"
+    },
+    "description": {
+      "translate": "advancement.olympus_wrath.bronze.desc"
+    },
+    "frame": "task"
+  },
+  "requirements": [
+    [
+      "helmet"
+    ],
+    [
+      "chestplate"
+    ],
+    [
+      "leggings"
+    ],
+    [
+      "boots"
+    ]
+  ]
+}

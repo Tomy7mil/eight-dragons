@@ -1,0 +1,31 @@
+{
+  "parent": "olympus_wrath:thor",
+  "criteria": {
+    "beaten": {
+      "trigger": "olympus_wrath:defeated",
+      "conditions": {
+        "boss": "odin"
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "olympus_wrath:odin_trophy"
+    },
+    "title": {
+      "translate": "advancement.olympus_wrath.odin"
+    },
+    "description": {
+      "translate": "advancement.olympus_wrath.odin.desc"
+    },
+    "frame": "challenge"
+  },
+  "requirements": [
+    [
+      "beaten"
+    ]
+  ],
+  "rewards": {
+    "experience": 600
+  }
+}

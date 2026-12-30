@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "spartan_weaponry_unofficial:longbow",
+  "key": {
+    "#": "#c:chitin_desert",
+    "/": "#c:bones/wither",
+    "|": "#spartanfire:bone_handles",
+    "~": "#c:strings"
+  },
+  "pattern": [
+    "|/#",
+    "/ ~",
+    "#~~"
+  ],
+  "result": {
+    "count": 1,
+    "id": "spartanfire:desert_myrmex_chitin_longbow"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "longbow"
+      ]
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:chitin_desert"
+      }
+    }
+  ]
+}

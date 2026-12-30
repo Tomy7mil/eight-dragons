@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "spartan_weaponry_unofficial:katana",
+  "key": {
+    "#": "#c:ingots/plant_dragonsteel",
+    "|": "#spartanfire:bone_handles"
+  },
+  "pattern": [
+    "  #",
+    " # ",
+    "|  "
+  ],
+  "result": {
+    "count": 1,
+    "id": "spartanfire:plant_dragonsteel_katana"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "katana"
+      ]
+    }
+  ]
+}

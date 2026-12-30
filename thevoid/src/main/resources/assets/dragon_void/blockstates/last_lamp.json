@@ -1,0 +1,10 @@
+{
+ "variants": {
+  "lit=false": {
+   "model": "dragon_void:block/last_lamp"
+  },
+  "lit=true": {
+   "model": "dragon_void:block/last_lamp_on"
+  }
+ }
+}

@@ -1,0 +1,14 @@
+# Ajustes de los dos servidores. Cambia solo lo que va detrás del = y guarda. Vale desde la próxima vez que abras.
+
+# El puerto que has abierto en el router
+puerto=25565
+
+# Memoria de cada servidor, en GB
+memoria-dragones=5
+memoria-cobbleverse=6
+
+# pacifico, facil, normal o dificil
+cobbleverse-dificultad=normal
+
+# Cuántos mundos perdidos de Eight Dragons se guardan antes de borrarlos. Con 0 no se guarda ninguno
+mundos-guardados=3

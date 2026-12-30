@@ -1,0 +1,46 @@
+{
+  "values": [
+    "minecraft:furnace",
+    "minecraft:blast_furnace",
+    "minecraft:smoker",
+    "minecraft:campfire",
+    "minecraft:soul_campfire",
+    "minecraft:lava",
+    "minecraft:lava_cauldron",
+    "minecraft:fire",
+    "minecraft:soul_fire",
+    "minecraft:magma_block",
+    {
+      "id": "iceandfire:dragonforge_fire_core",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonforge_ice_core",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonforge_lightning_core",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonforge_water_core",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonforge_plant_core",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonforge_earth_core",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonforge_wind_core",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonforge_arcane_core",
+      "required": false
+    }
+  ]
+}

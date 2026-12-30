@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "spartan_weaponry_unofficial:stray_skull"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "spartan_weaponry_unofficial:blocks/stray_skull"
+}

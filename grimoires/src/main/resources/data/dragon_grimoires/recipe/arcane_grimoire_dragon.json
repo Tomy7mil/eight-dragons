@@ -1,0 +1,23 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "dragon_elements"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " P ",
+    "CBC",
+    " C "
+  ],
+  "key": {
+    "P": "#dragon_grimoires:arcane_dragon_heart",
+    "C": "#dragon_grimoires:arcane_dragon_scales",
+    "B": "dragon_grimoires:novice_grimoire"
+  },
+  "result": {
+    "id": "dragon_grimoires:arcane_grimoire"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PCP",
+    " P ",
+    "PPP"
+  ],
+  "key": {
+    "P": "olympus_wrath:bronze_plates",
+    "C": "olympus_wrath:shade_essence"
+  },
+  "result": {
+    "id": "olympus_wrath:soul_brazier"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:honey_bottle",
+    "iceandfire:ambrosia"
+  ],
+  "result": {
+    "id": "olympus_wrath:nectar",
+    "count": 2
+  }
+}

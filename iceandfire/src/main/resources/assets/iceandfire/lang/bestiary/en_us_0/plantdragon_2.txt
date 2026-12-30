@@ -1,0 +1,41 @@
+<image><drawings_plantdragon.png 15 22 111 119 169 76 1>
+<image><drawings_plantdragon.png 82 165 281 119 30 30 1>
+<image><drawings_plantdragon.png 254 13 312 119 72 52 1>
+
+
+
+
+
+
+
+
+
+§lIts breath§r is a gale of leaves
+and pollen. It poisons and roots:
+you can hardly walk, and fire and
+ice hurt you 25% more.
+
+Its seeds burst into thorns.
+
+
+
+
+
+
+
+
+
+
+
+§lThe thorns.§r From 25 days on it
+makes them grow out of the
+ground, in a row towards you or
+in a ring that closes. The earth
+stirs a moment before: get away.
+
+§lBefore every breath§r its chest
+swells for a second. That is the
+moment to get away.
+
+§lIt beats§r earth and lightning. §lIt
+§lfears§r fire and ice.

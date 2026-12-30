@@ -1,0 +1,147 @@
+{
+ "type": "dragon_deep:echo",
+ "generator": {
+  "type": "minecraft:noise",
+  "settings": "dragon_deep:echo",
+  "biome_source": {
+   "type": "minecraft:multi_noise",
+   "biomes": [
+    {
+     "biome": "dragon_deep:silent_sea",
+     "parameters": {
+      "temperature": [
+       -1.0,
+       1.0
+      ],
+      "humidity": [
+       -1.0,
+       1.0
+      ],
+      "continentalness": [
+       -1.0,
+       -0.27
+      ],
+      "erosion": [
+       -1.0,
+       1.0
+      ],
+      "depth": 0.0,
+      "weirdness": [
+       -1.0,
+       1.0
+      ],
+      "offset": 0.0
+     }
+    },
+    {
+     "biome": "dragon_deep:lamp_gardens",
+     "parameters": {
+      "temperature": [
+       -1.0,
+       0.0
+      ],
+      "humidity": [
+       0.0,
+       1.0
+      ],
+      "continentalness": [
+       -0.27,
+       1.0
+      ],
+      "erosion": [
+       -1.0,
+       1.0
+      ],
+      "depth": 0.0,
+      "weirdness": [
+       -1.0,
+       1.0
+      ],
+      "offset": 0.0
+     }
+    },
+    {
+     "biome": "dragon_deep:titan_ossuary",
+     "parameters": {
+      "temperature": [
+       -1.0,
+       0.0
+      ],
+      "humidity": [
+       -1.0,
+       0.0
+      ],
+      "continentalness": [
+       -0.27,
+       1.0
+      ],
+      "erosion": [
+       -1.0,
+       1.0
+      ],
+      "depth": 0.0,
+      "weirdness": [
+       -1.0,
+       1.0
+      ],
+      "offset": 0.0
+     }
+    },
+    {
+     "biome": "dragon_deep:hanging_quarter",
+     "parameters": {
+      "temperature": [
+       0.0,
+       1.0
+      ],
+      "humidity": [
+       0.0,
+       1.0
+      ],
+      "continentalness": [
+       -0.27,
+       1.0
+      ],
+      "erosion": [
+       -1.0,
+       1.0
+      ],
+      "depth": 0.0,
+      "weirdness": [
+       -1.0,
+       1.0
+      ],
+      "offset": 0.0
+     }
+    },
+    {
+     "biome": "dragon_deep:crystal_desert",
+     "parameters": {
+      "temperature": [
+       0.0,
+       1.0
+      ],
+      "humidity": [
+       -1.0,
+       0.0
+      ],
+      "continentalness": [
+       -0.27,
+       1.0
+      ],
+      "erosion": [
+       -1.0,
+       1.0
+      ],
+      "depth": 0.0,
+      "weirdness": [
+       -1.0,
+       1.0
+      ],
+      "offset": 0.0
+     }
+    }
+   ]
+  }
+ }
+}

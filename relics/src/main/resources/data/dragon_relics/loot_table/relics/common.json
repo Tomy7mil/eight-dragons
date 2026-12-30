@@ -1,0 +1,66 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:magnet_ring"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:mana_ring"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:fang_necklace"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:thorn_bracelet"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:tool_belt"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:feast_belt"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:lucky_die"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:troll_cape"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:miner_lamp"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:forge_gloves"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:gardener_gloves"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:stone_fists"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:goat_sandals"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:silent_boots"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dragonbeasts.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "BowAccess",
+    "EntityMixin",
+    "MobAccess",
+    "MobMixin"
+  ],
+  "client": [
+    "LivingEntityRendererMixin",
+    "ModelFeatureRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

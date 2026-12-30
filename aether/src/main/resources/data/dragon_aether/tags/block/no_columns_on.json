@@ -1,0 +1,13 @@
+{
+ "values": [
+  "minecraft:bedrock",
+  "dragon_aether:liquid_aether",
+  "dragon_aether:anima_sand",
+  "dragon_aether:aether_bricks",
+  "dragon_aether:aether_brick_fence",
+  "dragon_aether:aether_brick_stairs",
+  "dragon_aether:frost_wart",
+  "minecraft:chest",
+  "minecraft:spawner"
+ ]
+}

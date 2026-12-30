@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "DMD",
+    "MGM",
+    " M "
+  ],
+  "key": {
+    "M": "iceandfire:ectoplasm",
+    "G": "minecraft:soul_lantern",
+    "D": "dragon_relics:relic_dust"
+  },
+  "result": {
+    "id": "dragon_relics:soul_lantern"
+  }
+}

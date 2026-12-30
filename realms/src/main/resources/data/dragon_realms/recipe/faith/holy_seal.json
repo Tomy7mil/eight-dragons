@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "QRQ",
+    "GQG",
+    "QRQ"
+  ],
+  "key": {
+    "Q": "minecraft:quartz_block",
+    "G": "minecraft:gold_ingot",
+    "R": "minecraft:red_dye"
+  },
+  "result": {
+    "id": "dragon_realms:holy_seal",
+    "count": 1
+  }
+}

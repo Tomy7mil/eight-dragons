@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XXX",
+    "GGG",
+    "XXX"
+  ],
+  "key": {
+    "X": "olympus_wrath:bronze_plates",
+    "G": "minecraft:gold_nugget"
+  },
+  "result": {
+    "id": "olympus_wrath:bronze_frieze",
+    "count": 6
+  }
+}

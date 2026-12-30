@@ -1,0 +1,35 @@
+<image><drawings_hatchlings.png 46 60 309 0 102 60 1>
+<link><12.2 135.9 168 22 dragoneggs>
+<text><207.9 163 0.945 1F55A8 0 §lTodo lo que vale>
+<item><minecraft:water_bucket 0 166 139 0.625>
+A los seis minutos algo chapoteó
+en el hoyo, y acabé empapándome
+yo también.
+
+
+
+
+
+
+
+
+
+Lo que come y cómo crece está
+en «Huevos y crías».
+
+
+
+
+
+
+§lDónde:§r dentro del agua. Vale el
+mar, un río o un hoyo de un solo
+bloque que llenes con un cubo.
+
+§lCuánto:§r seis minutos con alguien
+cerca. Ni se hiela ni se ahoga.
+
+§lSe para:§r si le quitas el agua.
+
+§lNo le sirve:§r estar al lado del
+agua: tiene que estar dentro.

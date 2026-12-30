@@ -1,0 +1,7 @@
+{
+  "parent": "dragon_realms:block/shrine_chimes",
+  "textures": {
+    "all": "dragon_realms:block/faith/shrine_chimes_tiefling",
+    "particle": "dragon_realms:block/faith/shrine_chimes_tiefling"
+  }
+}

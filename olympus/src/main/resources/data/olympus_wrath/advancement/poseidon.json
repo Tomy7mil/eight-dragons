@@ -1,0 +1,31 @@
+{
+  "parent": "olympus_wrath:scylla",
+  "criteria": {
+    "beaten": {
+      "trigger": "olympus_wrath:defeated",
+      "conditions": {
+        "boss": "poseidon"
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "olympus_wrath:poseidon_trophy"
+    },
+    "title": {
+      "translate": "advancement.olympus_wrath.poseidon"
+    },
+    "description": {
+      "translate": "advancement.olympus_wrath.poseidon.desc"
+    },
+    "frame": "challenge"
+  },
+  "requirements": [
+    [
+      "beaten"
+    ]
+  ],
+  "rewards": {
+    "experience": 600
+  }
+}

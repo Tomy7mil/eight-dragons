@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "olympus_wrath:block/polished_marble",
+    "top": "olympus_wrath:block/polished_marble",
+    "side": "olympus_wrath:block/polished_marble"
+  }
+}

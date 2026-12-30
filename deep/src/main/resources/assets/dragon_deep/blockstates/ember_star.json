@@ -1,0 +1,28 @@
+{
+ "variants": {
+  "lit=true,who=true,low=true": {
+   "model": "dragon_deep:block/ember_star_who_low"
+  },
+  "lit=true,who=true,low=false": {
+   "model": "dragon_deep:block/ember_star_who"
+  },
+  "lit=true,who=false,low=true": {
+   "model": "dragon_deep:block/ember_star_low"
+  },
+  "lit=true,who=false,low=false": {
+   "model": "dragon_deep:block/ember_star"
+  },
+  "lit=false,who=true,low=true": {
+   "model": "dragon_deep:block/ember_star_shut_low"
+  },
+  "lit=false,who=true,low=false": {
+   "model": "dragon_deep:block/ember_star_shut"
+  },
+  "lit=false,who=false,low=true": {
+   "model": "dragon_deep:block/ember_star_shut_low"
+  },
+  "lit=false,who=false,low=false": {
+   "model": "dragon_deep:block/ember_star_shut"
+  }
+ }
+}

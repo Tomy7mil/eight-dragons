@@ -1,0 +1,36 @@
+§lMirarlo.§r Agachado y con la mano
+vacía se abre su ficha: edad, vida,
+hambre, sexo y dueño. Ahí mismo
+se le pone la armadura.
+
+§lMandarlo.§r Con un cráneo de
+dragón y dos palos se hace un
+bastón de comando. Cada clic
+cambia la orden: a su aire, quieto
+o escoltarte.
+
+Agachado, el bastón marca su
+hogar: ahí volverá a dormir.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+§lMontarlo.§r Desde los 50 días, clic
+con la mano vacía. {key.jump} para
+despegar y subir, {key.dragon_down} para
+bajar. Agáchate para desmontar.
+
+§lAtacar.§r {key.dragon_strike} muerde o golpea.
+{key.dragon_fireAttack}, sin soltar, echa su aliento.

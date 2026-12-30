@@ -1,0 +1,43 @@
+EIGHT DRAGONS
+Mod no oficial para Minecraft (NeoForge). No es un producto de Mojang ni de Microsoft y no tiene su aprobación.
+Reúne en un solo archivo mods propios y mods de otros autores, modificados para que funcionen juntos en esta versión del juego. En esta carpeta está la licencia de cada uno.
+
+MODS DE OTROS AUTORES (modificados; los autores originales no tienen relación con esta versión ni responden de ella)
+- Ice and Fire: Community Edition, de IAFEnvoy, a partir de Ice and Fire. LGPL-3.0. https://github.com/IAFEnvoy/IceAndFire-CE
+- Uranus, de IAFEnvoy. LGPL-3.0. https://github.com/IAFEnvoy/Uranus
+- Jupiter, de IAFEnvoy. LGPL-3.0. https://github.com/IAFEnvoy/Jupiter
+- Spartan Weaponry (versión no oficial de Oculifelis), a partir de Spartan Weaponry. Apache 2.0. https://github.com/Oculifelis/SpartanWeaponryUnofficial-26.1.2
+- Spartan Weaponry: Ice and Fire, de KreloX, por Mai-xiyu. MIT. https://github.com/Mai-xiyu/spartanfire-neoforge-1.21.1
+- Traducción al español de Ice and Fire: GGSANTY28 y Orekuram.
+- Fondo del panel de Curios: dibujo de TheIllusiveC4 con otros colores. LGPL-3.0. https://github.com/TheIllusiveC4/Curios
+- Letra de los títulos: Liberation Serif, SIL Open Font License 1.1 (texto en OFL-1.1.txt).
+
+MODS PROPIOS
+Copyright (c) 2026 Tomy7mil. LGPL-3.0 o posterior: Dragon Elements, Grimorios de Dragón, Senda del Dragón, Dragon Motion, Dragon Relics, La ira del Olimpo, Armería de Dragón, Mazmorras de Dragón, Mochilas de Dragón, Héroes de Dragón, Reinos de Dragón, Leyendas, Bestias, El Eco, El Éter y The Void.
+
+QUÉ PERMITE
+Se puede usar, copiar, compartir y modificar. Quien reparta una copia, cambiada o no, tiene que dejar estos avisos, usar la misma licencia en las partes LGPL y facilitar su código fuente a quien reciba el archivo.
+Código fuente de esta versión: en la página desde la que se descarga, o pidiéndoselo a quien te dio el archivo.
+
+============================================================
+
+NOTICE (English)
+Unofficial mod for Minecraft (NeoForge). NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.
+One file with mods of our own and mods by other authors, changed so that they work together on this version of the game. The licence of each one is in this folder.
+
+MODS BY OTHER AUTHORS (modified; the original authors have no part in this version and do not answer for it: please do not report its problems to them)
+- Ice and Fire: Community Edition, by IAFEnvoy and contributors, a fork of Ice and Fire by Alexthe666 and TheBv. LGPL-3.0. https://github.com/IAFEnvoy/IceAndFire-CE
+- Uranus, by IAFEnvoy. LGPL-3.0. https://github.com/IAFEnvoy/Uranus
+- Jupiter, by IAFEnvoy. LGPL-3.0. https://github.com/IAFEnvoy/Jupiter
+- Spartan Weaponry, by ObliviousSpartan, ideas and art by xwerffx; ports by Mai-xiyu and Oculifelis. Apache 2.0. https://github.com/Oculifelis/SpartanWeaponryUnofficial-26.1.2
+- Spartan Weaponry: Ice and Fire, by KreloX, textures by ChoglixVT; port by Mai-xiyu. MIT. https://github.com/Mai-xiyu/spartanfire-neoforge-1.21.1
+- Spanish translation of Ice and Fire: GGSANTY28 and Orekuram.
+- Background of the Curios panel: drawing by TheIllusiveC4 in other colours. LGPL-3.0. https://github.com/TheIllusiveC4/Curios
+- Lettering of the titles: Liberation Serif, SIL Open Font License 1.1 (OFL-1.1.txt).
+
+OUR OWN MODS
+Copyright (c) 2026 Tomy7mil. LGPL-3.0 or later: Dragon Elements, Dragon Grimoires, Path of the Dragon, Dragon Motion, Dragon Relics, Wrath of Olympus, Dragon Arsenal, Dragon Dungeons, Dragon Packs, Dragon Heroes, Dragon Realms, Dragon Legends, Dragon Beasts, Dragon Deep, Dragon Aether and The Void.
+
+WHAT YOU MAY DO
+Use, copy, share and change it. Whoever hands out a copy, changed or not, has to keep these notices, use the same licence for the LGPL parts and offer their source code to whoever receives the file.
+Source code of this version: on the page where it is downloaded, or from whoever gave you the file.

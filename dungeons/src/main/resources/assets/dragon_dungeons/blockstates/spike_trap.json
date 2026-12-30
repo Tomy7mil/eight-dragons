@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "stage=0": {
+      "model": "dragon_dungeons:block/spike_trap"
+    },
+    "stage=1": {
+      "model": "dragon_dungeons:block/spike_trap_click"
+    },
+    "stage=2": {
+      "model": "dragon_dungeons:block/spike_trap_on"
+    }
+  }
+}

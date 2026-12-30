@@ -1,0 +1,44 @@
+{
+  "values": [
+    {
+      "id": "dragon_relics:dragon_crown",
+      "required": false
+    },
+    {
+      "id": "dragon_relics:phoenix_amulet",
+      "required": false
+    },
+    {
+      "id": "dragon_relics:thief_gloves",
+      "required": false
+    },
+    {
+      "id": "dragon_relics:shadow_cape",
+      "required": false
+    },
+    {
+      "id": "dragon_relics:mirror_charm",
+      "required": false
+    },
+    {
+      "id": "dragon_relics:titan_seal",
+      "required": false
+    },
+    {
+      "id": "dragon_relics:hourglass",
+      "required": false
+    },
+    {
+      "id": "dragon_relics:void_ring",
+      "required": false
+    },
+    {
+      "id": "dragon_dungeons:epic_casket",
+      "required": false
+    },
+    {
+      "id": "dragon_grimoires:gilded_codex",
+      "required": false
+    }
+  ]
+}

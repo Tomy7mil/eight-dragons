@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/cube_column_horizontal",
+ "textures": {
+  "side": "dragon_deep:block/sky_root",
+  "end": "dragon_deep:block/sky_root_top"
+ }
+}

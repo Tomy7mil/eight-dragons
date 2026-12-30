@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:block/leaves",
+ "textures": {
+  "all": "dragon_deep:block/hush_leaves"
+ }
+}

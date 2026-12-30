@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "SRS",
+    "RSR",
+    " K "
+  ],
+  "key": {
+    "S": "minecraft:iron_ingot",
+    "R": "minecraft:redstone",
+    "K": "minecraft:polished_blackstone"
+  },
+  "result": {
+    "id": "dragon_realms:black_star",
+    "count": 1
+  }
+}

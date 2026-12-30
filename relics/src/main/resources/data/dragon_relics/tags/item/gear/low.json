@@ -1,0 +1,172 @@
+{
+  "values": [
+    "minecraft:iron_helmet",
+    "minecraft:iron_chestplate",
+    "minecraft:iron_leggings",
+    "minecraft:iron_boots",
+    "minecraft:chainmail_helmet",
+    "minecraft:chainmail_chestplate",
+    "minecraft:chainmail_leggings",
+    "minecraft:chainmail_boots",
+    "minecraft:iron_sword",
+    "minecraft:iron_axe",
+    "minecraft:iron_pickaxe",
+    "minecraft:iron_shovel",
+    "minecraft:iron_hoe",
+    "minecraft:bow",
+    "minecraft:crossbow",
+    "minecraft:shield",
+    {
+      "id": "spartan_weaponry_unofficial:iron_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:iron_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:iron_longsword",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:iron_katana",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:iron_saber",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:iron_rapier",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:iron_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:iron_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:iron_warhammer",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:iron_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:iron_halberd",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:iron_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:iron_lance",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:iron_battleaxe",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:iron_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:iron_glaive",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:iron_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:iron_scythe",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:bronze_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:bronze_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:bronze_longsword",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:bronze_katana",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:bronze_saber",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:bronze_rapier",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:bronze_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:bronze_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:bronze_warhammer",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:bronze_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:bronze_halberd",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:bronze_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:bronze_lance",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:bronze_battleaxe",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:bronze_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:bronze_glaive",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:bronze_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:bronze_scythe",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:longbow_iron_strengthened",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:heavy_crossbow_iron_strengthened",
+      "required": false
+    }
+  ]
+}

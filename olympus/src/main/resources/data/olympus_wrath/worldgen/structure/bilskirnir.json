@@ -1,0 +1,8 @@
+{
+  "type": "olympus_wrath:lair",
+  "lair": "bilskirnir",
+  "biomes": "#olympus_wrath:has_structure/bilskirnir",
+  "spawn_overrides": {},
+  "step": "surface_structures",
+  "terrain_adaptation": "beard_thin"
+}

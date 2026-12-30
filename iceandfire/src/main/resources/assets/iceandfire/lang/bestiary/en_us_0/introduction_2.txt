@@ -1,0 +1,16 @@
+    Once the lectern has been placed,
+it can be interacted with by
+right clicking on it. Inside there are
+two slots, one for the bestiary and
+one for manuscripts. On the right
+three chapters come up by chance:
+pick one and, for three manuscripts,
+it is written into the bestiary. The
+mouse wheel turns the pages.
+
+These new pages can be
+information about mythical
+creatures, different types
+of peoples, informative
+crafting guides, and even
+ basic alchemy.

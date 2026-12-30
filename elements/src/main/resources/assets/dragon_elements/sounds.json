@@ -1,0 +1,30 @@
+{
+  "arcane.beam": {
+    "subtitle": "subtitles.dragon_elements.arcane_beam",
+    "sounds": [
+      "dragon_elements:arcane/beam_0",
+      "dragon_elements:arcane/beam_1",
+      "dragon_elements:arcane/beam_2"
+    ]
+  },
+  "arcane.open": {
+    "subtitle": "subtitles.dragon_elements.singularity_open",
+    "sounds": [
+      "dragon_elements:arcane/open_0"
+    ]
+  },
+  "arcane.burst": {
+    "subtitle": "subtitles.dragon_elements.singularity_burst",
+    "sounds": [
+      "dragon_elements:arcane/burst_0",
+      "dragon_elements:arcane/burst_1"
+    ]
+  },
+  "arcane.chime": {
+    "subtitle": "subtitles.dragon_elements.arcane_chime",
+    "sounds": [
+      "dragon_elements:arcane/chime_0",
+      "dragon_elements:arcane/chime_1"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "dragon_grimoires"
+  }
+ ],
+ "gives": {
+  "id": "dragon_grimoires:spell_scroll"
+ },
+ "max_uses": 3,
+ "reputation_discount": 0.05,
+ "wants": {
+  "id": "minecraft:emerald",
+  "count": 26
+ },
+ "xp": 30,
+ "additional_wants": {
+  "id": "dragon_grimoires:blank_scroll"
+ },
+ "given_item_modifier": [
+  {
+   "type": "dragon_grimoires:random_scroll",
+   "tier": 1
+  }
+ ]
+}

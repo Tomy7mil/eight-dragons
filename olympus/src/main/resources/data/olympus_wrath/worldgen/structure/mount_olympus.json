@@ -1,0 +1,7 @@
+{
+  "type": "olympus_wrath:lair",
+  "lair": "mount_olympus",
+  "biomes": "#olympus_wrath:has_structure/mount_olympus",
+  "spawn_overrides": {},
+  "step": "surface_structures"
+}

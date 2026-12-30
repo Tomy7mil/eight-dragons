@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "M M",
+    "MGM"
+  ],
+  "key": {
+    "M": "minecraft:leather",
+    "G": "minecraft:bone_block"
+  },
+  "result": {
+    "id": "dragon_relics:gardener_gloves"
+  }
+}

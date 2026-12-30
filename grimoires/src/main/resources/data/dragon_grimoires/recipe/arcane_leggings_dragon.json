@@ -1,0 +1,22 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "dragon_elements"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "MMM",
+    "J J",
+    "M M"
+  ],
+  "key": {
+    "M": "#dragon_grimoires:arcane_dragon_scales",
+    "J": "#minecraft:wool"
+  },
+  "result": {
+    "id": "dragon_grimoires:arcane_leggings"
+  }
+}

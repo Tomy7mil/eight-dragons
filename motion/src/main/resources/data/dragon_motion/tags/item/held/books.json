@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "dragon_realms:prayer_book",
+      "required": false
+    },
+    {
+      "id": "dragon_realms:black_grimoire",
+      "required": false
+    },
+    {
+      "id": "dragon_realms:book_of_songs",
+      "required": false
+    }
+  ]
+}

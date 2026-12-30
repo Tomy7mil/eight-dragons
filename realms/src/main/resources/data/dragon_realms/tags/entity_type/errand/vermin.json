@@ -1,0 +1,32 @@
+{
+  "values": [
+    {
+      "id": "minecraft:spider",
+      "required": false
+    },
+    {
+      "id": "minecraft:cave_spider",
+      "required": false
+    },
+    {
+      "id": "minecraft:silverfish",
+      "required": false
+    },
+    {
+      "id": "minecraft:endermite",
+      "required": false
+    },
+    {
+      "id": "minecraft:slime",
+      "required": false
+    },
+    {
+      "id": "dragon_dungeons:scorpion",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:spiderling",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dragonskills.mixin.relics",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": ["AltarMenuMixin"],
+  "injectors": { "defaultRequire": 0 }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "dragon_grimoires:add_scrolls",
+  "tier": 1,
+  "tables": {
+    "dragon_realms:chests/royal": 0.9,
+    "dragon_realms:chests/library": 0.35,
+    "dragon_realms:chests/ruins": 0.15,
+    "dragon_realms:chests/crypt": 0.12,
+    "dragon_realms:chests/thieves": 0.2,
+    "dragon_dungeons:chests/treasure_2": 0.5,
+    "dragon_dungeons:chests/treasure_3": 1.2,
+    "dragon_realms:chests/vault": 0.9,
+    "dragon_realms:chests/smugglers": 0.2,
+    "dragon_realms:chests/shop_mage": 0.2,
+    "dragon_realms:chests/rich_house": 0.08,
+    "dragon_grimoires:chests/mage_tower": 0.2
+  }
+}

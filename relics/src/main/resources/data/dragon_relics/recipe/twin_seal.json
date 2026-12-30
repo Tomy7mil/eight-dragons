@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "DGD",
+    "M M",
+    " M "
+  ],
+  "key": {
+    "M": "#iceandfire:dragon_steels",
+    "G": "minecraft:diamond",
+    "D": "dragon_relics:relic_dust"
+  },
+  "result": {
+    "id": "dragon_relics:twin_seal"
+  }
+}

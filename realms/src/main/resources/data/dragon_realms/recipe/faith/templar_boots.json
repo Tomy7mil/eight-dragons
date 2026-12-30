@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "C C",
+    "A A"
+  ],
+  "key": {
+    "A": "dragon_realms:crusader_seal",
+    "C": "minecraft:gold_ingot"
+  },
+  "result": {
+    "id": "dragon_realms:templar_boots",
+    "count": 1
+  }
+}

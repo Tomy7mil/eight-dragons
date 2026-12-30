@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "spartan_weaponry_unofficial:katana",
+  "ingredients": [
+    "spartanfire:dragon_bone_katana",
+    "iceandfire:wind_dragon_blood"
+  ],
+  "result": {
+    "count": 1,
+    "id": "spartanfire:wind_dragon_bone_katana"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "katana"
+      ]
+    }
+  ]
+}

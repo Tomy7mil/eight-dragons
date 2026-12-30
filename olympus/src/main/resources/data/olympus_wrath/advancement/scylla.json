@@ -1,0 +1,31 @@
+{
+  "parent": "olympus_wrath:talos",
+  "criteria": {
+    "beaten": {
+      "trigger": "olympus_wrath:defeated",
+      "conditions": {
+        "boss": "scylla"
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "olympus_wrath:scylla_trophy"
+    },
+    "title": {
+      "translate": "advancement.olympus_wrath.scylla"
+    },
+    "description": {
+      "translate": "advancement.olympus_wrath.scylla.desc"
+    },
+    "frame": "goal"
+  },
+  "requirements": [
+    [
+      "beaten"
+    ]
+  ],
+  "rewards": {
+    "experience": 250
+  }
+}

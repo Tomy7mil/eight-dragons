@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "pattern": [
+  "#  ",
+  "## ",
+  "###"
+ ],
+ "key": {
+  "#": "dragon_aether:aetherrack"
+ },
+ "result": {
+  "id": "dragon_aether:aetherrack_stairs",
+  "count": 4
+ }
+}

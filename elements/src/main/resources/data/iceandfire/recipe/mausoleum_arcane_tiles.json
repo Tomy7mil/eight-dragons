@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "iceandfire:mausoleum_arcane_bricks",
+  "result": {
+    "id": "iceandfire:mausoleum_arcane_tiles"
+  }
+}

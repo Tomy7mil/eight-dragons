@@ -1,0 +1,15 @@
+{
+ "type": "minecraft:delta_feature",
+ "contents": "dragon_aether:liquid_aether",
+ "rim": "dragon_aether:rime_block",
+ "size": {
+  "type": "minecraft:uniform",
+  "min_inclusive": 3,
+  "max_inclusive": 7
+ },
+ "rim_size": {
+  "type": "minecraft:uniform",
+  "min_inclusive": 0,
+  "max_inclusive": 2
+ }
+}

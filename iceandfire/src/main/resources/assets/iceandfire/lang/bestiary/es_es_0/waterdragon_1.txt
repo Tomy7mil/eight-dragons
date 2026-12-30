@@ -1,0 +1,30 @@
+<image><drawings_waterdragon.png 31 26 171 0 130 76 1>
+<text><96.2 104 0.945 6B5636 0.5 Abisal>
+<image><drawings_waterdragon.png 31 116 302 0 130 76 1>
+<text><96.2 194 0.945 6B5636 0.5 Turquesa>
+<image><drawings_waterdragon.png 225 34 0 100 130 76 1>
+<text><289.9 112 0.945 6B5636 0.5 Coral>
+<image><drawings_waterdragon.png 225 124 131 100 130 76 1>
+<text><289.9 202 0.945 6B5636 0.5 Perla>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+El color no cambia su fuerza. Los
+machos tienen las alas moteadas.

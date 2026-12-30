@@ -1,0 +1,18 @@
+{
+  "type": "dragon_grimoires:codex_upgrade",
+  "category": "misc",
+  "pattern": [
+    "MIM",
+    "MBM",
+    "MTM"
+  ],
+  "key": {
+    "M": "minecraft:netherite_ingot",
+    "I": "dragon_grimoires:arcane_ink",
+    "B": "dragon_grimoires:celestial_codex",
+    "T": "dragon_grimoires:draconic_grimoire"
+  },
+  "result": {
+    "id": "dragon_grimoires:eternal_codex"
+  }
+}

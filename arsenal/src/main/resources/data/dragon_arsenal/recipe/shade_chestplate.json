@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "J J",
+  "MMM",
+  "MMM"
+ ],
+ "key": {
+  "M": "minecraft:diamond",
+  "J": "dragon_arsenal:dried_leather"
+ },
+ "result": {
+  "id": "dragon_arsenal:shade_chestplate"
+ }
+}

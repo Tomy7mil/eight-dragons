@@ -1,0 +1,18 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "dragon_grimoires:spell_scroll",
+          "modifier": {
+            "type": "dragon_grimoires:random_scroll",
+            "tier": 1,
+            "school": "earth"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "dragon_realms:block/shrine_font",
+  "textures": {
+    "all": "dragon_realms:block/faith/shrine_font_stonekin",
+    "particle": "dragon_realms:block/faith/shrine_font_stonekin"
+  }
+}

@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:block",
+ "pools": [
+  {
+   "rolls": 1,
+   "condition": {
+    "type": "minecraft:survives_explosion"
+   },
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "dragon_deep:lamp_door",
+     "condition": {
+      "type": "minecraft:match_block",
+      "blocks": "dragon_deep:lamp_door",
+      "state": {
+       "half": "lower"
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

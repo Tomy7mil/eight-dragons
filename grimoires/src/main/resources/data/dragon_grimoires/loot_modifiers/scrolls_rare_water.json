@@ -1,0 +1,12 @@
+{
+  "type": "dragon_grimoires:add_scrolls",
+  "tier": 1,
+  "school": "water",
+  "tables": {
+    "iceandfire:entities/siren": 0.3,
+    "minecraft:chests/underwater_ruin_big": 0.25,
+    "minecraft:chests/buried_treasure": 0.3,
+    "iceandfire:chest/water_dragon_roost": 0.6,
+    "iceandfire:chest/water_dragon_male_cave": 0.8
+  }
+}

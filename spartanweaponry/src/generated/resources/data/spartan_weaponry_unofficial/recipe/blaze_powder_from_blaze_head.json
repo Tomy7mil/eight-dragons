@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "spartan_weaponry_unofficial:blaze_head"
+  ],
+  "result": {
+    "count": 4,
+    "id": "minecraft:blaze_powder"
+  }
+}

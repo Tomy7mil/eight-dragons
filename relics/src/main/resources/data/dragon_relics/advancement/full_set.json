@@ -1,0 +1,25 @@
+{
+  "parent": "dragon_relics:first_relic",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "dragon_relics:fire_belt"
+    },
+    "title": {
+      "translate": "advancement.dragon_relics.full_set"
+    },
+    "description": {
+      "translate": "advancement.dragon_relics.full_set.desc"
+    },
+    "frame": "challenge"
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

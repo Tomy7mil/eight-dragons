@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  " M ",
+  "MGM",
+  " M "
+ ],
+ "key": {
+  "M": "minecraft:iron_ingot",
+  "G": "dragon_arsenal:dried_leather"
+ },
+ "result": {
+  "id": "dragon_arsenal:iron_buckler"
+ }
+}

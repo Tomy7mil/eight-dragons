@@ -1,0 +1,11 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "dragon_arsenal:ice_scaled_leather",
+  "#c:feathers"
+ ],
+ "result": {
+  "id": "dragon_arsenal:ice_feathered_scaled_leather"
+ }
+}

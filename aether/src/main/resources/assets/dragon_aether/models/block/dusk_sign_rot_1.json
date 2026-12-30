@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/template_sign_rot_1",
+ "textures": {
+  "all": "dragon_aether:block/dusk_sign",
+  "particle": "dragon_aether:block/dusk_planks"
+ }
+}

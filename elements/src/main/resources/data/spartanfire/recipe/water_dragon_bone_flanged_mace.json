@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "spartan_weaponry_unofficial:flanged_mace",
+  "ingredients": [
+    "spartanfire:dragon_bone_flanged_mace",
+    "iceandfire:water_dragon_blood"
+  ],
+  "result": {
+    "count": 1,
+    "id": "spartanfire:water_dragon_bone_flanged_mace"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "flanged_mace"
+      ]
+    }
+  ]
+}

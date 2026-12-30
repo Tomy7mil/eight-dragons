@@ -1,0 +1,118 @@
+{
+ "has_precipitation": false,
+ "temperature": 0.2,
+ "downfall": 0.0,
+ "carvers": [],
+ "effects": {
+  "water_color": "#8fb8ec"
+ },
+ "attributes": {
+  "minecraft:visual/fog_color": "#dde8f6",
+  "minecraft:visual/ambient_light_color": "#8f9bb2",
+  "minecraft:visual/water_fog_color": "#7fa6dc",
+  "minecraft:visual/ambient_particles": {
+   "modifier": "append",
+   "argument": [
+    {
+     "particle": {
+      "type": "dragon_aether:rising_snow"
+     },
+     "probability": 0.012
+    }
+   ]
+  },
+  "minecraft:audio/ambient_sounds": {
+   "loop": "dragon_aether:ambience.aether_wastes.loop",
+   "additions": {
+    "sound": "dragon_aether:ambience.aether_wastes.additions",
+    "tick_chance": 0.0111
+   },
+   "mood": {
+    "sound": "dragon_aether:ambience.aether_wastes.mood",
+    "tick_delay": 6000,
+    "block_search_extent": 8,
+    "offset": 2.0
+   }
+  },
+  "minecraft:audio/background_music": {
+   "default": {
+    "sound": "dragon_aether:music.aether_wastes",
+    "min_delay": 12000,
+    "max_delay": 24000
+   }
+  },
+  "minecraft:gameplay/natural_mob_spawns": {
+   "modifier": "overlay",
+   "argument": {
+    "spawn_costs": {},
+    "spawns_by_category": {
+     "creature": [
+      {
+       "type": "dragon_aether:snowstrider",
+       "weight": 60,
+       "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 1,
+        "max_inclusive": 2
+       }
+      }
+     ],
+     "monster": [
+      {
+       "type": "dragon_aether:zombified_cowling",
+       "weight": 100,
+       "count": 4
+      },
+      {
+       "type": "dragon_aether:ice_slime",
+       "weight": 2,
+       "count": 4
+      },
+      {
+       "type": "minecraft:enderman",
+       "weight": 1,
+       "count": 4
+      },
+      {
+       "type": "dragon_aether:cowling",
+       "weight": 15,
+       "count": 4
+      },
+      {
+       "type": "dragon_aether:skyray",
+       "weight": 50,
+       "count": 4
+      }
+     ]
+    }
+   }
+  }
+ },
+ "features": [
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [
+   "dragon_aether:spring_open",
+   "dragon_aether:white_fire",
+   "dragon_aether:starstone",
+   "dragon_aether:icicles",
+   "dragon_aether:snow",
+   "dragon_aether:rime",
+   "dragon_aether:spring_closed",
+   "dragon_aether:anima_pockets",
+   "dragon_aether:whitestone_pockets",
+   "dragon_aether:silver",
+   "dragon_aether:sky_basalt",
+   "dragon_aether:debris_large",
+   "dragon_aether:debris_small"
+  ],
+  [],
+  [],
+  []
+ ]
+}

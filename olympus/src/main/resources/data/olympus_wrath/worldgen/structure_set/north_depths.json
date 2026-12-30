@@ -1,0 +1,14 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 70493794,
+    "spacing": 27,
+    "separation": 11
+  },
+  "structures": [
+    {
+      "structure": "olympus_wrath:cave_of_bonds",
+      "weight": 1
+    }
+  ]
+}

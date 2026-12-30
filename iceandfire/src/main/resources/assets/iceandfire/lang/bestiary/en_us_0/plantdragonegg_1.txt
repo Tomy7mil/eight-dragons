@@ -1,0 +1,41 @@
+<image><drawings_hatchlings.png 46 60 0 61 102 71 1>
+<link><12.2 135.9 168 22 dragoneggs>
+<text><207.9 163 0.945 3A741C 0 §lAll that works>
+<item><minecraft:moss_block 0 166 139 0.625>
+<item><minecraft:pale_moss_block 0 186 139 0.625>
+<item><minecraft:moss_carpet 0 205 139 0.625>
+<item><minecraft:azalea 0 224 139 0.625>
+<item><minecraft:flowering_azalea 0 243 139 0.625>
+<item><minecraft:oak_leaves,minecraft:birch_leaves,minecraft:cherry_leaves,minecraft:mangrove_leaves 0 262 139 0.625>
+Be careful with leaves: those of a
+tree that you have felled wither,
+and the egg ends on the ground.
+
+
+
+
+
+
+
+
+
+What it eats and how it grows is
+told in "Eggs and Hatchlings".
+
+
+
+
+
+
+§lWhere:§r on moss, a moss carpet,
+an azalea, or leaves that you
+have placed.
+
+§lHow long:§r six minutes with
+somebody near, under a roof too.
+
+§lIt stops:§r if the moss or the
+leaves are gone.
+
+§lDoes not work:§r grass, dirt or
+hay.

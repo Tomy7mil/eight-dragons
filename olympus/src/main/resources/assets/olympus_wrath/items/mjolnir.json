@@ -1,0 +1,56 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:display_context",
+    "cases": [
+      {
+        "when": [
+          "thirdperson_righthand",
+          "thirdperson_lefthand"
+        ],
+        "model": {
+          "type": "minecraft:condition",
+          "property": "olympus_wrath:thrown",
+          "missile": "hammer",
+          "on_true": {
+            "type": "minecraft:empty"
+          },
+          "on_false": {
+            "type": "minecraft:special",
+            "base": "olympus_wrath:item/grip_out",
+            "model": {
+              "type": "olympus_wrath:held",
+              "rig": "held_mjolnir_out"
+            }
+          }
+        }
+      },
+      {
+        "when": [
+          "firstperson_righthand",
+          "firstperson_lefthand"
+        ],
+        "model": {
+          "type": "minecraft:condition",
+          "property": "olympus_wrath:thrown",
+          "missile": "hammer",
+          "on_true": {
+            "type": "minecraft:empty"
+          },
+          "on_false": {
+            "type": "minecraft:special",
+            "base": "olympus_wrath:item/grip_default",
+            "model": {
+              "type": "olympus_wrath:held",
+              "rig": "held_mjolnir"
+            }
+          }
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "olympus_wrath:item/mjolnir"
+    }
+  }
+}

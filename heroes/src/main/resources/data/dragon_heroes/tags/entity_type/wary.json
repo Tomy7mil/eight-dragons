@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "olympus_wrath:cerberus",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:garm",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "side": "olympus_wrath:block/painted_frieze",
+    "end": "olympus_wrath:block/polished_marble"
+  }
+}

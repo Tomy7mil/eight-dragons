@@ -1,0 +1,10 @@
+{
+  "values": [
+    "minecraft:diamond",
+    "minecraft:emerald",
+    {
+      "id": "iceandfire:sapphire_gem",
+      "required": false
+    }
+  ]
+}

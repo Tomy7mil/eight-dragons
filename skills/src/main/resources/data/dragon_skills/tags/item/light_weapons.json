@@ -1,0 +1,25 @@
+{
+  "values": [
+    "#minecraft:swords",
+    {
+      "id": "#spartan_weaponry_unofficial:daggers",
+      "required": false
+    },
+    {
+      "id": "#spartan_weaponry_unofficial:parrying_daggers",
+      "required": false
+    },
+    {
+      "id": "#spartan_weaponry_unofficial:rapiers",
+      "required": false
+    },
+    {
+      "id": "#spartan_weaponry_unofficial:sabers",
+      "required": false
+    },
+    {
+      "id": "#spartan_weaponry_unofficial:cestusae",
+      "required": false
+    }
+  ]
+}

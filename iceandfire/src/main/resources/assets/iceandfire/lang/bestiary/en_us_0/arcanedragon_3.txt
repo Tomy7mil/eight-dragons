@@ -1,0 +1,57 @@
+<item><iceandfire:dragonscales_midnight,iceandfire:dragonscales_starlight,iceandfire:dragonscales_astral,iceandfire:dragonscales_nebula 0 208 16 0.5>
+<item><iceandfire:dragonbone 0 226 16 0.5>
+<item><iceandfire:arcane_dragon_blood 0 244 16 0.5>
+<item><iceandfire:arcane_dragon_heart 0 262 16 0.5>
+<item><iceandfire:arcane_dragon_flesh 0 280 16 0.5>
+<item><iceandfire:dragon_skull_arcane 0 298 16 0.5>
+<item><iceandfire:star_lily 0 316 16 0.5>
+<item><iceandfire:arcane_stew 0 334 16 0.5>
+<item><iceandfire:summoning_crystal_arcane 0 352 16 0.5>
+<item><iceandfire:armor_midnight_helmet,iceandfire:armor_starlight_helmet,iceandfire:armor_astral_helmet,iceandfire:armor_nebula_helmet 0 208 35 0.5>
+<item><iceandfire:armor_midnight_chestplate,iceandfire:armor_starlight_chestplate,iceandfire:armor_astral_chestplate,iceandfire:armor_nebula_chestplate 0 226 35 0.5>
+<item><iceandfire:armor_midnight_leggings,iceandfire:armor_starlight_leggings,iceandfire:armor_astral_leggings,iceandfire:armor_nebula_leggings 0 244 35 0.5>
+<item><iceandfire:armor_midnight_boots,iceandfire:armor_starlight_boots,iceandfire:armor_astral_boots,iceandfire:armor_nebula_boots 0 262 35 0.5>
+<item><iceandfire:dragonbone_sword_arcane 0 280 35 0.5>
+<item><iceandfire:dragonsteel_arcane_ingot 0 298 35 0.5>
+<item><iceandfire:dragonsteel_arcane_sword 0 316 35 0.5>
+<item><iceandfire:dragonforge_arcane_core 0 334 35 0.5>
+<item><iceandfire:dragonforge_arcane_brick 0 352 35 0.5>
+§lThe father.§r The dragon of the
+End is one of them, the oldest.
+When he dies he falls on his
+island, and his body can be
+harvested like any other.
+
+§lEach one§r who fought also gets
+an egg, 12 scales, 8 bottles of
+blood and a heart.
+
+Its flesh gives 60 mana, night
+vision and a couple of seconds in
+the air.
+
+Its lily, that of the stars, grows
+on the islands of the End; one
+also makes it of another dragon
+lily, amethyst and an ender pearl.
+
+
+
+
+
+
+
+§lFour pieces§r of its armour give
+25% more damage with its element,
+half of what you take from it, and
+also: mana pays a fifth of the
+damage, spells cost 15% less and
+nothing breaks your wards.
+
+§lIts forge§r asks for bricks of its
+scales and for its own breath. Out
+of iron and its blood comes
+dragonsteel.
+
+§lIts mausoleum§r is a black sphere
+on the islands of the End.

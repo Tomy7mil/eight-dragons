@@ -1,0 +1,10 @@
+{
+ "type": "iceandfire:dragonforge",
+ "dragonType": "ice",
+ "cookTime": 1000,
+ "input": "dragon_arsenal:dried_leather",
+ "blood": "iceandfire:ice_dragon_blood",
+ "result": {
+  "id": "dragon_arsenal:ice_breath_leather"
+ }
+}

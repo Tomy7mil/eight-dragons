@@ -1,0 +1,309 @@
+{
+ "sources": [
+  {
+   "type": "dragon_aether:dyed",
+   "pictures": {
+    "dragon_aether:item/aether_brick": {
+     "of": "minecraft:item/nether_brick",
+     "dye": "brick"
+    },
+    "dragon_aether:item/aether_lantern": {
+     "of": "minecraft:item/soul_lantern",
+     "dye": "lantern"
+    },
+    "dragon_aether:item/aetherite_axe": {
+     "of": "minecraft:item/netherite_axe",
+     "dye": "aetherite"
+    },
+    "dragon_aether:item/aetherite_boots": {
+     "of": "minecraft:item/netherite_boots",
+     "dye": "aetherite"
+    },
+    "dragon_aether:item/aetherite_chestplate": {
+     "of": "minecraft:item/netherite_chestplate",
+     "dye": "aetherite"
+    },
+    "dragon_aether:item/aetherite_helmet": {
+     "of": "minecraft:item/netherite_helmet",
+     "dye": "aetherite"
+    },
+    "dragon_aether:item/aetherite_hoe": {
+     "of": "minecraft:item/netherite_hoe",
+     "dye": "aetherite"
+    },
+    "dragon_aether:item/aetherite_horse_armor": {
+     "of": "minecraft:item/netherite_horse_armor",
+     "dye": "aetherite"
+    },
+    "dragon_aether:item/aetherite_ingot": {
+     "of": "minecraft:item/netherite_ingot",
+     "dye": "aetherite"
+    },
+    "dragon_aether:item/aetherite_leggings": {
+     "of": "minecraft:item/netherite_leggings",
+     "dye": "aetherite"
+    },
+    "dragon_aether:item/aetherite_nautilus_armor": {
+     "of": "minecraft:item/netherite_nautilus_armor",
+     "dye": "aetherite"
+    },
+    "dragon_aether:item/aetherite_pickaxe": {
+     "of": "minecraft:item/netherite_pickaxe",
+     "dye": "aetherite"
+    },
+    "dragon_aether:item/aetherite_scrap": {
+     "of": "minecraft:item/netherite_scrap",
+     "dye": "aetherite"
+    },
+    "dragon_aether:item/aetherite_shovel": {
+     "of": "minecraft:item/netherite_shovel",
+     "dye": "aetherite"
+    },
+    "dragon_aether:item/aetherite_spear": {
+     "of": "minecraft:item/netherite_spear",
+     "dye": "aetherite"
+    },
+    "dragon_aether:item/aetherite_spear_in_hand": {
+     "of": "minecraft:item/netherite_spear_in_hand",
+     "dye": "aetherite"
+    },
+    "dragon_aether:item/aetherite_sword": {
+     "of": "minecraft:item/netherite_sword",
+     "dye": "aetherite"
+    },
+    "dragon_aether:item/aetherite_upgrade_smithing_template": {
+     "of": "minecraft:item/netherite_upgrade_smithing_template",
+     "dye": "template"
+    },
+    "dragon_aether:item/dawn_door": {
+     "of": "minecraft:item/crimson_door",
+     "dye": "dawn_wood"
+    },
+    "dragon_aether:item/dawn_hanging_sign": {
+     "of": "minecraft:item/crimson_hanging_sign",
+     "dye": "dawn_board"
+    },
+    "dragon_aether:item/dawn_sign": {
+     "of": "minecraft:item/crimson_sign",
+     "dye": "dawn_wood"
+    },
+    "dragon_aether:item/disc_aether": {
+     "of": "minecraft:item/music_disc_pigstep",
+     "dye": "disc"
+    },
+    "dragon_aether:item/dusk_blades": {
+     "of": "minecraft:item/nether_sprouts",
+     "dye": "dusk"
+    },
+    "dragon_aether:item/dusk_bud_on_a_stick": {
+     "of": "minecraft:item/warped_fungus_on_a_stick",
+     "dye": "on_a_stick"
+    },
+    "dragon_aether:item/dusk_door": {
+     "of": "minecraft:item/warped_door",
+     "dye": "dusk_wood"
+    },
+    "dragon_aether:item/dusk_hanging_sign": {
+     "of": "minecraft:item/warped_hanging_sign",
+     "dye": "dusk_board"
+    },
+    "dragon_aether:item/dusk_sign": {
+     "of": "minecraft:item/warped_sign",
+     "dye": "dusk_wood"
+    },
+    "dragon_aether:item/frost_charge": {
+     "of": "minecraft:item/fire_charge",
+     "dye": "charge"
+    },
+    "dragon_aether:item/frost_wart": {
+     "of": "minecraft:item/nether_wart",
+     "dye": "wart"
+    },
+    "dragon_aether:item/hoar_bone": {
+     "of": "iceandfire:item/witherbone",
+     "dye": "bone"
+    },
+    "dragon_aether:item/hoar_bone_handle": {
+     "of": "spartanfire:item/witherbone_handle",
+     "dye": "grip"
+    },
+    "dragon_aether:item/hoar_bone_pole": {
+     "of": "spartanfire:item/witherbone_pole",
+     "dye": "grip"
+    },
+    "dragon_aether:item/ice_blaze_powder": {
+     "of": "minecraft:item/blaze_powder",
+     "dye": "rod"
+    },
+    "dragon_aether:item/ice_blaze_rod": {
+     "of": "minecraft:item/blaze_rod",
+     "dye": "rod"
+    },
+    "dragon_aether:item/ice_flint": {
+     "of": "minecraft:item/flint",
+     "dye": "ice_flint"
+    },
+    "dragon_aether:item/ice_lighter": {
+     "of": "minecraft:item/flint_and_steel",
+     "dye": "ice_lighter"
+    },
+    "dragon_aether:item/ice_shard": {
+     "of": "minecraft:item/prismarine_shard",
+     "dye": "shard"
+    },
+    "dragon_aether:item/liquid_aether_bucket": {
+     "of": "minecraft:item/lava_bucket",
+     "dye": "bucket"
+    },
+    "dragon_aether:item/rime_cream": {
+     "of": "minecraft:item/magma_cream",
+     "dye": "cream"
+    },
+    "dragon_aether:item/sky_basalt": {
+     "of": "minecraft:item/quartz",
+     "dye": "basalt"
+    },
+    "dragon_aether:item/skyray_tear": {
+     "of": "minecraft:item/ghast_tear",
+     "dye": "tear"
+    },
+    "dragon_aether:item/solstice_star": {
+     "of": "minecraft:item/nether_star",
+     "dye": "solstice"
+    },
+    "dragon_aether:item/starstone_dust": {
+     "of": "minecraft:item/glowstone_dust",
+     "dye": "star"
+    },
+    "spartanfire:item/aetherite_battle_hammer": {
+     "of": "spartan_weaponry_unofficial:item/netherite_battle_hammer",
+     "dye": "aetherite"
+    },
+    "spartanfire:item/aetherite_battleaxe": {
+     "of": "spartan_weaponry_unofficial:item/netherite_battleaxe",
+     "dye": "aetherite"
+    },
+    "spartanfire:item/aetherite_boomerang": {
+     "of": "spartan_weaponry_unofficial:item/netherite_boomerang",
+     "dye": "aetherite"
+    },
+    "spartanfire:item/aetherite_dagger": {
+     "of": "spartan_weaponry_unofficial:item/netherite_dagger",
+     "dye": "aetherite"
+    },
+    "spartanfire:item/aetherite_flanged_mace": {
+     "of": "spartan_weaponry_unofficial:item/netherite_flanged_mace",
+     "dye": "aetherite"
+    },
+    "spartanfire:item/aetherite_glaive": {
+     "of": "spartan_weaponry_unofficial:item/netherite_glaive",
+     "dye": "aetherite"
+    },
+    "spartanfire:item/aetherite_greatsword": {
+     "of": "spartan_weaponry_unofficial:item/netherite_greatsword",
+     "dye": "aetherite"
+    },
+    "spartanfire:item/aetherite_halberd": {
+     "of": "spartan_weaponry_unofficial:item/netherite_halberd",
+     "dye": "aetherite"
+    },
+    "spartanfire:item/aetherite_heavy_crossbow_loaded": {
+     "of": "spartan_weaponry_unofficial:item/netherite_heavy_crossbow_loaded",
+     "dye": "aetherite"
+    },
+    "spartanfire:item/aetherite_heavy_crossbow_pulling_0": {
+     "of": "spartan_weaponry_unofficial:item/netherite_heavy_crossbow_pulling_0",
+     "dye": "aetherite"
+    },
+    "spartanfire:item/aetherite_heavy_crossbow_pulling_1": {
+     "of": "spartan_weaponry_unofficial:item/netherite_heavy_crossbow_pulling_1",
+     "dye": "aetherite"
+    },
+    "spartanfire:item/aetherite_heavy_crossbow_pulling_2": {
+     "of": "spartan_weaponry_unofficial:item/netherite_heavy_crossbow_pulling_2",
+     "dye": "aetherite"
+    },
+    "spartanfire:item/aetherite_heavy_crossbow_standby": {
+     "of": "spartan_weaponry_unofficial:item/netherite_heavy_crossbow_standby",
+     "dye": "aetherite"
+    },
+    "spartanfire:item/aetherite_javelin": {
+     "of": "spartan_weaponry_unofficial:item/netherite_javelin",
+     "dye": "aetherite"
+    },
+    "spartanfire:item/aetherite_katana": {
+     "of": "spartan_weaponry_unofficial:item/netherite_katana",
+     "dye": "aetherite"
+    },
+    "spartanfire:item/aetherite_lance": {
+     "of": "spartan_weaponry_unofficial:item/netherite_lance",
+     "dye": "aetherite"
+    },
+    "spartanfire:item/aetherite_longbow_pulling_0": {
+     "of": "spartan_weaponry_unofficial:item/netherite_longbow_pulling_0",
+     "dye": "aetherite"
+    },
+    "spartanfire:item/aetherite_longbow_pulling_1": {
+     "of": "spartan_weaponry_unofficial:item/netherite_longbow_pulling_1",
+     "dye": "aetherite"
+    },
+    "spartanfire:item/aetherite_longbow_pulling_2": {
+     "of": "spartan_weaponry_unofficial:item/netherite_longbow_pulling_2",
+     "dye": "aetherite"
+    },
+    "spartanfire:item/aetherite_longbow_standby": {
+     "of": "spartan_weaponry_unofficial:item/netherite_longbow_standby",
+     "dye": "aetherite"
+    },
+    "spartanfire:item/aetherite_longsword": {
+     "of": "spartan_weaponry_unofficial:item/netherite_longsword",
+     "dye": "aetherite"
+    },
+    "spartanfire:item/aetherite_parrying_dagger": {
+     "of": "spartan_weaponry_unofficial:item/netherite_parrying_dagger",
+     "dye": "aetherite"
+    },
+    "spartanfire:item/aetherite_pike": {
+     "of": "spartan_weaponry_unofficial:item/netherite_pike",
+     "dye": "aetherite"
+    },
+    "spartanfire:item/aetherite_quarterstaff": {
+     "of": "spartan_weaponry_unofficial:item/netherite_quarterstaff",
+     "dye": "aetherite"
+    },
+    "spartanfire:item/aetherite_rapier": {
+     "of": "spartan_weaponry_unofficial:item/netherite_rapier",
+     "dye": "aetherite"
+    },
+    "spartanfire:item/aetherite_saber": {
+     "of": "spartan_weaponry_unofficial:item/netherite_saber",
+     "dye": "aetherite"
+    },
+    "spartanfire:item/aetherite_scythe": {
+     "of": "spartan_weaponry_unofficial:item/netherite_scythe",
+     "dye": "aetherite"
+    },
+    "spartanfire:item/aetherite_spear": {
+     "of": "spartan_weaponry_unofficial:item/netherite_spear",
+     "dye": "aetherite"
+    },
+    "spartanfire:item/aetherite_spear_in_hand": {
+     "of": "spartan_weaponry_unofficial:item/netherite_spear_in_hand",
+     "dye": "aetherite"
+    },
+    "spartanfire:item/aetherite_throwing_knife": {
+     "of": "spartan_weaponry_unofficial:item/netherite_throwing_knife",
+     "dye": "aetherite"
+    },
+    "spartanfire:item/aetherite_tomahawk": {
+     "of": "spartan_weaponry_unofficial:item/netherite_tomahawk",
+     "dye": "aetherite"
+    },
+    "spartanfire:item/aetherite_warhammer": {
+     "of": "spartan_weaponry_unofficial:item/netherite_warhammer",
+     "dye": "aetherite"
+    }
+   }
+  }
+ ]
+}

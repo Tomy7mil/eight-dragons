@@ -1,0 +1,28 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "quiver",
+        "bolts"
+      ]
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "#": "#c:ingots/iron",
+    "L": "#c:leathers",
+    "^": "#spartan_weaponry_unofficial:bolts",
+    "~": "#c:strings"
+  },
+  "pattern": [
+    "L~L",
+    "L^L",
+    "###"
+  ],
+  "result": {
+    "count": 1,
+    "id": "spartan_weaponry_unofficial:small_bolt_quiver"
+  }
+}

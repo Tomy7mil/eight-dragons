@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#dragon_elements:has_breeze_lily",
+  "features": "dragon_elements:breeze_lily",
+  "step": "vegetal_decoration"
+}

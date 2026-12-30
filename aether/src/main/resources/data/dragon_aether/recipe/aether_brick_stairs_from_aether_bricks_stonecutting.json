@@ -1,0 +1,7 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": "dragon_aether:aether_bricks",
+ "result": {
+  "id": "dragon_aether:aether_brick_stairs"
+ }
+}

@@ -1,0 +1,40 @@
+{
+  "values": [
+    {
+      "id": "dragon_grimoires:apprentice_wand",
+      "required": false
+    },
+    {
+      "id": "dragon_grimoires:arcane_wand",
+      "required": false
+    },
+    {
+      "id": "dragon_grimoires:fire_wand",
+      "required": false
+    },
+    {
+      "id": "dragon_grimoires:ice_wand",
+      "required": false
+    },
+    {
+      "id": "dragon_grimoires:lightning_wand",
+      "required": false
+    },
+    {
+      "id": "dragon_grimoires:water_wand",
+      "required": false
+    },
+    {
+      "id": "dragon_grimoires:plant_wand",
+      "required": false
+    },
+    {
+      "id": "dragon_grimoires:earth_wand",
+      "required": false
+    },
+    {
+      "id": "dragon_grimoires:wind_wand",
+      "required": false
+    }
+  ]
+}

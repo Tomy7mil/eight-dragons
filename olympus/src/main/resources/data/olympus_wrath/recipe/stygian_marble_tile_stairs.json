@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "X  ",
+    "XX ",
+    "XXX"
+  ],
+  "key": {
+    "X": "olympus_wrath:stygian_marble_tiles"
+  },
+  "result": {
+    "id": "olympus_wrath:stygian_marble_tile_stairs",
+    "count": 4
+  }
+}

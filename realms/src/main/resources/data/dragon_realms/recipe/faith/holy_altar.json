@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "GWG",
+    "QQQ",
+    "QQQ"
+  ],
+  "key": {
+    "Q": "minecraft:quartz_block",
+    "G": "minecraft:gold_ingot",
+    "W": "minecraft:white_wool"
+  },
+  "result": {
+    "id": "dragon_realms:holy_altar",
+    "count": 1
+  }
+}

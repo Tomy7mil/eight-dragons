@@ -1,0 +1,32 @@
+{
+  "parent": "olympus_wrath:theogony",
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "olympus_wrath:altar_of_the_gods"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "olympus_wrath:altar_of_the_gods"
+    },
+    "title": {
+      "translate": "advancement.olympus_wrath.altar"
+    },
+    "description": {
+      "translate": "advancement.olympus_wrath.altar.desc"
+    },
+    "frame": "task"
+  },
+  "requirements": [
+    [
+      "has"
+    ]
+  ]
+}

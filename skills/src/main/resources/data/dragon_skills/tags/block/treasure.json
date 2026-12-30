@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "iceandfire:gold_pile",
+      "required": false
+    },
+    {
+      "id": "iceandfire:silver_pile",
+      "required": false
+    },
+    {
+      "id": "iceandfire:copper_pile",
+      "required": false
+    }
+  ]
+}

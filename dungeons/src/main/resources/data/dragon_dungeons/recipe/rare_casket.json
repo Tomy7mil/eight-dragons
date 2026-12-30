@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SSS",
+    "SCS",
+    "SSS"
+  ],
+  "key": {
+    "S": "dragon_dungeons:dungeon_shard",
+    "C": "minecraft:chest"
+  },
+  "result": {
+    "id": "dragon_dungeons:rare_casket",
+    "count": 1
+  }
+}

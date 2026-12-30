@@ -1,0 +1,38 @@
+<image><drawings_hatchlings.png 46 60 206 0 102 54 1>
+<link><12.2 135.9 168 22 dragoneggs>
+<text><207.9 163 0.945 6A3FB0 0 §lAll that works>
+<image><drawings_signs.png 209 176 15 0 18 17 1>
+When it had its six minutes, a bolt
+fell on it. That hurts nobody, and
+leaves a hatchling.
+
+
+
+
+
+
+
+
+
+What it eats and how it grows is
+told in "Eggs and Hatchlings".
+
+
+
+
+
+
+§lWhere:§r under the open sky,
+where it rains. In the desert it
+never does, and snow does not
+count.
+
+§lHow long:§r six minutes of rain, all
+at once or not, with somebody
+near.
+
+§lIt stops:§r when the rain does, and
+goes on with the next one.
+
+§lDoes not work:§r anything that
+covers it, not even glass.

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:book",
+    "minecraft:bone"
+  ],
+  "result": {
+    "id": "dragon_realms:black_grimoire",
+    "count": 1
+  }
+}

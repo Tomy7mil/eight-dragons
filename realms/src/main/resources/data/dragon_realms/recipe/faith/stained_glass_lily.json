@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "GAG",
+    "GBG",
+    "GAG"
+  ],
+  "key": {
+    "G": "minecraft:glass_pane",
+    "A": "minecraft:white_dye",
+    "B": "minecraft:blue_dye"
+  },
+  "result": {
+    "id": "dragon_realms:stained_glass_lily",
+    "count": 8
+  }
+}

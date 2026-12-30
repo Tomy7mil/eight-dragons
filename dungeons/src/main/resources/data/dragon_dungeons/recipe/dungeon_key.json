@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SDS",
+    " G ",
+    " G "
+  ],
+  "key": {
+    "S": "dragon_dungeons:dungeon_shard",
+    "D": "minecraft:diamond",
+    "G": "minecraft:gold_ingot"
+  },
+  "result": {
+    "id": "dragon_dungeons:dungeon_key",
+    "count": 1
+  }
+}

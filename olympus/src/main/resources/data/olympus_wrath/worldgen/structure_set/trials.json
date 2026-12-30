@@ -1,0 +1,42 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 70420410,
+    "spacing": 24,
+    "separation": 10
+  },
+  "structures": [
+    {
+      "structure": "olympus_wrath:labyrinth",
+      "weight": 3
+    },
+    {
+      "structure": "olympus_wrath:nemean_cave",
+      "weight": 3
+    },
+    {
+      "structure": "olympus_wrath:chimera_crag",
+      "weight": 3
+    },
+    {
+      "structure": "olympus_wrath:gorgon_temple",
+      "weight": 3
+    },
+    {
+      "structure": "olympus_wrath:weavers_hall",
+      "weight": 3
+    },
+    {
+      "structure": "olympus_wrath:bronze_foundry",
+      "weight": 4
+    },
+    {
+      "structure": "olympus_wrath:lernaean_swamp",
+      "weight": 4
+    },
+    {
+      "structure": "olympus_wrath:walls_of_troy",
+      "weight": 2
+    }
+  ]
+}

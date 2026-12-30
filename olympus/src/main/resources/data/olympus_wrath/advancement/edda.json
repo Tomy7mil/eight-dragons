@@ -1,0 +1,32 @@
+{
+  "parent": "olympus_wrath:root",
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "olympus_wrath:edda"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "olympus_wrath:edda"
+    },
+    "title": {
+      "translate": "advancement.olympus_wrath.edda"
+    },
+    "description": {
+      "translate": "advancement.olympus_wrath.edda.desc"
+    },
+    "frame": "task"
+  },
+  "requirements": [
+    [
+      "has"
+    ]
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "spartan_weaponry_unofficial:flanged_mace",
+  "key": {
+    "#": "#c:ingots/water_dragonsteel",
+    "/": "#c:bones/wither",
+    "|": "#spartanfire:bone_handles"
+  },
+  "pattern": [
+    " ##",
+    " /#",
+    "|  "
+  ],
+  "result": {
+    "count": 1,
+    "id": "spartanfire:water_dragonsteel_flanged_mace"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "flanged_mace"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+ "type": "minecraft:smithing_transform",
+ "addition": "#minecraft:netherite_tool_materials",
+ "base": "dragon_arsenal:shade_boots",
+ "result": {
+  "id": "dragon_arsenal:netherite_light_boots"
+ },
+ "template": "minecraft:netherite_upgrade_smithing_template"
+}

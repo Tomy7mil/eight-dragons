@@ -1,0 +1,28 @@
+{
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "minecraft:blue_ice"
+    },
+    "title": {
+      "translate": "advancement.dragon_dungeons.frozen_keep"
+    },
+    "description": {
+      "translate": "advancement.dragon_dungeons.frozen_keep.desc"
+    },
+    "frame": "goal"
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "dragon_dungeons:root",
+  "rewards": {
+    "experience": 300
+  }
+}

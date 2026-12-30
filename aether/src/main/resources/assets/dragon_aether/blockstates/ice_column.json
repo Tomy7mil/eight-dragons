@@ -1,0 +1,16 @@
+{
+ "variants": {
+  "axis=x": {
+   "model": "dragon_aether:block/ice_column",
+   "x": 90,
+   "y": 90
+  },
+  "axis=y": {
+   "model": "dragon_aether:block/ice_column"
+  },
+  "axis=z": {
+   "model": "dragon_aether:block/ice_column",
+   "x": 90
+  }
+ }
+}

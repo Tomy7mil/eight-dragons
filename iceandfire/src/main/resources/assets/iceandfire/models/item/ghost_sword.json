@@ -1,0 +1,6 @@
+{
+  "parent": "iceandfire:item/handheld_32",
+  "textures": {
+    "layer0": "iceandfire:item/ghost_sword"
+  }
+}

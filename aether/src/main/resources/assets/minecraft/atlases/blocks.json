@@ -1,0 +1,385 @@
+{
+ "sources": [
+  {
+   "type": "dragon_aether:dyed",
+   "pictures": {
+    "dragon_aether:block/aether_anchor_bottom": {
+     "of": "minecraft:block/respawn_anchor_bottom",
+     "dye": "anchor"
+    },
+    "dragon_aether:block/aether_anchor_side0": {
+     "of": "minecraft:block/respawn_anchor_side0",
+     "dye": "anchor"
+    },
+    "dragon_aether:block/aether_anchor_side1": {
+     "of": "minecraft:block/respawn_anchor_side1",
+     "dye": "anchor"
+    },
+    "dragon_aether:block/aether_anchor_side2": {
+     "of": "minecraft:block/respawn_anchor_side2",
+     "dye": "anchor"
+    },
+    "dragon_aether:block/aether_anchor_side3": {
+     "of": "minecraft:block/respawn_anchor_side3",
+     "dye": "anchor"
+    },
+    "dragon_aether:block/aether_anchor_side4": {
+     "of": "minecraft:block/respawn_anchor_side4",
+     "dye": "anchor"
+    },
+    "dragon_aether:block/aether_anchor_top": {
+     "of": "minecraft:block/respawn_anchor_top",
+     "dye": "anchor_light"
+    },
+    "dragon_aether:block/aether_anchor_top_off": {
+     "of": "minecraft:block/respawn_anchor_top_off",
+     "dye": "anchor"
+    },
+    "dragon_aether:block/aether_bricks": {
+     "of": "minecraft:block/nether_bricks",
+     "dye": "brick"
+    },
+    "dragon_aether:block/aether_lantern": {
+     "of": "minecraft:block/soul_lantern",
+     "dye": "lantern"
+    },
+    "dragon_aether:block/aether_portal": {
+     "of": "minecraft:block/nether_portal",
+     "dye": "portal"
+    },
+    "dragon_aether:block/aether_silver_ore": {
+     "of": "minecraft:block/nether_gold_ore",
+     "dye": "silver_ore"
+    },
+    "dragon_aether:block/aether_torch": {
+     "of": "minecraft:block/soul_torch",
+     "dye": "torch"
+    },
+    "dragon_aether:block/aetherite_block": {
+     "of": "minecraft:block/netherite_block",
+     "dye": "aetherite"
+    },
+    "dragon_aether:block/aetherrack": {
+     "of": "minecraft:block/netherrack",
+     "dye": "rock"
+    },
+    "dragon_aether:block/anima_sand": {
+     "of": "minecraft:block/soul_sand",
+     "dye": "anima"
+    },
+    "dragon_aether:block/anima_soil": {
+     "of": "minecraft:block/soul_soil",
+     "dye": "anima_soil"
+    },
+    "dragon_aether:block/azure_aether_bricks": {
+     "of": "minecraft:block/red_nether_bricks",
+     "dye": "azure"
+    },
+    "dragon_aether:block/celestial_debris_side": {
+     "of": "minecraft:block/ancient_debris_side",
+     "dye": "aetherite"
+    },
+    "dragon_aether:block/celestial_debris_top": {
+     "of": "minecraft:block/ancient_debris_top",
+     "dye": "aetherite"
+    },
+    "dragon_aether:block/chiseled_aether_bricks": {
+     "of": "minecraft:block/chiseled_nether_bricks",
+     "dye": "brick"
+    },
+    "dragon_aether:block/chiseled_polished_whitestone": {
+     "of": "minecraft:block/chiseled_polished_blackstone",
+     "dye": "slate"
+    },
+    "dragon_aether:block/chiseled_sky_basalt": {
+     "of": "minecraft:block/chiseled_quartz_block",
+     "dye": "basalt_blocks"
+    },
+    "dragon_aether:block/chiseled_sky_basalt_top": {
+     "of": "minecraft:block/chiseled_quartz_block_top",
+     "dye": "basalt_blocks"
+    },
+    "dragon_aether:block/cracked_aether_bricks": {
+     "of": "minecraft:block/cracked_nether_bricks",
+     "dye": "brick"
+    },
+    "dragon_aether:block/cracked_polished_whitestone_bricks": {
+     "of": "minecraft:block/cracked_polished_blackstone_bricks",
+     "dye": "slate"
+    },
+    "dragon_aether:block/dawn_door_bottom": {
+     "of": "minecraft:block/crimson_door_bottom",
+     "dye": "dawn_wood"
+    },
+    "dragon_aether:block/dawn_door_top": {
+     "of": "minecraft:block/crimson_door_top",
+     "dye": "dawn_wood"
+    },
+    "dragon_aether:block/dawn_fanal": {
+     "of": "minecraft:block/shroomlight",
+     "dye": "dawn_light"
+    },
+    "dragon_aether:block/dawn_fringe": {
+     "of": "minecraft:block/weeping_vines",
+     "dye": "dawn"
+    },
+    "dragon_aether:block/dawn_fringe_plant": {
+     "of": "minecraft:block/weeping_vines_plant",
+     "dye": "dawn"
+    },
+    "dragon_aether:block/dawn_frond": {
+     "of": "minecraft:block/nether_wart_block",
+     "dye": "dawn_crown"
+    },
+    "dragon_aether:block/dawn_grass": {
+     "of": "minecraft:block/crimson_roots",
+     "dye": "dawn"
+    },
+    "dragon_aether:block/dawn_hanging_sign": {
+     "of": "minecraft:block/crimson_hanging_sign",
+     "dye": "dawn_board"
+    },
+    "dragon_aether:block/dawn_nylium": {
+     "of": "minecraft:block/crimson_nylium",
+     "dye": "dawn_floor"
+    },
+    "dragon_aether:block/dawn_nylium_side": {
+     "of": "minecraft:block/crimson_nylium_side",
+     "dye": "dawn_side"
+    },
+    "dragon_aether:block/dawn_planks": {
+     "of": "minecraft:block/crimson_planks",
+     "dye": "dawn_wood"
+    },
+    "dragon_aether:block/dawn_shelf": {
+     "of": "minecraft:block/crimson_shelf",
+     "dye": "dawn_wood"
+    },
+    "dragon_aether:block/dawn_sign": {
+     "of": "minecraft:block/crimson_sign",
+     "dye": "dawn_wood"
+    },
+    "dragon_aether:block/dawn_sprout": {
+     "of": "minecraft:block/crimson_fungus",
+     "dye": "dawn_sprout"
+    },
+    "dragon_aether:block/dawn_stem": {
+     "of": "minecraft:block/crimson_stem",
+     "dye": "dawn_stem"
+    },
+    "dragon_aether:block/dawn_stem_top": {
+     "of": "minecraft:block/crimson_stem_top",
+     "dye": "dawn_stem_top"
+    },
+    "dragon_aether:block/dawn_trapdoor": {
+     "of": "minecraft:block/crimson_trapdoor",
+     "dye": "dawn_wood"
+    },
+    "dragon_aether:block/daystar": {
+     "of": "minecraft:block/beacon",
+     "dye": "daystar"
+    },
+    "dragon_aether:block/dusk_blades": {
+     "of": "minecraft:block/nether_sprouts",
+     "dye": "dusk"
+    },
+    "dragon_aether:block/dusk_door_bottom": {
+     "of": "minecraft:block/warped_door_bottom",
+     "dye": "dusk_wood"
+    },
+    "dragon_aether:block/dusk_door_top": {
+     "of": "minecraft:block/warped_door_top",
+     "dye": "dusk_wood"
+    },
+    "dragon_aether:block/dusk_fanal": {
+     "of": "minecraft:block/shroomlight",
+     "dye": "dusk_light"
+    },
+    "dragon_aether:block/dusk_frond": {
+     "of": "minecraft:block/warped_wart_block",
+     "dye": "dusk_crown"
+    },
+    "dragon_aether:block/dusk_grass": {
+     "of": "minecraft:block/warped_roots",
+     "dye": "dusk"
+    },
+    "dragon_aether:block/dusk_hanging_sign": {
+     "of": "minecraft:block/warped_hanging_sign",
+     "dye": "dusk_board"
+    },
+    "dragon_aether:block/dusk_nylium": {
+     "of": "minecraft:block/warped_nylium",
+     "dye": "dusk_floor"
+    },
+    "dragon_aether:block/dusk_nylium_side": {
+     "of": "minecraft:block/warped_nylium_side",
+     "dye": "dusk_side"
+    },
+    "dragon_aether:block/dusk_planks": {
+     "of": "minecraft:block/warped_planks",
+     "dye": "dusk_wood"
+    },
+    "dragon_aether:block/dusk_shelf": {
+     "of": "minecraft:block/warped_shelf",
+     "dye": "dusk_wood"
+    },
+    "dragon_aether:block/dusk_sign": {
+     "of": "minecraft:block/warped_sign",
+     "dye": "dusk_wood"
+    },
+    "dragon_aether:block/dusk_spiral": {
+     "of": "minecraft:block/twisting_vines",
+     "dye": "dusk"
+    },
+    "dragon_aether:block/dusk_spiral_plant": {
+     "of": "minecraft:block/twisting_vines_plant",
+     "dye": "dusk"
+    },
+    "dragon_aether:block/dusk_sprout": {
+     "of": "minecraft:block/warped_fungus",
+     "dye": "dusk_sprout"
+    },
+    "dragon_aether:block/dusk_stem": {
+     "of": "minecraft:block/warped_stem",
+     "dye": "dusk_stem"
+    },
+    "dragon_aether:block/dusk_stem_top": {
+     "of": "minecraft:block/warped_stem_top",
+     "dye": "dusk_stem_top"
+    },
+    "dragon_aether:block/dusk_trapdoor": {
+     "of": "minecraft:block/warped_trapdoor",
+     "dye": "dusk_wood"
+    },
+    "dragon_aether:block/eternal_ice": {
+     "of": "minecraft:block/obsidian",
+     "dye": "eternal"
+    },
+    "dragon_aether:block/frost_wart_block": {
+     "of": "minecraft:block/nether_wart_block",
+     "dye": "wart"
+    },
+    "dragon_aether:block/frost_wart_stage0": {
+     "of": "minecraft:block/nether_wart_stage0",
+     "dye": "wart"
+    },
+    "dragon_aether:block/frost_wart_stage1": {
+     "of": "minecraft:block/nether_wart_stage1",
+     "dye": "wart"
+    },
+    "dragon_aether:block/frost_wart_stage2": {
+     "of": "minecraft:block/nether_wart_stage2",
+     "dye": "wart"
+    },
+    "dragon_aether:block/ice_column_side": {
+     "of": "minecraft:block/basalt_side",
+     "dye": "column"
+    },
+    "dragon_aether:block/ice_column_top": {
+     "of": "minecraft:block/basalt_top",
+     "dye": "column"
+    },
+    "dragon_aether:block/liquid_aether_flow": {
+     "of": "minecraft:block/lava_flow",
+     "dye": "liquid"
+    },
+    "dragon_aether:block/liquid_aether_still": {
+     "of": "minecraft:block/lava_still",
+     "dye": "liquid"
+    },
+    "dragon_aether:block/polished_ice_column_side": {
+     "of": "minecraft:block/polished_basalt_side",
+     "dye": "column"
+    },
+    "dragon_aether:block/polished_ice_column_top": {
+     "of": "minecraft:block/polished_basalt_top",
+     "dye": "column"
+    },
+    "dragon_aether:block/polished_whitestone": {
+     "of": "minecraft:block/polished_blackstone",
+     "dye": "slate"
+    },
+    "dragon_aether:block/polished_whitestone_bricks": {
+     "of": "minecraft:block/polished_blackstone_bricks",
+     "dye": "slate"
+    },
+    "dragon_aether:block/rime_block": {
+     "of": "minecraft:block/magma",
+     "dye": "rime"
+    },
+    "dragon_aether:block/silvered_whitestone": {
+     "of": "minecraft:block/gilded_blackstone",
+     "dye": "silvered"
+    },
+    "dragon_aether:block/sky_basalt_block_bottom": {
+     "of": "minecraft:block/quartz_block_bottom",
+     "dye": "basalt_blocks"
+    },
+    "dragon_aether:block/sky_basalt_block_side": {
+     "of": "minecraft:block/quartz_block_side",
+     "dye": "basalt_blocks"
+    },
+    "dragon_aether:block/sky_basalt_block_top": {
+     "of": "minecraft:block/quartz_block_top",
+     "dye": "basalt_blocks"
+    },
+    "dragon_aether:block/sky_basalt_bricks": {
+     "of": "minecraft:block/quartz_bricks",
+     "dye": "basalt_blocks"
+    },
+    "dragon_aether:block/sky_basalt_ore": {
+     "of": "minecraft:block/nether_quartz_ore",
+     "dye": "basalt_ore"
+    },
+    "dragon_aether:block/sky_basalt_pillar_side": {
+     "of": "minecraft:block/quartz_pillar_side",
+     "dye": "basalt_blocks"
+    },
+    "dragon_aether:block/sky_basalt_pillar_top": {
+     "of": "minecraft:block/quartz_pillar_top",
+     "dye": "basalt_blocks"
+    },
+    "dragon_aether:block/starstone": {
+     "of": "minecraft:block/glowstone",
+     "dye": "star"
+    },
+    "dragon_aether:block/stripped_dawn_stem": {
+     "of": "minecraft:block/stripped_crimson_stem",
+     "dye": "dawn_wood"
+    },
+    "dragon_aether:block/stripped_dawn_stem_top": {
+     "of": "minecraft:block/stripped_crimson_stem_top",
+     "dye": "dawn_wood"
+    },
+    "dragon_aether:block/stripped_dusk_stem": {
+     "of": "minecraft:block/stripped_warped_stem",
+     "dye": "dusk_wood"
+    },
+    "dragon_aether:block/stripped_dusk_stem_top": {
+     "of": "minecraft:block/stripped_warped_stem_top",
+     "dye": "dusk_wood"
+    },
+    "dragon_aether:block/weeping_snow": {
+     "of": "minecraft:block/crying_obsidian",
+     "dye": "weeping"
+    },
+    "dragon_aether:block/white_fire_0": {
+     "of": "minecraft:block/soul_fire_0",
+     "dye": "white_fire"
+    },
+    "dragon_aether:block/white_fire_1": {
+     "of": "minecraft:block/soul_fire_1",
+     "dye": "white_fire"
+    },
+    "dragon_aether:block/whitestone": {
+     "of": "minecraft:block/blackstone",
+     "dye": "slate"
+    },
+    "dragon_aether:block/whitestone_top": {
+     "of": "minecraft:block/blackstone_top",
+     "dye": "slate"
+    }
+   }
+  }
+ ]
+}

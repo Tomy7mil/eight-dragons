@@ -1,0 +1,11 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "building",
+ "ingredients": [
+  "minecraft:diorite",
+  "dragon_aether:sky_basalt"
+ ],
+ "result": {
+  "id": "minecraft:granite"
+ }
+}

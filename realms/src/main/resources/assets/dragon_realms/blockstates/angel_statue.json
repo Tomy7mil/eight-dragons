@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "dragon_realms:block/angel_statue"
+    },
+    "facing=east": {
+      "model": "dragon_realms:block/angel_statue",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "dragon_realms:block/angel_statue",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "dragon_realms:block/angel_statue",
+      "y": 270
+    }
+  }
+}

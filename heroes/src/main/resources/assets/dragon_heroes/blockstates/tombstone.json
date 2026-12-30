@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "dragon_heroes:block/tombstone",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "dragon_heroes:block/tombstone",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "dragon_heroes:block/tombstone",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "dragon_heroes:block/tombstone",
+      "y": 270
+    }
+  }
+}

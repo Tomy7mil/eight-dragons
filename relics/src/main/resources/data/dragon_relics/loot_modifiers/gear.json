@@ -1,0 +1,339 @@
+{
+  "type": "dragon_relics:gear",
+  "priority": -100,
+  "places": [
+    {
+      "text": "chests/conquest",
+      "odds": [
+        0.1,
+        0.4,
+        0.35,
+        0.12
+      ]
+    },
+    {
+      "text": "chests/champion",
+      "odds": [
+        0.2,
+        0.4,
+        0.2,
+        0.05
+      ]
+    },
+    {
+      "text": "dragon_dungeons:chests/tier_6",
+      "odds": [
+        0.25,
+        0.35,
+        0.18,
+        0.04
+      ]
+    },
+    {
+      "text": "dragon_dungeons:chests/tier_5",
+      "odds": [
+        0.25,
+        0.32,
+        0.14,
+        0.03
+      ]
+    },
+    {
+      "text": "dragon_dungeons:chests/tier_4",
+      "odds": [
+        0.3,
+        0.28,
+        0.1,
+        0.02
+      ]
+    },
+    {
+      "text": "dragon_dungeons:",
+      "odds": [
+        0.35,
+        0.2,
+        0.06,
+        0.01
+      ]
+    },
+    {
+      "text": "olympus_wrath:chests/north_gods",
+      "odds": [
+        0.1,
+        0.4,
+        0.35,
+        0.12
+      ]
+    },
+    {
+      "text": "olympus_wrath:chests/gods",
+      "odds": [
+        0.1,
+        0.4,
+        0.35,
+        0.12
+      ]
+    },
+    {
+      "text": "olympus_wrath:",
+      "odds": [
+        0.25,
+        0.35,
+        0.16,
+        0.04
+      ]
+    },
+    {
+      "text": "dragon_deep:chests/",
+      "odds": [
+        0.2,
+        0.36,
+        0.18,
+        0.05
+      ]
+    },
+    {
+      "text": "female_cave",
+      "odds": [
+        0.15,
+        0.4,
+        0.28,
+        0.08
+      ]
+    },
+    {
+      "text": "male_cave",
+      "odds": [
+        0.2,
+        0.38,
+        0.2,
+        0.05
+      ]
+    },
+    {
+      "text": "dragon_roost",
+      "odds": [
+        0.3,
+        0.25,
+        0.1,
+        0.02
+      ]
+    },
+    {
+      "text": "mausoleum",
+      "odds": [
+        0.2,
+        0.36,
+        0.2,
+        0.05
+      ]
+    },
+    {
+      "text": "hydra_cave",
+      "odds": [
+        0.25,
+        0.3,
+        0.14,
+        0.03
+      ]
+    },
+    {
+      "text": "cyclops_cave",
+      "odds": [
+        0.25,
+        0.3,
+        0.14,
+        0.03
+      ]
+    },
+    {
+      "text": "chests/vault",
+      "odds": [
+        0.15,
+        0.4,
+        0.25,
+        0.06
+      ]
+    },
+    {
+      "text": "chests/royal",
+      "odds": [
+        0.1,
+        0.4,
+        0.3,
+        0.08
+      ]
+    },
+    {
+      "text": "chests/smugglers",
+      "odds": [
+        0.3,
+        0.28,
+        0.1,
+        0.02
+      ]
+    },
+    {
+      "text": "chests/thieves",
+      "odds": [
+        0.25,
+        0.32,
+        0.14,
+        0.03
+      ]
+    },
+    {
+      "text": "chests/crypt",
+      "odds": [
+        0.25,
+        0.32,
+        0.14,
+        0.03
+      ]
+    },
+    {
+      "text": "chests/ruins",
+      "odds": [
+        0.3,
+        0.28,
+        0.1,
+        0.02
+      ]
+    },
+    {
+      "text": "chests/bandits",
+      "odds": [
+        0.35,
+        0.2,
+        0.06,
+        0.01
+      ]
+    },
+    {
+      "text": "chests/watchtower",
+      "odds": [
+        0.3,
+        0.16,
+        0.04,
+        0.005
+      ]
+    },
+    {
+      "text": "chests/shop_smith",
+      "odds": [
+        0.25,
+        0.1,
+        0.02,
+        0.002
+      ]
+    },
+    {
+      "text": "chests/barracks",
+      "odds": [
+        0.25,
+        0.1,
+        0.02,
+        0.002
+      ]
+    },
+    {
+      "text": "end_city",
+      "odds": [
+        0.2,
+        0.36,
+        0.22,
+        0.06
+      ]
+    },
+    {
+      "text": "ancient_city",
+      "odds": [
+        0.15,
+        0.4,
+        0.25,
+        0.07
+      ]
+    },
+    {
+      "text": "bastion_treasure",
+      "odds": [
+        0.2,
+        0.36,
+        0.2,
+        0.05
+      ]
+    },
+    {
+      "text": "woodland_mansion",
+      "odds": [
+        0.25,
+        0.34,
+        0.16,
+        0.04
+      ]
+    },
+    {
+      "text": "stronghold",
+      "odds": [
+        0.3,
+        0.28,
+        0.1,
+        0.02
+      ]
+    },
+    {
+      "text": "reward_ominous",
+      "odds": [
+        0.2,
+        0.36,
+        0.2,
+        0.05
+      ]
+    },
+    {
+      "text": "trial_chambers",
+      "odds": [
+        0.3,
+        0.24,
+        0.08,
+        0.015
+      ]
+    },
+    {
+      "text": "buried_treasure",
+      "odds": [
+        0.25,
+        0.32,
+        0.15,
+        0.04
+      ]
+    },
+    {
+      "text": "village",
+      "odds": [
+        0.18,
+        0.05,
+        0.01,
+        0.001
+      ]
+    },
+    {
+      "text": ":chests/",
+      "odds": [
+        0.3,
+        0.18,
+        0.05,
+        0.008
+      ]
+    },
+    {
+      "text": ":chest/",
+      "odds": [
+        0.3,
+        0.18,
+        0.05,
+        0.008
+      ]
+    }
+  ]
+}

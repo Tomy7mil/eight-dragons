@@ -1,0 +1,35 @@
+package com.iafenvoy.iceandfire.item.ability;
+
+import com.iafenvoy.iceandfire.element.DragonElement;
+import com.iafenvoy.iceandfire.config.IafCommonConfig;
+import net.minecraft.ChatFormatting;
+import net.minecraft.network.chat.Component;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.item.ItemStack;
+
+import java.util.function.Consumer;
+
+public class LightningDragonBloodToolAbility implements PostHitAbility {
+    private final ElementBonusAbility damageBonus = new ElementBonusAbility(DragonElement.LIGHTNING, 8.0F);
+
+    @Override
+    public void active(ItemStack stack, LivingEntity target, LivingEntity attacker) {
+        this.damageBonus.active(stack, target, attacker);
+        if (this.isEnable()) {
+            BuiltinAbilities.SUMMON_LIGHTNING.active(stack, target, attacker);
+        }
+    }
+
+    @Override
+    public boolean isEnable() {
+        return IafCommonConfig.INSTANCE.tools.dragonLightningAbility.getValue();
+    }
+
+    @Override
+    public void addDescription(Consumer<Component> tooltip) {
+        this.damageBonus.addDescription(tooltip);
+        if (this.isEnable()) {
+            tooltip.accept(Component.translatable("dragon_sword_lightning.hurt2").withStyle(ChatFormatting.DARK_PURPLE));
+        }
+    }
+}

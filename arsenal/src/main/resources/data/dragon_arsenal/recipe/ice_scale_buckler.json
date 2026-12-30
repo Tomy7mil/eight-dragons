@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  " M ",
+  "MGM",
+  " M "
+ ],
+ "key": {
+  "M": "#dragon_grimoires:ice_dragon_scales",
+  "G": "dragon_arsenal:ice_scaled_leather"
+ },
+ "result": {
+  "id": "dragon_arsenal:ice_scale_buckler"
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "type": "iceandfire:dragonforge",
+ "dragonType": "arcane",
+ "cookTime": 1000,
+ "input": "dragon_arsenal:dried_leather",
+ "blood": "iceandfire:arcane_dragon_blood",
+ "result": {
+  "id": "dragon_arsenal:arcane_breath_leather"
+ }
+}

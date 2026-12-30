@@ -1,0 +1,170 @@
+{
+ "ui.level": {
+  "subtitle": "subtitles.dragon_heroes.ui.level",
+  "sounds": [
+   "dragon_heroes:ui/level"
+  ]
+ },
+ "ui.learn": {
+  "subtitle": "subtitles.dragon_heroes.ui.learn",
+  "sounds": [
+   "dragon_heroes:ui/learn"
+  ]
+ },
+ "ui.master": {
+  "subtitle": "subtitles.dragon_heroes.ui.master",
+  "sounds": [
+   "dragon_heroes:ui/master"
+  ]
+ },
+ "ui.page": {
+  "subtitle": "subtitles.dragon_heroes.ui.page",
+  "sounds": [
+   "dragon_heroes:ui/page"
+  ]
+ },
+ "ui.chapter": {
+  "subtitle": "subtitles.dragon_heroes.ui.chapter",
+  "sounds": [
+   "dragon_heroes:ui/chapter"
+  ]
+ },
+ "ui.step": {
+  "subtitle": "subtitles.dragon_heroes.ui.step",
+  "sounds": [
+   "dragon_heroes:ui/step"
+  ]
+ },
+ "ui.errand": {
+  "subtitle": "subtitles.dragon_heroes.ui.errand",
+  "sounds": [
+   "dragon_heroes:ui/errand"
+  ]
+ },
+ "ui.coins": {
+  "subtitle": "subtitles.dragon_heroes.ui.coins",
+  "sounds": [
+   "dragon_heroes:ui/coins"
+  ]
+ },
+ "ui.cut_purse": {
+  "subtitle": "subtitles.dragon_heroes.ui.cut_purse",
+  "sounds": [
+   "dragon_heroes:ui/cut_purse"
+  ]
+ },
+ "ui.trust_up": {
+  "subtitle": "subtitles.dragon_heroes.ui.trust_up",
+  "sounds": [
+   "dragon_heroes:ui/trust_up"
+  ]
+ },
+ "ui.trust_down": {
+  "subtitle": "subtitles.dragon_heroes.ui.trust_down",
+  "sounds": [
+   "dragon_heroes:ui/trust_down"
+  ]
+ },
+ "ui.bond": {
+  "subtitle": "subtitles.dragon_heroes.ui.bond",
+  "sounds": [
+   "dragon_heroes:ui/bond"
+  ]
+ },
+ "ui.ready": {
+  "subtitle": "subtitles.dragon_heroes.ui.ready",
+  "sounds": [
+   "dragon_heroes:ui/ready"
+  ]
+ },
+ "ui.perk": {
+  "subtitle": "subtitles.dragon_heroes.ui.perk",
+  "sounds": [
+   "dragon_heroes:ui/perk"
+  ]
+ },
+ "ui.rune": {
+  "subtitle": "subtitles.dragon_heroes.ui.rune",
+  "sounds": [
+   "dragon_heroes:ui/rune"
+  ]
+ },
+ "ui.attribute": {
+  "subtitle": "subtitles.dragon_heroes.ui.attribute",
+  "sounds": [
+   "dragon_heroes:ui/attribute"
+  ]
+ },
+ "ui.room": {
+  "subtitle": "subtitles.dragon_heroes.ui.room",
+  "sounds": [
+   "dragon_heroes:ui/room"
+  ]
+ },
+ "ui.conquest": {
+  "subtitle": "subtitles.dragon_heroes.ui.conquest",
+  "sounds": [
+   "dragon_heroes:ui/conquest"
+  ]
+ },
+ "ui.nemesis": {
+  "subtitle": "subtitles.dragon_heroes.ui.nemesis",
+  "sounds": [
+   "dragon_heroes:ui/nemesis"
+  ]
+ },
+ "ui.stealth": {
+  "subtitle": "subtitles.dragon_heroes.ui.stealth",
+  "sounds": [
+   "dragon_heroes:ui/stealth"
+  ]
+ },
+ "ui.whistle": {
+  "subtitle": "subtitles.dragon_heroes.ui.whistle",
+  "sounds": [
+   "dragon_heroes:ui/whistle"
+  ]
+ },
+ "ui.letter": {
+  "subtitle": "subtitles.dragon_heroes.ui.letter",
+  "sounds": [
+   "dragon_heroes:ui/letter"
+  ]
+ },
+ "ui.prayer": {
+  "subtitle": "subtitles.dragon_heroes.ui.prayer",
+  "sounds": [
+   "dragon_heroes:ui/prayer"
+  ]
+ },
+ "ui.dark_prayer": {
+  "subtitle": "subtitles.dragon_heroes.ui.dark_prayer",
+  "sounds": [
+   "dragon_heroes:ui/dark_prayer"
+  ]
+ },
+ "ui.old_song": {
+  "subtitle": "subtitles.dragon_heroes.ui.old_song",
+  "sounds": [
+   "dragon_heroes:ui/old_song"
+  ]
+ },
+ "ui.hymn": {
+  "subtitle": "subtitles.dragon_heroes.ui.hymn",
+  "sounds": [
+   "dragon_heroes:ui/hymn"
+  ]
+ },
+ "ui.dark_hymn": {
+  "subtitle": "subtitles.dragon_heroes.ui.dark_hymn",
+  "sounds": [
+   "dragon_heroes:ui/dark_hymn"
+  ]
+ },
+ "ui.old_hymn": {
+  "subtitle": "subtitles.dragon_heroes.ui.old_hymn",
+  "sounds": [
+   "dragon_heroes:ui/old_hymn"
+  ]
+ }
+}

@@ -1,0 +1,59 @@
+<item><iceandfire:armor_red_chestplate,iceandfire:armor_green_chestplate,iceandfire:armor_bronze_chestplate,iceandfire:armor_gray_chestplate 0 11 50 0.625>
+<text><38.2 61 0.945 A0301C 0 §lFuego>
+<text><38.2 70.5 0.945 303030 0 El fuego no te quema y la>
+<text><38.2 79.5 0.945 303030 0 lava hace la mitad.>
+<item><iceandfire:armor_blue_chestplate,iceandfire:armor_white_chestplate,iceandfire:armor_sapphire_chestplate,iceandfire:armor_silver_chestplate 0 11 80 0.625>
+<text><38.2 99 0.945 2A7396 0 §lHielo>
+<text><38.2 108.5 0.945 303030 0 Nada te congela ni te frena.>
+<item><iceandfire:armor_electric_chestplate,iceandfire:armor_amethyst_chestplate,iceandfire:armor_copper_chestplate,iceandfire:armor_black_chestplate 0 11 110 0.625>
+<text><38.2 137 0.945 6A3FB0 0 §lRayo>
+<text><38.2 146.5 0.945 303030 0 Corres más rápido y los>
+<text><38.2 155.5 0.945 303030 0 rayos no te hacen daño.>
+<item><iceandfire:armor_abyssal_chestplate,iceandfire:armor_turquoise_chestplate,iceandfire:armor_coral_chestplate,iceandfire:armor_pearl_chestplate 0 11 141 0.625>
+<text><38.2 175 0.945 1F55A8 0 §lAgua>
+<text><38.2 184.5 0.945 303030 0 Respiras bajo el agua y>
+<text><38.2 193.5 0.945 303030 0 nadas más rápido.>
+<item><iceandfire:armor_verdant_chestplate,iceandfire:armor_blossom_chestplate,iceandfire:armor_autumn_chestplate,iceandfire:armor_fungal_chestplate 0 166 42 0.625>
+<text><231.9 51 0.945 3A741C 0 §lPlanta>
+<text><231.9 60.5 0.945 303030 0 Te curas poco a poco, y ni el>
+<text><231.9 69.5 0.945 303030 0 veneno ni las raíces te>
+<text><231.9 78.5 0.945 303030 0 afectan.>
+<item><iceandfire:armor_terracotta_chestplate,iceandfire:armor_granite_chestplate,iceandfire:armor_geode_chestplate,iceandfire:armor_malachite_chestplate 0 166 72 0.625>
+<text><231.9 89 0.945 8A5A22 0 §lTierra>
+<text><231.9 98.5 0.945 303030 0 Picas más rápido, las caídas>
+<text><231.9 107.5 0.945 303030 0 hacen la mitad y nada agrieta>
+<text><231.9 116.5 0.945 303030 0 tu armadura.>
+<item><iceandfire:armor_cirrus_chestplate,iceandfire:armor_dusk_chestplate,iceandfire:armor_zephyr_chestplate,iceandfire:armor_tempest_chestplate 0 166 102 0.625>
+<text><231.9 127 0.945 3F7583 0 §lViento>
+<text><231.9 136.5 0.945 303030 0 Saltas más alto, las caídas no>
+<text><231.9 145.5 0.945 303030 0 te hacen daño y nada te>
+<text><231.9 154.5 0.945 303030 0 deja a la deriva.>
+<item><iceandfire:armor_midnight_chestplate,iceandfire:armor_starlight_chestplate,iceandfire:armor_astral_chestplate,iceandfire:armor_nebula_chestplate 0 166 133 0.625>
+<text><231.9 165 0.945 7A2FB0 0 §lArcano>
+<text><231.9 174.5 0.945 303030 0 El maná paga un quinto del>
+<text><231.9 183.5 0.945 303030 0 daño, los hechizos cuestan>
+<text><231.9 192.5 0.945 303030 0 un 15 % menos y nada rompe>
+<text><231.9 201.5 0.945 303030 0 tu protección.>
+Cuatro piezas del mismo elemento
+dan un 25 % más de daño con él,
+la mitad del que recibes de él, y
+una ventaja propia.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Valen las escamas de cualquiera
+de sus colores, el acero
+dracónico, o unas con otro.

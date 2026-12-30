@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " B ",
+    "BCB",
+    " B "
+  ],
+  "key": {
+    "B": "#minecraft:stone_bricks",
+    "C": "minecraft:compass"
+  },
+  "result": {
+    "id": "dragon_dungeons:dungeon_seeker",
+    "count": 1
+  }
+}

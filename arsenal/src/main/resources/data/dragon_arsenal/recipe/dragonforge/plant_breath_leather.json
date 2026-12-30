@@ -1,0 +1,10 @@
+{
+ "type": "iceandfire:dragonforge",
+ "dragonType": "plant",
+ "cookTime": 1000,
+ "input": "dragon_arsenal:dried_leather",
+ "blood": "iceandfire:plant_dragon_blood",
+ "result": {
+  "id": "dragon_arsenal:plant_breath_leather"
+ }
+}

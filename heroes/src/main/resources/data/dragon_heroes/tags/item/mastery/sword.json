@@ -1,0 +1,25 @@
+{
+  "values": [
+    "#minecraft:swords",
+    {
+      "id": "#spartan_weaponry_unofficial:greatswords",
+      "required": false
+    },
+    {
+      "id": "#spartan_weaponry_unofficial:longswords",
+      "required": false
+    },
+    {
+      "id": "#spartan_weaponry_unofficial:katanas",
+      "required": false
+    },
+    {
+      "id": "#spartan_weaponry_unofficial:sabers",
+      "required": false
+    },
+    {
+      "id": "#spartan_weaponry_unofficial:rapiers",
+      "required": false
+    }
+  ]
+}

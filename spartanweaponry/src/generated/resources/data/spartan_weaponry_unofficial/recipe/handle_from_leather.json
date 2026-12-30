@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "group": "spartan_weaponry_unofficial:handle",
+  "ingredients": [
+    "#c:rods/wooden",
+    "#c:rods/wooden",
+    "#c:rods/wooden",
+    "#c:rods/wooden",
+    "#c:leathers"
+  ],
+  "result": {
+    "count": 4,
+    "id": "spartan_weaponry_unofficial:handle"
+  }
+}

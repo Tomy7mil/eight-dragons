@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "#iceandfire:overgrown_blocks",
+    "#iceandfire:overgrown_blocks",
+    "#iceandfire:overgrown_blocks",
+    "#iceandfire:overgrown_blocks",
+    "#iceandfire:overgrown_blocks",
+    "#iceandfire:overgrown_blocks",
+    "#iceandfire:overgrown_blocks",
+    "#iceandfire:overgrown_blocks",
+    "#iceandfire:overgrown_blocks"
+  ],
+  "result": {
+    "id": "minecraft:gravel"
+  }
+}

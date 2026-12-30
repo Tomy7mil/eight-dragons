@@ -1,0 +1,25 @@
+{
+  "values": [
+    "dragon_realms:hell_knight",
+    "dragon_realms:herald",
+    "dragon_realms:imp",
+    "minecraft:blaze",
+    "minecraft:wither_skeleton",
+    "minecraft:ghast",
+    "minecraft:magma_cube",
+    "minecraft:vex",
+    "minecraft:wither",
+    {
+      "id": "dragon_dungeons:forge_imp",
+      "required": false
+    },
+    {
+      "id": "dragon_dungeons:gargoyle",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:empusa",
+      "required": false
+    }
+  ]
+}

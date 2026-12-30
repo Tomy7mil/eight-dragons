@@ -1,0 +1,47 @@
+<item><minecraft:enchanting_table 0 89 37 1.5>
+<image><drawings_arcanedragon.png 279 90 148 169 24 33 1>
+<image><drawings_arcanedragon.png 236 89 173 169 110 66 1>
+<image><drawings_arcanedragon.png 28 69 73 169 24 33 1>
+<image><drawings_arcanedragon.png 66 69 98 169 24 33 1>
+<image><drawings_arcanedragon.png 104 69 123 169 24 33 1>
+<image><drawings_arcanedragon.png 142 69 148 169 24 33 1>
+Nadie ha visto un nido de
+dragones arcanos, porque no los
+hay. El padre de todos ellos es el
+dragón del End.
+
+
+
+
+
+Cada vez que cae, cada uno de
+los que estaban en su isla recibe
+un huevo, y también los que
+murieron en la pelea. Los hay de
+medianoche, luz estelar, astral y
+nebulosa.
+
+
+
+
+
+Zumbaba bajito, y los libros se
+abrían solos a su paso.
+
+Lo que le falta a este huevo es
+magia. La encontré en dos sitios:
+en una mesa de encantamientos y
+en el corazón de una geoda.
+
+
+
+
+
+
+
+
+
+Unas estrellas se pusieron a
+girar a su alrededor: es la señal
+de que está a gusto. A los seis
+minutos se abrió.

@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:block/template_fire_floor",
+ "textures": {
+  "fire": "dragon_aether:block/white_fire_0"
+ }
+}

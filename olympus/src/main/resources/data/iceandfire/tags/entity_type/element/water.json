@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "olympus_wrath:scylla",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:poseidon",
+      "required": false
+    }
+  ]
+}

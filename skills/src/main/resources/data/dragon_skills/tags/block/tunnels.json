@@ -1,0 +1,23 @@
+{
+  "values": [
+    "#minecraft:base_stone_overworld",
+    "#minecraft:base_stone_nether",
+    "minecraft:dirt",
+    "minecraft:grass_block",
+    "minecraft:coarse_dirt",
+    "minecraft:rooted_dirt",
+    "minecraft:gravel",
+    "minecraft:sand",
+    "minecraft:red_sand",
+    "minecraft:sandstone",
+    "minecraft:red_sandstone",
+    "minecraft:calcite",
+    "minecraft:dripstone_block",
+    "minecraft:end_stone",
+    "minecraft:smooth_basalt",
+    "minecraft:clay",
+    "minecraft:mud",
+    "minecraft:soul_sand",
+    "minecraft:soul_soil"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": "dragon_aether:smooth_sky_basalt",
+ "result": {
+  "id": "dragon_aether:smooth_sky_basalt_stairs"
+ }
+}

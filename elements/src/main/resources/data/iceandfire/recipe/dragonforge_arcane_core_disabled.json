@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "B": "iceandfire:dragonforge_arcane_brick",
+    "H": "iceandfire:arcane_dragon_heart"
+  },
+  "pattern": [
+    "BBB",
+    "BHB",
+    "BBB"
+  ],
+  "result": {
+    "id": "iceandfire:dragonforge_arcane_core_disabled"
+  },
+  "show_notification": true
+}

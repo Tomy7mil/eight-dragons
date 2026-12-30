@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "QBQ",
+    " Q ",
+    "QQQ"
+  ],
+  "key": {
+    "Q": "minecraft:quartz_block",
+    "B": "minecraft:water_bucket"
+  },
+  "result": {
+    "id": "dragon_realms:holy_font",
+    "count": 1
+  }
+}

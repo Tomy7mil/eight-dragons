@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "| ",
+  "|#",
+  "| "
+ ],
+ "key": {
+  "|": "dragon_aether:hoar_bone",
+  "#": "#c:strings"
+ },
+ "result": {
+  "id": "dragon_aether:hoar_bone_pole"
+ }
+}

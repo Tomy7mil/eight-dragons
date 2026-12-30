@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "dragon_packs:item/explorer_pack",
+    "layer1": "dragon_packs:item/explorer_pack_dye"
+  }
+}

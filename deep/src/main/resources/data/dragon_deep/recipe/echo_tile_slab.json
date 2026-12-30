@@ -1,0 +1,14 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "pattern": [
+  "###"
+ ],
+ "key": {
+  "#": "dragon_deep:echo_tiles"
+ },
+ "result": {
+  "id": "dragon_deep:echo_tile_slab",
+  "count": 6
+ }
+}

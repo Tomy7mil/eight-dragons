@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "olympus_wrath:hades_bident",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:cerberus_collar",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:gleipnir",
+      "required": false
+    }
+  ]
+}

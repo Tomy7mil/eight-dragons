@@ -1,0 +1,32 @@
+{
+  "values": [
+    {
+      "id": "iceandfire:fire_dragon",
+      "required": false
+    },
+    {
+      "id": "iceandfire:ice_dragon",
+      "required": false
+    },
+    {
+      "id": "iceandfire:lightning_dragon",
+      "required": false
+    },
+    {
+      "id": "iceandfire:water_dragon",
+      "required": false
+    },
+    {
+      "id": "iceandfire:plant_dragon",
+      "required": false
+    },
+    {
+      "id": "iceandfire:earth_dragon",
+      "required": false
+    },
+    {
+      "id": "iceandfire:wind_dragon",
+      "required": false
+    }
+  ]
+}

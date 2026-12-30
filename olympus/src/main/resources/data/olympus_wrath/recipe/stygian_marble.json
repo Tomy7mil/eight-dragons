@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "MMM",
+    "MSM",
+    "MMM"
+  ],
+  "key": {
+    "M": "olympus_wrath:marble",
+    "S": "olympus_wrath:shade_essence"
+  },
+  "result": {
+    "id": "olympus_wrath:stygian_marble",
+    "count": 8
+  }
+}

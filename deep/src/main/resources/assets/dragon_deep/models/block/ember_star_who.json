@@ -1,0 +1,105 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "particle": "dragon_deep:block/ember_star_who",
+  "s": "dragon_deep:block/ember_star_who",
+  "e": "dragon_deep:block/polished_echo_stone",
+  "l": "dragon_deep:block/ember_star_who_light"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "texture": "#s",
+     "cullface": "north"
+    },
+    "south": {
+     "texture": "#s",
+     "cullface": "south"
+    },
+    "west": {
+     "texture": "#s",
+     "cullface": "west"
+    },
+    "east": {
+     "texture": "#s",
+     "cullface": "east"
+    },
+    "up": {
+     "texture": "#e",
+     "cullface": "up"
+    },
+    "down": {
+     "texture": "#e",
+     "cullface": "down"
+    }
+   }
+  },
+  {
+   "from": [
+    -0.02,
+    -0.02,
+    -0.02
+   ],
+   "to": [
+    16.02,
+    16.02,
+    16.02
+   ],
+   "light_emission": 13,
+   "shade": false,
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#l",
+     "cullface": "north"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#l",
+     "cullface": "south"
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#l",
+     "cullface": "west"
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#l",
+     "cullface": "east"
+    }
+   }
+  }
+ ]
+}

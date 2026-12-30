@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XXX"
+  ],
+  "key": {
+    "X": "olympus_wrath:pine_shingles"
+  },
+  "result": {
+    "id": "olympus_wrath:pine_shingle_slab",
+    "count": 6
+  }
+}

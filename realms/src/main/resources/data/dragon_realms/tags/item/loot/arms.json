@@ -1,0 +1,36 @@
+{
+  "values": [
+    {
+      "id": "spartan_weaponry_unofficial:iron_longsword",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:iron_halberd",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:iron_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:iron_rapier",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:iron_warhammer",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:iron_glaive",
+      "required": false
+    },
+    {
+      "id": "iceandfire:silver_sword",
+      "required": false
+    },
+    {
+      "id": "iceandfire:silver_axe",
+      "required": false
+    }
+  ]
+}

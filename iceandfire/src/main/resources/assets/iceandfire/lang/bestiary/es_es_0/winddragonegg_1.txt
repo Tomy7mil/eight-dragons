@@ -1,0 +1,37 @@
+<image><drawings_hatchlings.png 46 69 206 61 102 52 1>
+<link><12.2 145.35 168 22 dragoneggs>
+<text><207.9 163 0.945 3F7583 0 §lTodo lo que vale>
+<item><minecraft:white_wool,minecraft:orange_wool,minecraft:light_blue_wool,minecraft:lime_wool,minecraft:black_wool 0 166 139 0.625>
+<item><minecraft:hay_block 0 186 139 0.625>
+A los seis minutos fue la cría la
+que lo intentó. Se cayó de la bala
+y me miró como si la culpa fuera
+mía.
+
+
+
+
+
+
+
+
+
+Lo que come y cómo crece está
+en «Huevos y crías».
+
+
+
+
+
+§lDónde:§r sobre un bloque de lana
+de cualquier color o una bala de
+heno, con el cielo encima. Bajo un
+cristal también vale.
+
+§lCuánto:§r seis minutos con alguien
+cerca, llueva o no.
+
+§lSe para:§r si le pones un techo.
+
+§lNo le sirve:§r una alfombra: tiene
+que ser el bloque de lana.

@@ -1,0 +1,50 @@
+El resultado es un metal conocido
+como acero dracónico. Este es uno
+de los materiales más versátiles y
+poderosos conocidos por el hombre.
+Con él se pueden crear armaduras,
+armas y herramientas de dragón. 
+<item><iceandfire:dragonsteel_fire_sword 0 10 40 1>
+<item><iceandfire:dragonsteel_fire_pickaxe 0 26 40 1>
+<item><iceandfire:dragonsteel_fire_axe 0 42 40 1>
+<item><iceandfire:dragonsteel_fire_shovel 0 58 40 1>
+<item><iceandfire:dragonsteel_fire_hoe 0 74 40 1>
+<item><iceandfire:dragonsteel_fire_helmet 0 20 60 1>
+<item><iceandfire:dragonsteel_fire_chestplate 0 35 60 1>
+<item><iceandfire:dragonsteel_fire_leggings 0 50 60 1>
+<item><iceandfire:dragonsteel_fire_boots 0 65 60 1>
+
+
+
+
+
+
+
+
+Hay una forja para cada elemento,
+con ladrillos de las escamas de sus
+dragones. Su acero tiene el poder
+del dragón que la enciende.
+
+<item><iceandfire:dragonforge_ice_brick,iceandfire:dragonforge_water_brick,iceandfire:dragonforge_plant_brick,iceandfire:dragonforge_wind_brick 0 70 4 1.5>
+<item><iceandfire:dragonforge_ice_input,iceandfire:dragonforge_water_input,iceandfire:dragonforge_plant_input,iceandfire:dragonforge_wind_input 0 90 4 1.5>
+<item><iceandfire:dragonforge_ice_core,iceandfire:dragonforge_water_core,iceandfire:dragonforge_plant_core,iceandfire:dragonforge_wind_core 0 110 4 1.5>
+
+
+
+
+
+
+
+El acero dracónico de fuego
+prende en llamas a su objetivo por
+hasta 15 segundos y lo hace
+retroceder. El acero dracónico de
+hielo congela completamente a las
+criaturas; los demás hacen lo mismo
+que la sangre de su elemento, pero
+más fuerte y durante más tiempo.
+Pueden con un dragón grande.
+La armadura de acero dracónico
+brinda mayor protección contra
+los ataques de aliento de dragón.

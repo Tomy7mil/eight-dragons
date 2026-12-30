@@ -1,0 +1,10 @@
+{
+  "type": "iceandfire:dragonforge",
+  "dragonType": "wind",
+  "cookTime": 750,
+  "input": "#iceandfire:scales/dragon/wind",
+  "blood": "minecraft:glass_bottle",
+  "result": {
+    "id": "iceandfire:wind_dragon_blood"
+  }
+}

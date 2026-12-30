@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "olympus_wrath:runestone",
+  "result": {
+    "id": "olympus_wrath:runestone_bricks",
+    "count": 1
+  }
+}

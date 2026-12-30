@@ -1,0 +1,23 @@
+{
+  "required": true,
+  "package": "org.xiyu.spartanweaponryunofficial.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "MobAccessor",
+    "AbstractArrowMixin",
+    "LivingEntityMixin",
+    "PlayerMixin",
+    "AbstractSkeletonMixin",
+    "ZombieMixin",
+    "PiglinMixin",
+    "PiglinBruteMixin",
+    "WitherSkeletonMixin"
+  ],
+  "client": [
+    "HumanoidModelMixin"
+  ],
+  "minVersion": "0.8",
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

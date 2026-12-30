@@ -1,0 +1,25 @@
+{
+  "parent": "dragon_relics:tempered",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "dragon_relics:dragon_crown"
+    },
+    "title": {
+      "translate": "advancement.dragon_relics.legendary_gear"
+    },
+    "description": {
+      "translate": "advancement.dragon_relics.legendary_gear.desc"
+    },
+    "frame": "challenge"
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

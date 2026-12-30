@@ -1,0 +1,56 @@
+<item><iceandfire:dragonscales_abyssal,iceandfire:dragonscales_turquoise,iceandfire:dragonscales_coral,iceandfire:dragonscales_pearl 0 208 16 0.5>
+<item><iceandfire:dragonbone 0 226 16 0.5>
+<item><iceandfire:water_dragon_blood 0 244 16 0.5>
+<item><iceandfire:water_dragon_heart 0 262 16 0.5>
+<item><iceandfire:water_dragon_flesh 0 280 16 0.5>
+<item><iceandfire:dragon_skull_water 0 298 16 0.5>
+<item><iceandfire:tide_lily 0 316 16 0.5>
+<item><iceandfire:water_stew 0 334 16 0.5>
+<item><iceandfire:summoning_crystal_water 0 352 16 0.5>
+<item><iceandfire:armor_abyssal_helmet,iceandfire:armor_turquoise_helmet,iceandfire:armor_coral_helmet,iceandfire:armor_pearl_helmet 0 208 35 0.5>
+<item><iceandfire:armor_abyssal_chestplate,iceandfire:armor_turquoise_chestplate,iceandfire:armor_coral_chestplate,iceandfire:armor_pearl_chestplate 0 226 35 0.5>
+<item><iceandfire:armor_abyssal_leggings,iceandfire:armor_turquoise_leggings,iceandfire:armor_coral_leggings,iceandfire:armor_pearl_leggings 0 244 35 0.5>
+<item><iceandfire:armor_abyssal_boots,iceandfire:armor_turquoise_boots,iceandfire:armor_coral_boots,iceandfire:armor_pearl_boots 0 262 35 0.5>
+<item><iceandfire:dragonbone_sword_water 0 280 35 0.5>
+<item><iceandfire:dragonsteel_water_ingot 0 298 35 0.5>
+<item><iceandfire:dragonsteel_water_sword 0 316 35 0.5>
+<item><iceandfire:dragonforge_water_core 0 334 35 0.5>
+<item><iceandfire:dragonforge_water_brick 0 352 35 0.5>
+§lWhat is left.§r A body gives
+scales, bones, flesh, a heart and
+the skull to an empty hand. The
+blood is taken with bottles, before
+one gets to the heart.
+
+Its flesh lets one breathe under
+water for half a minute, and also
+soaks.
+
+§lWith its blood,§r weapons of bone
+soak and raise a wave.
+
+Its lily, that of the tide, grows on
+beaches, by rivers and in swamps.
+
+
+
+
+
+
+
+
+
+
+§lFour pieces§r of its armour give
+25% more damage with its element,
+half of what you take from it, and
+also: you breathe under water
+and swim faster.
+
+§lIts forge§r asks for bricks of its
+scales and for its own breath. Out
+of iron and its blood comes
+dragonsteel.
+
+§lIts mausoleum§r is a well in the
+sea, under a ring of arches.

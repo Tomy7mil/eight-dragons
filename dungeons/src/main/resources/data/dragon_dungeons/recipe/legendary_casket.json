@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SSS",
+    "EHE",
+    "SSS"
+  ],
+  "key": {
+    "S": "dragon_dungeons:dungeon_shard",
+    "E": "dragon_dungeons:epic_casket",
+    "H": "minecraft:netherite_ingot"
+  },
+  "result": {
+    "id": "dragon_dungeons:legendary_casket",
+    "count": 1
+  }
+}

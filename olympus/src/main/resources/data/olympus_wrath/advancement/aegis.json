@@ -1,0 +1,35 @@
+{
+  "parent": "olympus_wrath:medusa",
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "olympus_wrath:aegis"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "olympus_wrath:aegis"
+    },
+    "title": {
+      "translate": "advancement.olympus_wrath.aegis"
+    },
+    "description": {
+      "translate": "advancement.olympus_wrath.aegis.desc"
+    },
+    "frame": "goal"
+  },
+  "requirements": [
+    [
+      "has"
+    ]
+  ],
+  "rewards": {
+    "experience": 200
+  }
+}

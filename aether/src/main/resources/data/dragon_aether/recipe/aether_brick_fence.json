@@ -1,0 +1,15 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "key": {
+  "#": "dragon_aether:aether_brick",
+  "W": "dragon_aether:aether_bricks"
+ },
+ "pattern": [
+  "W#W",
+  "W#W"
+ ],
+ "result": {
+  "count": 6,
+  "id": "dragon_aether:aether_brick_fence"
+ }
+}

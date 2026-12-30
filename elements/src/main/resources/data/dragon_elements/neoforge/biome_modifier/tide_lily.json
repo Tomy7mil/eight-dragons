@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#dragon_elements:has_tide_lily",
+  "features": "dragon_elements:tide_lily",
+  "step": "vegetal_decoration"
+}

@@ -1,0 +1,56 @@
+<item><iceandfire:dragonscales_blue,iceandfire:dragonscales_white,iceandfire:dragonscales_sapphire,iceandfire:dragonscales_silver 0 208 16 0.5>
+<item><iceandfire:dragonbone 0 226 16 0.5>
+<item><iceandfire:ice_dragon_blood 0 244 16 0.5>
+<item><iceandfire:ice_dragon_heart 0 262 16 0.5>
+<item><iceandfire:ice_dragon_flesh 0 280 16 0.5>
+<item><iceandfire:dragon_skull_ice 0 298 16 0.5>
+<item><iceandfire:frost_lily 0 316 16 0.5>
+<item><iceandfire:frost_stew 0 334 16 0.5>
+<item><iceandfire:summoning_crystal_ice 0 352 16 0.5>
+<item><iceandfire:armor_blue_helmet,iceandfire:armor_white_helmet,iceandfire:armor_sapphire_helmet,iceandfire:armor_silver_helmet 0 208 35 0.5>
+<item><iceandfire:armor_blue_chestplate,iceandfire:armor_white_chestplate,iceandfire:armor_sapphire_chestplate,iceandfire:armor_silver_chestplate 0 226 35 0.5>
+<item><iceandfire:armor_blue_leggings,iceandfire:armor_white_leggings,iceandfire:armor_sapphire_leggings,iceandfire:armor_silver_leggings 0 244 35 0.5>
+<item><iceandfire:armor_blue_boots,iceandfire:armor_white_boots,iceandfire:armor_sapphire_boots,iceandfire:armor_silver_boots 0 262 35 0.5>
+<item><iceandfire:dragonbone_sword_ice 0 280 35 0.5>
+<item><iceandfire:dragonsteel_ice_ingot 0 298 35 0.5>
+<item><iceandfire:dragonsteel_ice_sword 0 316 35 0.5>
+<item><iceandfire:dragonforge_ice_core 0 334 35 0.5>
+<item><iceandfire:dragonforge_ice_brick 0 352 35 0.5>
+§lWhere they live.§r In all that is
+frozen: plains, beaches, rivers,
+taigas, mountains and seas. The
+nests of the young ones are in
+plain sight, on a ring of frozen
+earth.
+
+The caves are not: they lie very
+deep, where deepslate begins, and
+nothing gives them away. A male
+guards half of them, and those
+have no egg.
+
+It also eats fish, and swims well.
+
+§lIt beats§r water and plant. §lIt
+§lfears§r fire and wind.
+
+
+
+
+
+
+
+
+§lWith its blood,§r weapons of bone
+freeze enemies. Its flesh brings
+you almost to a halt. Its lily grows
+in snowy lands.
+
+§lFour pieces§r of its armour give
+25% more damage with its element,
+half of what you take from it, and
+also nothing freezes you or slows
+you down.
+
+§lIts mausoleum§r is that of the
+Dread, under the snow.

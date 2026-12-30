@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "olympus_wrath:block/polished_stygian_marble",
+    "top": "olympus_wrath:block/polished_stygian_marble",
+    "side": "olympus_wrath:block/polished_stygian_marble"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "#spartan_weaponry_unofficial:daggers",
+      "required": false
+    },
+    {
+      "id": "#spartan_weaponry_unofficial:parrying_daggers",
+      "required": false
+    },
+    {
+      "id": "#spartan_weaponry_unofficial:throwing_knives",
+      "required": false
+    }
+  ]
+}

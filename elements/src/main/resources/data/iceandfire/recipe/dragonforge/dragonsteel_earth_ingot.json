@@ -1,0 +1,10 @@
+{
+  "type": "iceandfire:dragonforge",
+  "dragonType": "earth",
+  "cookTime": 1000,
+  "input": "minecraft:iron_ingot",
+  "blood": "iceandfire:earth_dragon_blood",
+  "result": {
+    "id": "iceandfire:dragonsteel_earth_ingot"
+  }
+}

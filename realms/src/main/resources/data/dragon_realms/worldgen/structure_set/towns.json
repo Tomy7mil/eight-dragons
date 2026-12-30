@@ -1,0 +1,38 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 918273642,
+    "spacing": 30,
+    "separation": 16
+  },
+  "structures": [
+    {
+      "structure": "dragon_realms:town_human",
+      "weight": 5
+    },
+    {
+      "structure": "dragon_realms:town_feline",
+      "weight": 5
+    },
+    {
+      "structure": "dragon_realms:town_elf",
+      "weight": 2
+    },
+    {
+      "structure": "dragon_realms:town_dwarf",
+      "weight": 3
+    },
+    {
+      "structure": "dragon_realms:town_tiefling",
+      "weight": 3
+    },
+    {
+      "structure": "dragon_realms:town_lycan",
+      "weight": 2
+    },
+    {
+      "structure": "dragon_realms:town_dragonborn",
+      "weight": 3
+    }
+  ]
+}

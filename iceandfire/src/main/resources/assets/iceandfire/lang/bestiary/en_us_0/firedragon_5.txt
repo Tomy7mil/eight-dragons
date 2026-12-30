@@ -1,0 +1,56 @@
+<item><iceandfire:dragonscales_red,iceandfire:dragonscales_green,iceandfire:dragonscales_bronze,iceandfire:dragonscales_gray 0 208 16 0.5>
+<item><iceandfire:dragonbone 0 226 16 0.5>
+<item><iceandfire:fire_dragon_blood 0 244 16 0.5>
+<item><iceandfire:fire_dragon_heart 0 262 16 0.5>
+<item><iceandfire:fire_dragon_flesh 0 280 16 0.5>
+<item><iceandfire:dragon_skull_fire 0 298 16 0.5>
+<item><iceandfire:fire_lily 0 316 16 0.5>
+<item><iceandfire:fire_stew 0 334 16 0.5>
+<item><iceandfire:summoning_crystal_fire 0 352 16 0.5>
+<item><iceandfire:armor_red_helmet,iceandfire:armor_green_helmet,iceandfire:armor_bronze_helmet,iceandfire:armor_gray_helmet 0 208 35 0.5>
+<item><iceandfire:armor_red_chestplate,iceandfire:armor_green_chestplate,iceandfire:armor_bronze_chestplate,iceandfire:armor_gray_chestplate 0 226 35 0.5>
+<item><iceandfire:armor_red_leggings,iceandfire:armor_green_leggings,iceandfire:armor_bronze_leggings,iceandfire:armor_gray_leggings 0 244 35 0.5>
+<item><iceandfire:armor_red_boots,iceandfire:armor_green_boots,iceandfire:armor_bronze_boots,iceandfire:armor_gray_boots 0 262 35 0.5>
+<item><iceandfire:dragonbone_sword_fire 0 280 35 0.5>
+<item><iceandfire:dragonsteel_fire_ingot 0 298 35 0.5>
+<item><iceandfire:dragonsteel_fire_sword 0 316 35 0.5>
+<item><iceandfire:dragonforge_fire_core 0 334 35 0.5>
+<item><iceandfire:dragonforge_fire_brick 0 352 35 0.5>
+§lWhere they live.§r In deserts, on
+beaches, rocky shores and plains.
+The nests of the young ones are
+in plain sight, on a ring of
+charred earth.
+
+The caves are not: they lie very
+deep, where deepslate begins, and
+nothing gives them away. A male
+guards half of them, and those
+have no egg.
+
+§lIt beats§r ice and plant. §lIt fears§r
+water and wind.
+
+
+
+
+
+
+
+
+
+
+
+§lWith its blood,§r weapons of bone
+set enemies on fire. Its flesh sets
+fire to whoever eats it. Its lily
+grows in the desert.
+
+§lFour pieces§r of its armour give
+25% more damage with its element,
+half of what you take from it, and
+also fire does not burn you and
+lava does half.
+
+§lIts mausoleum§r is a black
+mountain that smokes.

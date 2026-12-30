@@ -1,0 +1,25 @@
+{
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "dragon_realms:confessional"
+    },
+    "title": {
+      "translate": "advancement.dragon_realms.faith.absolved"
+    },
+    "description": {
+      "translate": "advancement.dragon_realms.faith.absolved.desc"
+    },
+    "frame": "task"
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "dragon_realms:faith/root"
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "T",
+    "P",
+    "T"
+  ],
+  "key": {
+    "T": "minecraft:mossy_cobblestone",
+    "P": "minecraft:paper"
+  },
+  "result": {
+    "id": "dragon_realms:shrine_stele",
+    "count": 1
+  }
+}

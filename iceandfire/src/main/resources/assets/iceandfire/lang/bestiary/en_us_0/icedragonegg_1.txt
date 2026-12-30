@@ -1,0 +1,36 @@
+<image><drawings_hatchlings.png 46 60 103 0 102 53 1>
+<link><12.2 135.9 168 22 dragoneggs>
+<text><207.9 163 0.945 2A7396 0 §lAll that works>
+<item><minecraft:water_bucket 0 166 139 0.625>
+Six minutes later the ice broke,
+and there was a hatchling in the
+puddle.
+
+
+
+
+
+
+
+
+
+What it eats and how it grows is
+told in "Eggs and Hatchlings".
+
+
+
+
+
+
+§lWhere:§r in one block of water. It
+makes the ice itself, most times in
+less than a minute.
+
+§lHow long:§r six minutes once it is
+frozen, with somebody near.
+
+§lDo not break the ice:§r the egg
+comes back, but it starts over.
+
+§lDoes not work:§r snow, or ice that
+was there before.

@@ -1,0 +1,28 @@
+{
+ "values": [
+  "dragon_arsenal:fire_hide_helmet",
+  "dragon_arsenal:fire_archer_hide_leggings",
+  "dragon_arsenal:fire_scale_tower",
+  "dragon_arsenal:ice_hide_chestplate",
+  "dragon_arsenal:ice_archer_hide_boots",
+  "dragon_arsenal:ice_scale_buckler",
+  "dragon_arsenal:lightning_hide_leggings",
+  "dragon_arsenal:lightning_archer_hide_helmet",
+  "dragon_arsenal:lightning_scale_ward",
+  "dragon_arsenal:water_hide_boots",
+  "dragon_arsenal:water_archer_hide_chestplate",
+  "dragon_arsenal:water_scale_tower",
+  "dragon_arsenal:plant_hide_helmet",
+  "dragon_arsenal:plant_archer_hide_leggings",
+  "dragon_arsenal:plant_scale_buckler",
+  "dragon_arsenal:earth_hide_chestplate",
+  "dragon_arsenal:earth_archer_hide_boots",
+  "dragon_arsenal:earth_scale_ward",
+  "dragon_arsenal:wind_hide_leggings",
+  "dragon_arsenal:wind_archer_hide_helmet",
+  "dragon_arsenal:wind_scale_tower",
+  "dragon_arsenal:arcane_hide_boots",
+  "dragon_arsenal:arcane_archer_hide_chestplate",
+  "dragon_arsenal:arcane_scale_buckler"
+ ]
+}

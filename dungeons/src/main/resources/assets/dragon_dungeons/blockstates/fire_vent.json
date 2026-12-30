@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "stage=0": {
+      "model": "dragon_dungeons:block/fire_vent"
+    },
+    "stage=1": {
+      "model": "dragon_dungeons:block/fire_vent_click"
+    },
+    "stage=2": {
+      "model": "dragon_dungeons:block/fire_vent_on"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "#iceandfire:starlit_blocks",
+    "#iceandfire:starlit_blocks",
+    "#iceandfire:starlit_blocks",
+    "#iceandfire:starlit_blocks",
+    "#iceandfire:starlit_blocks",
+    "#iceandfire:starlit_blocks",
+    "#iceandfire:starlit_blocks",
+    "#iceandfire:starlit_blocks",
+    "#iceandfire:starlit_blocks"
+  ],
+  "result": {
+    "id": "minecraft:gravel"
+  }
+}

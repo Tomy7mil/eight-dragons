@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "FAF",
+    " B ",
+    "FAF"
+  ],
+  "key": {
+    "F": "olympus_wrath:tablet_fragment",
+    "A": "olympus_wrath:satyr_horn",
+    "B": "minecraft:book"
+  },
+  "result": {
+    "id": "olympus_wrath:song_of_minotaur"
+  }
+}

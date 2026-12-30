@@ -1,0 +1,9 @@
+{
+ "type": "minecraft:blasting",
+ "cookingtime": 200,
+ "experience": 0.2,
+ "ingredient": "dragon_aether:sky_basalt_ore",
+ "result": {
+  "id": "dragon_aether:sky_basalt"
+ }
+}

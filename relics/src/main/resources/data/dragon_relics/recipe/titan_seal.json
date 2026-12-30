@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " G ",
+    "M M",
+    " M "
+  ],
+  "key": {
+    "M": "minecraft:copper_block",
+    "G": "iceandfire:troll_tusk"
+  },
+  "result": {
+    "id": "dragon_relics:titan_seal"
+  }
+}

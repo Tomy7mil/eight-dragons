@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/cube_column",
+ "textures": {
+  "end": "dragon_aether:block/dusk_stem",
+  "side": "dragon_aether:block/dusk_stem"
+ }
+}

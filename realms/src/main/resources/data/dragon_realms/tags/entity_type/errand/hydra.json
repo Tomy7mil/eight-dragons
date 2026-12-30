@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "iceandfire:hydra",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:hydra",
+      "required": false
+    }
+  ]
+}

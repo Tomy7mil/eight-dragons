@@ -1,0 +1,85 @@
+DOS SERVIDORES CON LA MISMA IP: EIGHT DRAGONS (EXTREMO) Y COBBLEVERSE
+
+Todos usan la misma dirección. Quien entra con Eight Dragons va a los dragones; quien entra con Cobbleverse, a Pokémon.
+Para cambiar de juego hay que cerrar Minecraft y abrir el otro perfil.
+
+QUÉ NECESITAS
+- El PC encendido mientras se juega, mejor por cable.
+- Memoria, si además juegas en ese PC: con 16 GB abre solo un servidor a la vez. Con 32 GB puedes tener los dos.
+- Que todos tengan Minecraft comprado (cuenta de Microsoft).
+
+============================================================
+1. LOS NOMBRES
+============================================================
+Abre amigos.txt con el Bloc de notas y escribe los nombres exactos de Minecraft, uno por línea. Pon también el tuyo, con la palabra admin detrás:
+
+   TuNombre admin
+   NombreDeTuAmigo
+
+Vale para los dos servidores. Quien no esté ahí no entra. Si cambias algo, cierra el servidor y ábrelo otra vez.
+
+============================================================
+2. EIGHT DRAGONS
+============================================================
+1. Descomprime la carpeta en un sitio normal, por ejemplo C:\servidores. No en OneDrive ni dentro del zip.
+2. Abre 1-INSTALAR-EIGHT-DRAGONS.bat y espera a que ponga LISTO.
+3. Abre 2-INICIAR-EIGHT-DRAGONS.bat. La primera vez te pide aceptar las condiciones de Minecraft: escribe SI.
+4. Si Windows pregunta por el cortafuegos (Java u OpenJDK), marca «Redes privadas» y permite el acceso.
+5. Cuando ponga ABIERTO, entra en Minecraft: Multijugador > Añadir servidor >  localhost
+
+Cómo funciona:
+- Siempre es extremo, y hay una sola vida para todos.
+- Cuando muere alguien, sale quién y cómo, hay 15 segundos y el mundo se borra. Se crea otro y volvéis a entrar solos: no salgáis, esperad en «Conectando».
+- Todo empieza de cero: mundo, personaje, niveles y compañeros.
+- Con Tab se ve el intento, el tiempo que lleváis y el récord. Con /reto salen los últimos intentos.
+- Si acabáis la historia, el mundo queda ganado y ya no se borra.
+- Caer ante el jefe final también cuenta como morir. En una partida normal del mod solo te echa.
+- Los compañeros y las mascotas no cuentan: solo los jugadores.
+- Los hijos no heredan: si muere un jugador, se acaba igual.
+
+Comandos para quien sea admin:
+   /reto perdonar     para la cuenta atrás y revive al muerto (por si ha sido un fallo del juego)
+   /reto nuevo        borra este mundo y empieza otro
+
+============================================================
+3. COBBLEVERSE
+============================================================
+1. Instala Cobbleverse en la app de CurseForge o de Modrinth y ábrelo una vez hasta el menú.
+2. Abre 3-INSTALAR-COBBLEVERSE.bat. Busca tu Cobbleverse, copia lo que hace falta y descarga el servidor.
+3. Abre 4-INICIAR-COBBLEVERSE.bat. La primera vez tarda varios minutos.
+Todos tienen que tener la MISMA versión de Cobbleverse que tú.
+Aquí morir no borra nada. La dificultad se cambia en ajustes.txt.
+Si actualizas Cobbleverse, haz una copia (archivo 5) y vuelve a abrir el 3: tu mundo no se toca.
+
+============================================================
+4. ABRIR EL PUERTO DEL ROUTER (una sola vez, vale para los dos)
+============================================================
+1. Pulsa Windows + R, escribe  cmd  y dentro  ipconfig
+   Apunta «Dirección IPv4» (algo como 192.168.1.35) y «Puerta de enlace predeterminada» (algo como 192.168.1.1).
+2. Escribe la puerta de enlace en el navegador. La clave suele venir en la pegatina del router.
+3. Busca «DHCP estático» o «Reserva de IP» y fija esa IPv4 a tu PC, para que no cambie.
+4. Busca «Abrir puertos», «Port forwarding» o «NAT» y crea esta regla:
+        Nombre: Minecraft    Protocolo: TCP    Puerto externo: 25565    Puerto interno: 25565    IP: la IPv4 de tu PC
+   No uses «DMZ»: abre todo el PC a internet.
+5. En Windows: Configuración > Red e Internet > Propiedades > Red privada.
+6. Mira tu IP pública en https://www.cualesmiip.com y pásala solo a tus amigos. Es la dirección que ponen ellos.
+   Tú, desde casa, usa siempre localhost.
+   Suele cambiar al reiniciar el router; entonces, mándales la nueva.
+
+SI NO PUEDEN ENTRAR
+- ¿Entras tú con localhost? Si no, el problema es el servidor y no el router.
+- «You are not white-listed»: el puerto va bien. Falta su nombre en amigos.txt.
+- «Mods» o «incompatible»: no tienen los mismos archivos que tú.
+- «Connection timed out»: es el puerto. Mira la IP de la regla y el cortafuegos.
+- Si todo está bien, mira en el router la «IP WAN». Si NO es la misma que la de la web, o empieza por 100.64 a 100.127, tu compañía te tiene detrás de CG-NAT y ningún puerto funciona. Es muy común en España: llama y pide salir de CG-NAT.
+
+============================================================
+5. EL DÍA A DÍA
+============================================================
+- Para cerrar un servidor escribe  stop  en su ventana. No uses la X.
+- 5-COPIA-DE-COBBLEVERSE.bat guarda una copia del mundo de Pokémon, con ese servidor cerrado. Hazla a menudo.
+- ajustes.txt: memoria de cada servidor, puerto, dificultad de Cobbleverse y cuántos mundos perdidos se guardan.
+- Los mundos perdidos están en eight-dragons, en las carpetas intento-001, intento-002... Se guardan los 3 últimos y los demás se borran solos.
+- eight-dragons\config\dragon_ordeal.toml: los segundos de la cuenta atrás y si el jefe final mata.
+- Eight Dragons a tirones: en eight-dragons\server.properties baja view-distance a 8 y simulation-distance a 6.
+- Para actualizar Eight Dragons, cambia el .jar en eight-dragons\mods y en los PC de todos. No quites dragon_ordeal: es el que reinicia el mundo, y solo hace falta en el servidor.

@@ -1,0 +1,9 @@
+{
+  "values": [
+    "minecraft:levitation",
+    {
+      "id": "dragon_elements:adrift",
+      "required": false
+    }
+  ]
+}

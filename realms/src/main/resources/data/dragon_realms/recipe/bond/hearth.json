@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "BBB",
+    "WCW",
+    "BBB"
+  ],
+  "key": {
+    "B": "minecraft:stone_bricks",
+    "W": "#minecraft:planks",
+    "C": "minecraft:campfire"
+  },
+  "result": {
+    "id": "dragon_realms:hearth",
+    "count": 1
+  }
+}

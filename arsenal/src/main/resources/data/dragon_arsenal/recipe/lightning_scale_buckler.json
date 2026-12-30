@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  " M ",
+  "MGM",
+  " M "
+ ],
+ "key": {
+  "M": "#dragon_grimoires:lightning_dragon_scales",
+  "G": "dragon_arsenal:lightning_scaled_leather"
+ },
+ "result": {
+  "id": "dragon_arsenal:lightning_scale_buckler"
+ }
+}

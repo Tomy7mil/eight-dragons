@@ -1,0 +1,31 @@
+{
+  "parent": "olympus_wrath:chimera",
+  "criteria": {
+    "beaten": {
+      "trigger": "olympus_wrath:defeated",
+      "conditions": {
+        "boss": "talos"
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "olympus_wrath:talos_trophy"
+    },
+    "title": {
+      "translate": "advancement.olympus_wrath.talos"
+    },
+    "description": {
+      "translate": "advancement.olympus_wrath.talos.desc"
+    },
+    "frame": "task"
+  },
+  "requirements": [
+    [
+      "beaten"
+    ]
+  ],
+  "rewards": {
+    "experience": 100
+  }
+}

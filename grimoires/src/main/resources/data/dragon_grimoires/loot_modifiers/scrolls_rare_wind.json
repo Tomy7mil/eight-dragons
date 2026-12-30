@@ -1,0 +1,11 @@
+{
+  "type": "dragon_grimoires:add_scrolls",
+  "tier": 1,
+  "school": "wind",
+  "tables": {
+    "iceandfire:entities/stymphalian_bird": 0.12,
+    "minecraft:entities/breeze": 0.15,
+    "iceandfire:chest/wind_dragon_roost": 0.6,
+    "iceandfire:chest/wind_dragon_male_cave": 0.8
+  }
+}

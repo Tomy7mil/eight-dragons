@@ -1,0 +1,28 @@
+{
+  "values": [
+    {
+      "id": "olympus_wrath:chimera",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:talos",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:ares",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:empusa",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:automaton",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:loki",
+      "required": false
+    }
+  ]
+}

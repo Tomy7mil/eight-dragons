@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 2
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:honeycomb",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_realms:old_talisman",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_realms:book_of_songs",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_realms:druid_helmet",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_realms:druid_chestplate",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

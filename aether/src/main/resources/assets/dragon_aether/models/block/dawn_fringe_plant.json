@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:block/cross",
+ "textures": {
+  "cross": "dragon_aether:block/dawn_fringe_plant"
+ }
+}

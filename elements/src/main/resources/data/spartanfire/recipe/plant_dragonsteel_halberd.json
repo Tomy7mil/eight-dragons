@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "spartan_weaponry_unofficial:halberd",
+  "key": {
+    "#": "#c:ingots/plant_dragonsteel",
+    "/": "#spartanfire:bone_poles"
+  },
+  "pattern": [
+    " #",
+    "##",
+    "#/"
+  ],
+  "result": {
+    "count": 1,
+    "id": "spartanfire:plant_dragonsteel_halberd"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "halberd"
+      ]
+    }
+  ]
+}

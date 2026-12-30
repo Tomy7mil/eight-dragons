@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "olympus_wrath:block/polished_runestone_slab"
+    },
+    "type=top": {
+      "model": "olympus_wrath:block/polished_runestone_slab_top"
+    },
+    "type=double": {
+      "model": "olympus_wrath:block/polished_runestone"
+    }
+  }
+}

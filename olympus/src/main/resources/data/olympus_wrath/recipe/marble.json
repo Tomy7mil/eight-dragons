@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "CQ",
+    "QC"
+  ],
+  "key": {
+    "C": "minecraft:calcite",
+    "Q": "minecraft:quartz"
+  },
+  "result": {
+    "id": "olympus_wrath:marble",
+    "count": 4
+  }
+}

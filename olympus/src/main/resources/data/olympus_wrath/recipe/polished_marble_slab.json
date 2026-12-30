@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XXX"
+  ],
+  "key": {
+    "X": "olympus_wrath:polished_marble"
+  },
+  "result": {
+    "id": "olympus_wrath:polished_marble_slab",
+    "count": 6
+  }
+}

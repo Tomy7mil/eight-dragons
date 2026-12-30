@@ -1,0 +1,18 @@
+{
+ "structures": [
+  {
+   "structure": "dragon_aether:fortress",
+   "weight": 2
+  },
+  {
+   "structure": "dragon_aether:bastion",
+   "weight": 3
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 27,
+  "separation": 9,
+  "salt": 560213877
+ }
+}

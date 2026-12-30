@@ -1,0 +1,6 @@
+{
+ "type": "dragon_deep:tune",
+ "template": "dragon_deep:tuning_fork",
+ "base": "#dragon_deep:tunable",
+ "addition": "dragon_deep:pure_note"
+}

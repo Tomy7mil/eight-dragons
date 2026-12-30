@@ -1,0 +1,14 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "separation": 12,
+    "spacing": 32,
+    "salt": 712904457
+  },
+  "structures": [
+    {
+      "structure": "iceandfire:mausoleum_arcane",
+      "weight": 1
+    }
+  ]
+}

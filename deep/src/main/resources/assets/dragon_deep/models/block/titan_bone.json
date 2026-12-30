@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/cube_column",
+ "textures": {
+  "side": "dragon_deep:block/titan_bone",
+  "end": "dragon_deep:block/titan_bone_top"
+ }
+}

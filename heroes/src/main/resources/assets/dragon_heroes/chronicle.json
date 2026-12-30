@@ -1,0 +1,3211 @@
+{
+ "chapters": [
+  {
+   "id": "path",
+   "icon": "minecraft:writable_book"
+  },
+  {
+   "id": "world",
+   "icon": "minecraft:filled_map"
+  },
+  {
+   "id": "dragons",
+   "icon": "iceandfire:dragon_skull_fire"
+  },
+  {
+   "id": "beasts",
+   "icon": "iceandfire:troll_tusk"
+  },
+  {
+   "id": "foes",
+   "icon": "minecraft:zombie_head"
+  },
+  {
+   "id": "gods",
+   "icon": "olympus_wrath:theogony"
+  },
+  {
+   "id": "north",
+   "icon": "olympus_wrath:edda"
+  },
+  {
+   "id": "dungeons",
+   "icon": "dragon_dungeons:dungeon_key"
+  },
+  {
+   "id": "echo",
+   "icon": "dragon_deep:warden_heart"
+  },
+  {
+   "id": "void",
+   "icon": "dragon_void:last_star"
+  },
+  {
+   "id": "aether",
+   "icon": "dragon_aether:ice_lighter"
+  },
+  {
+   "id": "realms",
+   "icon": "minecraft:bell"
+  },
+  {
+   "id": "arts",
+   "icon": "dragon_grimoires:arcane_grimoire"
+  }
+ ],
+ "entries": [
+  {
+   "id": "breaths",
+   "chapter": "world",
+   "icon": "minecraft:dragon_breath",
+   "open": true,
+   "links": [
+    "wheel",
+    "sleep",
+    "runes"
+   ]
+  },
+  {
+   "id": "sleep",
+   "chapter": "world",
+   "icon": "olympus_wrath:obol",
+   "open": true,
+   "links": [
+    "boss.zeus",
+    "boss.kronos",
+    "seals"
+   ],
+   "mod": "olympus_wrath"
+  },
+  {
+   "id": "seals",
+   "chapter": "world",
+   "icon": "dragon_dungeons:dungeon_key",
+   "open": true,
+   "links": [
+    "dungeon.colossus_tower",
+    "dungeon.catacombs",
+    "lineages"
+   ],
+   "mod": "dragon_dungeons"
+  },
+  {
+   "id": "lineages",
+   "chapter": "world",
+   "icon": "dragon_heroes:fate_mirror",
+   "open": true,
+   "links": [
+    "hamlet",
+    "runes"
+   ],
+   "mod": "dragon_heroes"
+  },
+  {
+   "id": "faiths",
+   "chapter": "world",
+   "icon": "minecraft:bell",
+   "open": true,
+   "links": [
+    "church",
+    "abyss",
+    "old_ways"
+   ]
+  },
+  {
+   "id": "wheel",
+   "chapter": "world",
+   "icon": "dragon_grimoires:arcane_gem",
+   "open": true,
+   "links": [
+    "breaths",
+    "magic",
+    "forge"
+   ],
+   "mod": "dragon_grimoires"
+  },
+  {
+   "id": "runes",
+   "chapter": "world",
+   "icon": "dragon_heroes:golden_rune_2",
+   "open": true,
+   "links": [
+    "skills",
+    "tomb"
+   ],
+   "mod": "dragon_heroes"
+  },
+  {
+   "id": "dragon.fire",
+   "chapter": "dragons",
+   "icon": "iceandfire:dragon_skull_fire",
+   "entity": "iceandfire:fire_dragon",
+   "kills": [
+    "iceandfire:fire_dragon"
+   ],
+   "runes": 400,
+   "links": [
+    "wheel",
+    "taming",
+    "forge"
+   ],
+   "tiers": [
+    1,
+    3,
+    6,
+    10
+   ],
+   "mod": "iceandfire"
+  },
+  {
+   "id": "dragon.ice",
+   "chapter": "dragons",
+   "icon": "iceandfire:dragon_skull_ice",
+   "entity": "iceandfire:ice_dragon",
+   "kills": [
+    "iceandfire:ice_dragon"
+   ],
+   "runes": 400,
+   "links": [
+    "wheel",
+    "taming",
+    "forge"
+   ],
+   "tiers": [
+    1,
+    3,
+    6,
+    10
+   ],
+   "mod": "iceandfire"
+  },
+  {
+   "id": "dragon.lightning",
+   "chapter": "dragons",
+   "icon": "iceandfire:dragon_skull_lightning",
+   "entity": "iceandfire:lightning_dragon",
+   "kills": [
+    "iceandfire:lightning_dragon"
+   ],
+   "runes": 400,
+   "links": [
+    "wheel",
+    "taming",
+    "forge"
+   ],
+   "tiers": [
+    1,
+    3,
+    6,
+    10
+   ],
+   "mod": "iceandfire"
+  },
+  {
+   "id": "dragon.water",
+   "chapter": "dragons",
+   "icon": "iceandfire:dragon_skull_water",
+   "entity": "iceandfire:water_dragon",
+   "kills": [
+    "iceandfire:water_dragon"
+   ],
+   "runes": 400,
+   "links": [
+    "wheel",
+    "taming",
+    "forge"
+   ],
+   "tiers": [
+    1,
+    3,
+    6,
+    10
+   ],
+   "mod": "iceandfire"
+  },
+  {
+   "id": "dragon.plant",
+   "chapter": "dragons",
+   "icon": "iceandfire:dragon_skull_plant",
+   "entity": "iceandfire:plant_dragon",
+   "kills": [
+    "iceandfire:plant_dragon"
+   ],
+   "runes": 400,
+   "links": [
+    "wheel",
+    "taming",
+    "forge"
+   ],
+   "tiers": [
+    1,
+    3,
+    6,
+    10
+   ],
+   "mod": "iceandfire"
+  },
+  {
+   "id": "dragon.earth",
+   "chapter": "dragons",
+   "icon": "iceandfire:dragon_skull_earth",
+   "entity": "iceandfire:earth_dragon",
+   "kills": [
+    "iceandfire:earth_dragon"
+   ],
+   "runes": 400,
+   "links": [
+    "wheel",
+    "taming",
+    "forge"
+   ],
+   "tiers": [
+    1,
+    3,
+    6,
+    10
+   ],
+   "mod": "iceandfire"
+  },
+  {
+   "id": "dragon.wind",
+   "chapter": "dragons",
+   "icon": "iceandfire:dragon_skull_wind",
+   "entity": "iceandfire:wind_dragon",
+   "kills": [
+    "iceandfire:wind_dragon"
+   ],
+   "runes": 400,
+   "links": [
+    "wheel",
+    "taming",
+    "forge"
+   ],
+   "tiers": [
+    1,
+    3,
+    6,
+    10
+   ],
+   "mod": "iceandfire"
+  },
+  {
+   "id": "dragon.arcane",
+   "chapter": "dragons",
+   "icon": "iceandfire:dragon_skull_arcane",
+   "entity": "iceandfire:arcane_dragon",
+   "open": true,
+   "links": [
+    "wheel",
+    "taming",
+    "magic"
+   ],
+   "mod": "iceandfire"
+  },
+  {
+   "id": "taming",
+   "chapter": "dragons",
+   "icon": "iceandfire:dragonegg_red",
+   "open": true,
+   "links": [
+    "dragon.fire",
+    "skills"
+   ],
+   "mod": "iceandfire"
+  },
+  {
+   "id": "forge",
+   "chapter": "dragons",
+   "icon": "iceandfire:dragonsteel_ice_ingot",
+   "open": true,
+   "links": [
+    "mausoleums",
+    "wheel",
+    "weapons",
+    "boss.talos"
+   ],
+   "mod": "iceandfire"
+  },
+  {
+   "id": "mausoleums",
+   "chapter": "dragons",
+   "icon": "iceandfire:dread_key",
+   "open": true,
+   "links": [
+    "forge",
+    "beast.dread"
+   ],
+   "mod": "iceandfire"
+  },
+  {
+   "id": "beast.troll",
+   "chapter": "beasts",
+   "icon": "iceandfire:troll_tusk",
+   "entity": "iceandfire:troll",
+   "kills": [
+    "iceandfire:troll"
+   ],
+   "runes": 60,
+   "links": [
+    "errands"
+   ],
+   "tiers": [
+    6,
+    20,
+    50,
+    120
+   ],
+   "mod": "iceandfire"
+  },
+  {
+   "id": "beast.cyclops",
+   "chapter": "beasts",
+   "icon": "dragon_relics:cyclops_eye",
+   "entity": "iceandfire:cyclops",
+   "kills": [
+    "iceandfire:cyclops"
+   ],
+   "runes": 120,
+   "links": [
+    "boss.talos"
+   ],
+   "tiers": [
+    2,
+    6,
+    15,
+    30
+   ],
+   "mod": "iceandfire"
+  },
+  {
+   "id": "beast.gorgon",
+   "chapter": "beasts",
+   "icon": "iceandfire:gorgon_head",
+   "entity": "iceandfire:gorgon",
+   "kills": [
+    "iceandfire:gorgon"
+   ],
+   "runes": 150,
+   "links": [
+    "boss.medusa"
+   ],
+   "tiers": [
+    2,
+    6,
+    15,
+    30
+   ],
+   "mod": "iceandfire"
+  },
+  {
+   "id": "beast.hydra",
+   "chapter": "beasts",
+   "icon": "iceandfire:hydra_heart",
+   "entity": "iceandfire:hydra",
+   "kills": [
+    "iceandfire:hydra"
+   ],
+   "runes": 200,
+   "links": [
+    "boss.hydra",
+    "wheel"
+   ],
+   "tiers": [
+    2,
+    6,
+    15,
+    30
+   ],
+   "mod": "iceandfire"
+  },
+  {
+   "id": "beast.siren",
+   "chapter": "beasts",
+   "icon": "iceandfire:siren_tear",
+   "entity": "iceandfire:siren",
+   "kills": [
+    "iceandfire:siren"
+   ],
+   "runes": 80,
+   "links": [
+    "boss.scylla"
+   ],
+   "tiers": [
+    6,
+    20,
+    50,
+    120
+   ],
+   "mod": "iceandfire"
+  },
+  {
+   "id": "beast.sea_serpent",
+   "chapter": "beasts",
+   "icon": "iceandfire:sea_serpent_fang",
+   "entity": "iceandfire:sea_serpent",
+   "kills": [
+    "iceandfire:sea_serpent"
+   ],
+   "runes": 200,
+   "links": [
+    "dragon.water"
+   ],
+   "tiers": [
+    2,
+    6,
+    15,
+    30
+   ],
+   "mod": "iceandfire"
+  },
+  {
+   "id": "beast.cockatrice",
+   "chapter": "beasts",
+   "icon": "iceandfire:cockatrice_eye",
+   "entity": "iceandfire:cockatrice",
+   "kills": [
+    "iceandfire:cockatrice"
+   ],
+   "runes": 60,
+   "tiers": [
+    6,
+    20,
+    50,
+    120
+   ],
+   "mod": "iceandfire"
+  },
+  {
+   "id": "beast.stymphalian_bird",
+   "chapter": "beasts",
+   "icon": "iceandfire:stymphalian_bird_feather",
+   "entity": "iceandfire:stymphalian_bird",
+   "kills": [
+    "iceandfire:stymphalian_bird"
+   ],
+   "runes": 50,
+   "links": [
+    "boss.hydra"
+   ],
+   "tiers": [
+    6,
+    20,
+    50,
+    120
+   ],
+   "mod": "iceandfire"
+  },
+  {
+   "id": "beast.deathworm",
+   "chapter": "beasts",
+   "icon": "iceandfire:deathworm_chitin_yellow",
+   "entity": "iceandfire:deathworm",
+   "kills": [
+    "iceandfire:deathworm"
+   ],
+   "runes": 50,
+   "links": [
+    "dungeon.buried_pyramid"
+   ],
+   "tiers": [
+    6,
+    20,
+    50,
+    120
+   ],
+   "mod": "iceandfire"
+  },
+  {
+   "id": "beast.amphithere",
+   "chapter": "beasts",
+   "icon": "iceandfire:amphithere_feather",
+   "entity": "iceandfire:amphithere",
+   "kills": [
+    "iceandfire:amphithere"
+   ],
+   "runes": 60,
+   "links": [
+    "taming"
+   ],
+   "tiers": [
+    6,
+    20,
+    50,
+    120
+   ],
+   "mod": "iceandfire"
+  },
+  {
+   "id": "beast.ghost",
+   "chapter": "beasts",
+   "icon": "iceandfire:ectoplasm",
+   "entity": "iceandfire:ghost",
+   "kills": [
+    "iceandfire:ghost"
+   ],
+   "runes": 40,
+   "links": [
+    "dungeon.catacombs"
+   ],
+   "tiers": [
+    6,
+    20,
+    50,
+    120
+   ],
+   "mod": "iceandfire"
+  },
+  {
+   "id": "beast.dread",
+   "chapter": "beasts",
+   "icon": "iceandfire:dread_shard",
+   "kills": [
+    "iceandfire:dread_thrall",
+    "iceandfire:dread_ghoul",
+    "iceandfire:dread_beast",
+    "iceandfire:dread_scuttler",
+    "iceandfire:dread_lich",
+    "iceandfire:dread_knight"
+   ],
+   "runes": 80,
+   "links": [
+    "dragon.ice",
+    "dungeon.frozen_keep"
+   ],
+   "tiers": [
+    6,
+    20,
+    50,
+    120
+   ],
+   "mod": "iceandfire"
+  },
+  {
+   "id": "beast.satyr",
+   "chapter": "beasts",
+   "icon": "olympus_wrath:satyr_horn",
+   "entity": "olympus_wrath:satyr",
+   "kills": [
+    "olympus_wrath:satyr"
+   ],
+   "runes": 40,
+   "links": [
+    "boss.minotaur"
+   ],
+   "tiers": [
+    6,
+    20,
+    50,
+    120
+   ],
+   "mod": "olympus_wrath"
+  },
+  {
+   "id": "beast.hoplite",
+   "chapter": "beasts",
+   "icon": "olympus_wrath:celestial_bronze_ingot",
+   "entity": "olympus_wrath:hoplite",
+   "kills": [
+    "olympus_wrath:hoplite"
+   ],
+   "runes": 40,
+   "links": [
+    "boss.achilles"
+   ],
+   "tiers": [
+    6,
+    20,
+    50,
+    120
+   ],
+   "mod": "olympus_wrath"
+  },
+  {
+   "id": "beast.harpy",
+   "chapter": "beasts",
+   "icon": "olympus_wrath:harpy_feather",
+   "entity": "olympus_wrath:harpy",
+   "kills": [
+    "olympus_wrath:harpy"
+   ],
+   "runes": 40,
+   "links": [
+    "boss.typhon"
+   ],
+   "tiers": [
+    6,
+    20,
+    50,
+    120
+   ],
+   "mod": "olympus_wrath"
+  },
+  {
+   "id": "beast.shade",
+   "chapter": "beasts",
+   "icon": "olympus_wrath:shade_essence",
+   "entity": "olympus_wrath:shade",
+   "kills": [
+    "olympus_wrath:shade"
+   ],
+   "runes": 40,
+   "links": [
+    "boss.hades"
+   ],
+   "tiers": [
+    6,
+    20,
+    50,
+    120
+   ],
+   "mod": "olympus_wrath"
+  },
+  {
+   "id": "beast.empusa",
+   "chapter": "beasts",
+   "icon": "olympus_wrath:empusa_ember",
+   "entity": "olympus_wrath:empusa",
+   "kills": [
+    "olympus_wrath:empusa"
+   ],
+   "runes": 50,
+   "links": [
+    "boss.hades"
+   ],
+   "tiers": [
+    6,
+    20,
+    50,
+    120
+   ],
+   "mod": "olympus_wrath"
+  },
+  {
+   "id": "beast.automaton",
+   "chapter": "beasts",
+   "icon": "olympus_wrath:automaton_core",
+   "entity": "olympus_wrath:automaton",
+   "kills": [
+    "olympus_wrath:automaton"
+   ],
+   "runes": 80,
+   "links": [
+    "boss.talos"
+   ],
+   "tiers": [
+    6,
+    20,
+    50,
+    120
+   ],
+   "mod": "olympus_wrath"
+  },
+  {
+   "id": "beast.bone_guard",
+   "chapter": "beasts",
+   "icon": "dragon_dungeons:bone_guard_spawn_egg",
+   "entity": "dragon_dungeons:bone_guard",
+   "kills": [
+    "dragon_dungeons:bone_guard"
+   ],
+   "runes": 40,
+   "links": [
+    "dungeon.catacombs"
+   ],
+   "tiers": [
+    6,
+    20,
+    50,
+    120
+   ],
+   "mod": "dragon_dungeons"
+  },
+  {
+   "id": "beast.ghoul",
+   "chapter": "beasts",
+   "icon": "dragon_dungeons:ghoul_spawn_egg",
+   "entity": "dragon_dungeons:ghoul",
+   "kills": [
+    "dragon_dungeons:ghoul"
+   ],
+   "runes": 30,
+   "links": [
+    "dungeon.catacombs"
+   ],
+   "tiers": [
+    6,
+    20,
+    50,
+    120
+   ],
+   "mod": "dragon_dungeons"
+  },
+  {
+   "id": "beast.necromancer",
+   "chapter": "beasts",
+   "icon": "dragon_dungeons:necromancer_spawn_egg",
+   "entity": "dragon_dungeons:necromancer",
+   "kills": [
+    "dragon_dungeons:necromancer"
+   ],
+   "runes": 60,
+   "links": [
+    "dungeon.catacombs"
+   ],
+   "tiers": [
+    2,
+    6,
+    15,
+    30
+   ],
+   "mod": "dragon_dungeons"
+  },
+  {
+   "id": "beast.frost_knight",
+   "chapter": "beasts",
+   "icon": "dragon_dungeons:frost_knight_spawn_egg",
+   "entity": "dragon_dungeons:frost_knight",
+   "kills": [
+    "dragon_dungeons:frost_knight"
+   ],
+   "runes": 70,
+   "links": [
+    "dungeon.frozen_keep"
+   ],
+   "tiers": [
+    6,
+    20,
+    50,
+    120
+   ],
+   "mod": "dragon_dungeons"
+  },
+  {
+   "id": "beast.ice_wraith",
+   "chapter": "beasts",
+   "icon": "dragon_dungeons:ice_wraith_spawn_egg",
+   "entity": "dragon_dungeons:ice_wraith",
+   "kills": [
+    "dragon_dungeons:ice_wraith"
+   ],
+   "runes": 40,
+   "links": [
+    "dungeon.frozen_keep"
+   ],
+   "tiers": [
+    6,
+    20,
+    50,
+    120
+   ],
+   "mod": "dragon_dungeons"
+  },
+  {
+   "id": "beast.thornling",
+   "chapter": "beasts",
+   "icon": "dragon_dungeons:thornling_spawn_egg",
+   "entity": "dragon_dungeons:thornling",
+   "kills": [
+    "dragon_dungeons:thornling"
+   ],
+   "runes": 20,
+   "links": [
+    "dungeon.root_warren"
+   ],
+   "tiers": [
+    6,
+    20,
+    50,
+    120
+   ],
+   "mod": "dragon_dungeons"
+  },
+  {
+   "id": "beast.root_shaman",
+   "chapter": "beasts",
+   "icon": "dragon_dungeons:root_shaman_spawn_egg",
+   "entity": "dragon_dungeons:root_shaman",
+   "kills": [
+    "dragon_dungeons:root_shaman"
+   ],
+   "runes": 50,
+   "links": [
+    "dungeon.root_warren"
+   ],
+   "tiers": [
+    6,
+    20,
+    50,
+    120
+   ],
+   "mod": "dragon_dungeons"
+  },
+  {
+   "id": "beast.royal_mummy",
+   "chapter": "beasts",
+   "icon": "dragon_dungeons:royal_mummy_spawn_egg",
+   "entity": "dragon_dungeons:royal_mummy",
+   "kills": [
+    "dragon_dungeons:royal_mummy"
+   ],
+   "runes": 50,
+   "links": [
+    "dungeon.buried_pyramid"
+   ],
+   "tiers": [
+    6,
+    20,
+    50,
+    120
+   ],
+   "mod": "dragon_dungeons"
+  },
+  {
+   "id": "beast.scorpion",
+   "chapter": "beasts",
+   "icon": "dragon_dungeons:scorpion_spawn_egg",
+   "entity": "dragon_dungeons:scorpion",
+   "kills": [
+    "dragon_dungeons:scorpion"
+   ],
+   "runes": 40,
+   "links": [
+    "dungeon.buried_pyramid"
+   ],
+   "tiers": [
+    6,
+    20,
+    50,
+    120
+   ],
+   "mod": "dragon_dungeons"
+  },
+  {
+   "id": "beast.slag_golem",
+   "chapter": "beasts",
+   "icon": "dragon_dungeons:slag_golem_spawn_egg",
+   "entity": "dragon_dungeons:slag_golem",
+   "kills": [
+    "dragon_dungeons:slag_golem"
+   ],
+   "runes": 70,
+   "links": [
+    "dungeon.cinder_forge"
+   ],
+   "tiers": [
+    6,
+    20,
+    50,
+    120
+   ],
+   "mod": "dragon_dungeons"
+  },
+  {
+   "id": "beast.forge_imp",
+   "chapter": "beasts",
+   "icon": "dragon_dungeons:forge_imp_spawn_egg",
+   "entity": "dragon_dungeons:forge_imp",
+   "kills": [
+    "dragon_dungeons:forge_imp"
+   ],
+   "runes": 30,
+   "links": [
+    "dungeon.cinder_forge"
+   ],
+   "tiers": [
+    6,
+    20,
+    50,
+    120
+   ],
+   "mod": "dragon_dungeons"
+  },
+  {
+   "id": "beast.void_stalker",
+   "chapter": "beasts",
+   "icon": "dragon_dungeons:void_stalker_spawn_egg",
+   "entity": "dragon_dungeons:void_stalker",
+   "kills": [
+    "dragon_dungeons:void_stalker"
+   ],
+   "runes": 60,
+   "links": [
+    "dungeon.void_spire"
+   ],
+   "tiers": [
+    6,
+    20,
+    50,
+    120
+   ],
+   "mod": "dragon_dungeons"
+  },
+  {
+   "id": "beast.watcher",
+   "chapter": "beasts",
+   "icon": "dragon_dungeons:watcher_spawn_egg",
+   "entity": "dragon_dungeons:watcher",
+   "kills": [
+    "dragon_dungeons:watcher"
+   ],
+   "runes": 50,
+   "links": [
+    "dungeon.void_spire"
+   ],
+   "tiers": [
+    6,
+    20,
+    50,
+    120
+   ],
+   "mod": "dragon_dungeons"
+  },
+  {
+   "id": "beast.abyssal_guard",
+   "chapter": "beasts",
+   "icon": "dragon_dungeons:abyssal_guard_spawn_egg",
+   "entity": "dragon_dungeons:abyssal_guard",
+   "kills": [
+    "dragon_dungeons:abyssal_guard"
+   ],
+   "runes": 60,
+   "links": [
+    "dungeon.abyssal_sanctuary"
+   ],
+   "tiers": [
+    6,
+    20,
+    50,
+    120
+   ],
+   "mod": "dragon_dungeons"
+  },
+  {
+   "id": "beast.living_armor",
+   "chapter": "beasts",
+   "icon": "dragon_dungeons:living_armor_spawn_egg",
+   "entity": "dragon_dungeons:living_armor",
+   "kills": [
+    "dragon_dungeons:living_armor"
+   ],
+   "runes": 70,
+   "links": [
+    "dungeon.colossus_tower"
+   ],
+   "tiers": [
+    6,
+    20,
+    50,
+    120
+   ],
+   "mod": "dragon_dungeons"
+  },
+  {
+   "id": "beast.gargoyle",
+   "chapter": "beasts",
+   "icon": "dragon_dungeons:gargoyle_spawn_egg",
+   "entity": "dragon_dungeons:gargoyle",
+   "kills": [
+    "dragon_dungeons:gargoyle"
+   ],
+   "runes": 60,
+   "links": [
+    "dungeon.colossus_tower"
+   ],
+   "tiers": [
+    6,
+    20,
+    50,
+    120
+   ],
+   "mod": "dragon_dungeons"
+  },
+  {
+   "id": "beast.rogue_mage",
+   "chapter": "beasts",
+   "icon": "dragon_dungeons:rogue_mage_spawn_egg",
+   "entity": "dragon_dungeons:rogue_mage",
+   "kills": [
+    "dragon_dungeons:rogue_mage"
+   ],
+   "runes": 50,
+   "links": [
+    "dungeon.colossus_tower"
+   ],
+   "tiers": [
+    6,
+    20,
+    50,
+    120
+   ],
+   "mod": "dragon_dungeons"
+  },
+  {
+   "id": "beast.mimic",
+   "chapter": "beasts",
+   "icon": "dragon_dungeons:mimic_spawn_egg",
+   "entity": "dragon_dungeons:mimic",
+   "kills": [
+    "dragon_dungeons:mimic"
+   ],
+   "runes": 80,
+   "links": [
+    "dungeon.colossus_tower"
+   ],
+   "tiers": [
+    2,
+    6,
+    15,
+    30
+   ],
+   "mod": "dragon_dungeons"
+  },
+  {
+   "id": "foe.zombie",
+   "chapter": "foes",
+   "icon": "minecraft:rotten_flesh",
+   "entity": "minecraft:zombie",
+   "kills": [
+    "minecraft:zombie",
+    "minecraft:zombie_villager"
+   ],
+   "runes": 20,
+   "links": [
+    "seals"
+   ],
+   "tiers": [
+    15,
+    50,
+    120,
+    300
+   ]
+  },
+  {
+   "id": "foe.husk",
+   "chapter": "foes",
+   "icon": "minecraft:sand",
+   "entity": "minecraft:husk",
+   "kills": [
+    "minecraft:husk"
+   ],
+   "runes": 25,
+   "tiers": [
+    15,
+    50,
+    120,
+    300
+   ]
+  },
+  {
+   "id": "foe.drowned",
+   "chapter": "foes",
+   "icon": "minecraft:copper_ingot",
+   "entity": "minecraft:drowned",
+   "kills": [
+    "minecraft:drowned"
+   ],
+   "runes": 25,
+   "links": [
+    "beast.siren"
+   ],
+   "tiers": [
+    15,
+    50,
+    120,
+    300
+   ]
+  },
+  {
+   "id": "foe.skeleton",
+   "chapter": "foes",
+   "icon": "minecraft:bone",
+   "entity": "minecraft:skeleton",
+   "kills": [
+    "minecraft:skeleton"
+   ],
+   "runes": 20,
+   "tiers": [
+    15,
+    50,
+    120,
+    300
+   ]
+  },
+  {
+   "id": "foe.stray",
+   "chapter": "foes",
+   "icon": "minecraft:snowball",
+   "entity": "minecraft:stray",
+   "kills": [
+    "minecraft:stray"
+   ],
+   "runes": 25,
+   "tiers": [
+    15,
+    50,
+    120,
+    300
+   ]
+  },
+  {
+   "id": "foe.bogged",
+   "chapter": "foes",
+   "icon": "minecraft:red_mushroom",
+   "entity": "minecraft:bogged",
+   "kills": [
+    "minecraft:bogged"
+   ],
+   "runes": 30,
+   "tiers": [
+    15,
+    50,
+    120,
+    300
+   ]
+  },
+  {
+   "id": "foe.creeper",
+   "chapter": "foes",
+   "icon": "minecraft:gunpowder",
+   "entity": "minecraft:creeper",
+   "kills": [
+    "minecraft:creeper"
+   ],
+   "runes": 30,
+   "links": [
+    "lineages"
+   ],
+   "tiers": [
+    15,
+    50,
+    120,
+    300
+   ]
+  },
+  {
+   "id": "foe.spider",
+   "chapter": "foes",
+   "icon": "minecraft:string",
+   "entity": "minecraft:spider",
+   "kills": [
+    "minecraft:spider"
+   ],
+   "runes": 20,
+   "links": [
+    "boss.arachne"
+   ],
+   "tiers": [
+    15,
+    50,
+    120,
+    300
+   ]
+  },
+  {
+   "id": "foe.cave_spider",
+   "chapter": "foes",
+   "icon": "minecraft:spider_eye",
+   "entity": "minecraft:cave_spider",
+   "kills": [
+    "minecraft:cave_spider"
+   ],
+   "runes": 30,
+   "tiers": [
+    15,
+    50,
+    120,
+    300
+   ]
+  },
+  {
+   "id": "foe.silverfish",
+   "chapter": "foes",
+   "icon": "minecraft:stone",
+   "entity": "minecraft:silverfish",
+   "kills": [
+    "minecraft:silverfish"
+   ],
+   "runes": 15,
+   "tiers": [
+    15,
+    50,
+    120,
+    300
+   ]
+  },
+  {
+   "id": "foe.slime",
+   "chapter": "foes",
+   "icon": "minecraft:slime_ball",
+   "entity": "minecraft:slime",
+   "kills": [
+    "minecraft:slime"
+   ],
+   "runes": 20,
+   "tiers": [
+    15,
+    50,
+    120,
+    300
+   ]
+  },
+  {
+   "id": "foe.enderman",
+   "chapter": "foes",
+   "icon": "minecraft:ender_pearl",
+   "entity": "minecraft:enderman",
+   "kills": [
+    "minecraft:enderman"
+   ],
+   "runes": 50,
+   "tiers": [
+    15,
+    50,
+    120,
+    300
+   ]
+  },
+  {
+   "id": "foe.witch",
+   "chapter": "foes",
+   "icon": "minecraft:glass_bottle",
+   "entity": "minecraft:witch",
+   "kills": [
+    "minecraft:witch"
+   ],
+   "runes": 40,
+   "links": [
+    "magic"
+   ],
+   "tiers": [
+    15,
+    50,
+    120,
+    300
+   ]
+  },
+  {
+   "id": "foe.phantom",
+   "chapter": "foes",
+   "icon": "minecraft:phantom_membrane",
+   "entity": "minecraft:phantom",
+   "kills": [
+    "minecraft:phantom"
+   ],
+   "runes": 35,
+   "tiers": [
+    15,
+    50,
+    120,
+    300
+   ]
+  },
+  {
+   "id": "foe.pillager",
+   "chapter": "foes",
+   "icon": "minecraft:crossbow",
+   "entity": "minecraft:pillager",
+   "kills": [
+    "minecraft:pillager",
+    "minecraft:vindicator"
+   ],
+   "runes": 30,
+   "links": [
+    "hamlet"
+   ],
+   "tiers": [
+    15,
+    50,
+    120,
+    300
+   ]
+  },
+  {
+   "id": "foe.evoker",
+   "chapter": "foes",
+   "icon": "minecraft:totem_of_undying",
+   "entity": "minecraft:evoker",
+   "kills": [
+    "minecraft:evoker"
+   ],
+   "runes": 120,
+   "tiers": [
+    2,
+    6,
+    15,
+    30
+   ]
+  },
+  {
+   "id": "foe.ravager",
+   "chapter": "foes",
+   "icon": "minecraft:saddle",
+   "entity": "minecraft:ravager",
+   "kills": [
+    "minecraft:ravager"
+   ],
+   "runes": 120,
+   "tiers": [
+    2,
+    6,
+    15,
+    30
+   ]
+  },
+  {
+   "id": "foe.guardian",
+   "chapter": "foes",
+   "icon": "minecraft:prismarine_shard",
+   "entity": "minecraft:guardian",
+   "kills": [
+    "minecraft:guardian",
+    "minecraft:elder_guardian"
+   ],
+   "runes": 60,
+   "links": [
+    "boss.poseidon"
+   ],
+   "tiers": [
+    15,
+    50,
+    120,
+    300
+   ]
+  },
+  {
+   "id": "foe.blaze",
+   "chapter": "foes",
+   "icon": "minecraft:blaze_rod",
+   "entity": "minecraft:blaze",
+   "kills": [
+    "minecraft:blaze"
+   ],
+   "runes": 40,
+   "links": [
+    "breaths"
+   ],
+   "tiers": [
+    15,
+    50,
+    120,
+    300
+   ]
+  },
+  {
+   "id": "foe.ghast",
+   "chapter": "foes",
+   "icon": "minecraft:ghast_tear",
+   "entity": "minecraft:ghast",
+   "kills": [
+    "minecraft:ghast"
+   ],
+   "runes": 50,
+   "tiers": [
+    15,
+    50,
+    120,
+    300
+   ]
+  },
+  {
+   "id": "foe.wither_skeleton",
+   "chapter": "foes",
+   "icon": "minecraft:coal",
+   "entity": "minecraft:wither_skeleton",
+   "kills": [
+    "minecraft:wither_skeleton"
+   ],
+   "runes": 60,
+   "tiers": [
+    15,
+    50,
+    120,
+    300
+   ]
+  },
+  {
+   "id": "foe.piglin_brute",
+   "chapter": "foes",
+   "icon": "minecraft:golden_axe",
+   "entity": "minecraft:piglin_brute",
+   "kills": [
+    "minecraft:piglin_brute"
+   ],
+   "runes": 60,
+   "tiers": [
+    15,
+    50,
+    120,
+    300
+   ]
+  },
+  {
+   "id": "foe.hoglin",
+   "chapter": "foes",
+   "icon": "minecraft:porkchop",
+   "entity": "minecraft:hoglin",
+   "kills": [
+    "minecraft:hoglin"
+   ],
+   "runes": 40,
+   "tiers": [
+    15,
+    50,
+    120,
+    300
+   ]
+  },
+  {
+   "id": "foe.shulker",
+   "chapter": "foes",
+   "icon": "minecraft:shulker_shell",
+   "entity": "minecraft:shulker",
+   "kills": [
+    "minecraft:shulker"
+   ],
+   "runes": 60,
+   "tiers": [
+    15,
+    50,
+    120,
+    300
+   ]
+  },
+  {
+   "id": "foe.warden",
+   "chapter": "foes",
+   "icon": "minecraft:sculk_shrieker",
+   "entity": "minecraft:warden",
+   "kills": [
+    "minecraft:warden"
+   ],
+   "runes": 500,
+   "tiers": [
+    1,
+    3,
+    6,
+    10
+   ]
+  },
+  {
+   "id": "foe.wither",
+   "chapter": "foes",
+   "icon": "minecraft:nether_star",
+   "entity": "minecraft:wither",
+   "kills": [
+    "minecraft:wither"
+   ],
+   "runes": 600,
+   "tiers": [
+    1,
+    3,
+    6,
+    10
+   ]
+  },
+  {
+   "id": "foe.ender_dragon",
+   "chapter": "foes",
+   "icon": "minecraft:dragon_head",
+   "entity": "minecraft:ender_dragon",
+   "kills": [
+    "minecraft:ender_dragon"
+   ],
+   "runes": 1200,
+   "links": [
+    "breaths"
+   ],
+   "tiers": [
+    1,
+    3,
+    6,
+    10
+   ]
+  },
+  {
+   "id": "boss.minotaur",
+   "chapter": "gods",
+   "icon": "olympus_wrath:minotaur_trophy",
+   "entity": "olympus_wrath:minotaur",
+   "kills": [
+    "olympus_wrath:minotaur"
+   ],
+   "runes": 500,
+   "links": [
+    "beast.satyr",
+    "sleep"
+   ],
+   "tiers": [
+    1,
+    3,
+    6,
+    10
+   ],
+   "mod": "olympus_wrath"
+  },
+  {
+   "id": "boss.nemean_lion",
+   "chapter": "gods",
+   "icon": "olympus_wrath:nemean_lion_trophy",
+   "entity": "olympus_wrath:nemean_lion",
+   "kills": [
+    "olympus_wrath:nemean_lion"
+   ],
+   "runes": 500,
+   "links": [
+    "wheel",
+    "sleep"
+   ],
+   "tiers": [
+    1,
+    3,
+    6,
+    10
+   ],
+   "mod": "olympus_wrath"
+  },
+  {
+   "id": "boss.chimera",
+   "chapter": "gods",
+   "icon": "olympus_wrath:chimera_trophy",
+   "entity": "olympus_wrath:chimera",
+   "kills": [
+    "olympus_wrath:chimera"
+   ],
+   "runes": 600,
+   "links": [
+    "dragon.fire",
+    "sleep"
+   ],
+   "tiers": [
+    1,
+    3,
+    6,
+    10
+   ],
+   "mod": "olympus_wrath"
+  },
+  {
+   "id": "boss.medusa",
+   "chapter": "gods",
+   "icon": "olympus_wrath:medusa_trophy",
+   "entity": "olympus_wrath:medusa",
+   "kills": [
+    "olympus_wrath:medusa"
+   ],
+   "runes": 600,
+   "links": [
+    "beast.gorgon",
+    "sleep"
+   ],
+   "tiers": [
+    1,
+    3,
+    6,
+    10
+   ],
+   "mod": "olympus_wrath"
+  },
+  {
+   "id": "boss.arachne",
+   "chapter": "gods",
+   "icon": "olympus_wrath:arachne_trophy",
+   "entity": "olympus_wrath:arachne",
+   "kills": [
+    "olympus_wrath:arachne"
+   ],
+   "runes": 600,
+   "links": [
+    "boss.medusa",
+    "sleep"
+   ],
+   "tiers": [
+    1,
+    3,
+    6,
+    10
+   ],
+   "mod": "olympus_wrath"
+  },
+  {
+   "id": "boss.talos",
+   "chapter": "gods",
+   "icon": "olympus_wrath:talos_trophy",
+   "entity": "olympus_wrath:talos",
+   "kills": [
+    "olympus_wrath:talos"
+   ],
+   "runes": 700,
+   "links": [
+    "beast.automaton",
+    "sleep"
+   ],
+   "tiers": [
+    1,
+    3,
+    6,
+    10
+   ],
+   "mod": "olympus_wrath"
+  },
+  {
+   "id": "boss.cerberus",
+   "chapter": "gods",
+   "icon": "olympus_wrath:cerberus_trophy",
+   "entity": "olympus_wrath:cerberus",
+   "kills": [
+    "olympus_wrath:cerberus"
+   ],
+   "runes": 700,
+   "links": [
+    "boss.hades",
+    "sleep"
+   ],
+   "tiers": [
+    1,
+    3,
+    6,
+    10
+   ],
+   "mod": "olympus_wrath"
+  },
+  {
+   "id": "boss.achilles",
+   "chapter": "gods",
+   "icon": "olympus_wrath:achilles_trophy",
+   "entity": "olympus_wrath:achilles",
+   "kills": [
+    "olympus_wrath:achilles"
+   ],
+   "runes": 800,
+   "links": [
+    "beast.hoplite",
+    "sleep"
+   ],
+   "tiers": [
+    1,
+    3,
+    6,
+    10
+   ],
+   "mod": "olympus_wrath"
+  },
+  {
+   "id": "boss.scylla",
+   "chapter": "gods",
+   "icon": "olympus_wrath:scylla_trophy",
+   "entity": "olympus_wrath:scylla",
+   "kills": [
+    "olympus_wrath:scylla"
+   ],
+   "runes": 800,
+   "links": [
+    "beast.siren",
+    "sleep"
+   ],
+   "tiers": [
+    1,
+    3,
+    6,
+    10
+   ],
+   "mod": "olympus_wrath"
+  },
+  {
+   "id": "boss.hydra",
+   "chapter": "gods",
+   "icon": "olympus_wrath:hydra_trophy",
+   "entity": "olympus_wrath:hydra",
+   "kills": [
+    "olympus_wrath:hydra"
+   ],
+   "runes": 900,
+   "links": [
+    "beast.hydra",
+    "sleep"
+   ],
+   "tiers": [
+    1,
+    3,
+    6,
+    10
+   ],
+   "mod": "olympus_wrath"
+  },
+  {
+   "id": "boss.ares",
+   "chapter": "gods",
+   "icon": "olympus_wrath:ares_trophy",
+   "entity": "olympus_wrath:ares",
+   "kills": [
+    "olympus_wrath:ares"
+   ],
+   "runes": 1200,
+   "links": [
+    "faiths",
+    "sleep"
+   ],
+   "tiers": [
+    1,
+    3,
+    6,
+    10
+   ],
+   "mod": "olympus_wrath"
+  },
+  {
+   "id": "boss.poseidon",
+   "chapter": "gods",
+   "icon": "olympus_wrath:poseidon_trophy",
+   "entity": "olympus_wrath:poseidon",
+   "kills": [
+    "olympus_wrath:poseidon"
+   ],
+   "runes": 1500,
+   "links": [
+    "dragon.water",
+    "sleep"
+   ],
+   "tiers": [
+    1,
+    3,
+    6,
+    10
+   ],
+   "mod": "olympus_wrath"
+  },
+  {
+   "id": "boss.hades",
+   "chapter": "gods",
+   "icon": "olympus_wrath:hades_trophy",
+   "entity": "olympus_wrath:hades",
+   "kills": [
+    "olympus_wrath:hades"
+   ],
+   "runes": 1500,
+   "links": [
+    "tomb",
+    "sleep"
+   ],
+   "tiers": [
+    1,
+    3,
+    6,
+    10
+   ],
+   "mod": "olympus_wrath"
+  },
+  {
+   "id": "boss.zeus",
+   "chapter": "gods",
+   "icon": "olympus_wrath:zeus_trophy",
+   "entity": "olympus_wrath:zeus",
+   "kills": [
+    "olympus_wrath:zeus"
+   ],
+   "runes": 2000,
+   "links": [
+    "boss.kronos",
+    "sleep"
+   ],
+   "tiers": [
+    1,
+    3,
+    6,
+    10
+   ],
+   "mod": "olympus_wrath"
+  },
+  {
+   "id": "boss.kronos",
+   "chapter": "gods",
+   "icon": "olympus_wrath:kronos_trophy",
+   "entity": "olympus_wrath:kronos",
+   "kills": [
+    "olympus_wrath:kronos"
+   ],
+   "runes": 2500,
+   "links": [
+    "sleep",
+    "sleep"
+   ],
+   "tiers": [
+    1,
+    3,
+    6,
+    10
+   ],
+   "mod": "olympus_wrath"
+  },
+  {
+   "id": "boss.typhon",
+   "chapter": "gods",
+   "icon": "olympus_wrath:typhon_trophy",
+   "entity": "olympus_wrath:typhon",
+   "kills": [
+    "olympus_wrath:typhon"
+   ],
+   "runes": 3000,
+   "links": [
+    "boss.zeus",
+    "sleep"
+   ],
+   "tiers": [
+    1,
+    3,
+    6,
+    10
+   ],
+   "mod": "olympus_wrath"
+  },
+  {
+   "id": "boss.garm",
+   "chapter": "north",
+   "icon": "olympus_wrath:garm_trophy",
+   "entity": "olympus_wrath:garm",
+   "kills": [
+    "olympus_wrath:garm"
+   ],
+   "runes": 700,
+   "links": [
+    "beast.hel_draugr",
+    "boss.cerberus"
+   ],
+   "tiers": [
+    1,
+    3,
+    6,
+    10
+   ],
+   "mod": "olympus_wrath"
+  },
+  {
+   "id": "boss.loki",
+   "chapter": "north",
+   "icon": "olympus_wrath:loki_trophy",
+   "entity": "olympus_wrath:loki",
+   "kills": [
+    "olympus_wrath:loki"
+   ],
+   "runes": 1500,
+   "links": [
+    "boss.odin",
+    "boss.thor"
+   ],
+   "tiers": [
+    1,
+    3,
+    6,
+    10
+   ],
+   "mod": "olympus_wrath"
+  },
+  {
+   "id": "boss.thor",
+   "chapter": "north",
+   "icon": "olympus_wrath:thor_trophy",
+   "entity": "olympus_wrath:thor",
+   "kills": [
+    "olympus_wrath:thor"
+   ],
+   "runes": 1500,
+   "links": [
+    "beast.einheri",
+    "boss.zeus"
+   ],
+   "tiers": [
+    1,
+    3,
+    6,
+    10
+   ],
+   "mod": "olympus_wrath"
+  },
+  {
+   "id": "boss.odin",
+   "chapter": "north",
+   "icon": "olympus_wrath:odin_trophy",
+   "entity": "olympus_wrath:odin",
+   "kills": [
+    "olympus_wrath:odin"
+   ],
+   "runes": 2000,
+   "links": [
+    "beast.einheri",
+    "beast.odin_wolf",
+    "boss.zeus"
+   ],
+   "tiers": [
+    1,
+    3,
+    6,
+    10
+   ],
+   "mod": "olympus_wrath"
+  },
+  {
+   "id": "beast.hel_draugr",
+   "chapter": "north",
+   "icon": "olympus_wrath:hel_rime",
+   "entity": "olympus_wrath:hel_draugr",
+   "kills": [
+    "olympus_wrath:hel_draugr"
+   ],
+   "runes": 50,
+   "links": [
+    "boss.garm"
+   ],
+   "tiers": [
+    6,
+    20,
+    50,
+    120
+   ],
+   "mod": "olympus_wrath"
+  },
+  {
+   "id": "beast.einheri",
+   "chapter": "north",
+   "icon": "olympus_wrath:silver_arm_ring",
+   "entity": "olympus_wrath:einheri",
+   "kills": [
+    "olympus_wrath:einheri"
+   ],
+   "runes": 60,
+   "links": [
+    "boss.odin"
+   ],
+   "tiers": [
+    6,
+    20,
+    50,
+    120
+   ],
+   "mod": "olympus_wrath"
+  },
+  {
+   "id": "beast.odin_wolf",
+   "chapter": "north",
+   "icon": "olympus_wrath:odin_wolf_spawn_egg",
+   "entity": "olympus_wrath:odin_wolf",
+   "kills": [
+    "olympus_wrath:odin_wolf"
+   ],
+   "runes": 60,
+   "links": [
+    "boss.odin"
+   ],
+   "tiers": [
+    6,
+    20,
+    50,
+    120
+   ],
+   "mod": "olympus_wrath"
+  },
+  {
+   "id": "dungeon.root_warren",
+   "chapter": "dungeons",
+   "icon": "minecraft:moss_block",
+   "runes": 400,
+   "links": [
+    "beast.root_shaman",
+    "beast.thornling",
+    "seals"
+   ],
+   "mod": "dragon_dungeons"
+  },
+  {
+   "id": "dungeon.frozen_keep",
+   "chapter": "dungeons",
+   "icon": "minecraft:packed_ice",
+   "runes": 400,
+   "links": [
+    "beast.frost_knight",
+    "beast.dread",
+    "seals"
+   ],
+   "mod": "dragon_dungeons"
+  },
+  {
+   "id": "dungeon.buried_pyramid",
+   "chapter": "dungeons",
+   "icon": "minecraft:chiseled_sandstone",
+   "runes": 400,
+   "links": [
+    "beast.royal_mummy",
+    "beast.scorpion",
+    "seals"
+   ],
+   "mod": "dragon_dungeons"
+  },
+  {
+   "id": "dungeon.cinder_forge",
+   "chapter": "dungeons",
+   "icon": "minecraft:magma_block",
+   "runes": 500,
+   "links": [
+    "beast.slag_golem",
+    "forge",
+    "seals"
+   ],
+   "mod": "dragon_dungeons"
+  },
+  {
+   "id": "dungeon.abyssal_sanctuary",
+   "chapter": "dungeons",
+   "icon": "minecraft:prismarine_bricks",
+   "runes": 500,
+   "links": [
+    "beast.abyssal_guard",
+    "boss.poseidon",
+    "seals"
+   ],
+   "mod": "dragon_dungeons"
+  },
+  {
+   "id": "dungeon.catacombs",
+   "chapter": "dungeons",
+   "icon": "minecraft:skeleton_skull",
+   "runes": 800,
+   "links": [
+    "beast.necromancer",
+    "beast.ghost",
+    "seals"
+   ],
+   "mod": "dragon_dungeons"
+  },
+  {
+   "id": "dungeon.colossus_tower",
+   "chapter": "dungeons",
+   "icon": "minecraft:chiseled_stone_bricks",
+   "runes": 1500,
+   "links": [
+    "lineages",
+    "beast.living_armor",
+    "seals"
+   ],
+   "mod": "dragon_dungeons"
+  },
+  {
+   "id": "dungeon.void_spire",
+   "chapter": "dungeons",
+   "icon": "minecraft:purpur_pillar",
+   "runes": 1500,
+   "links": [
+    "beast.void_stalker",
+    "boss.kronos",
+    "seals"
+   ],
+   "mod": "dragon_dungeons"
+  },
+  {
+   "id": "dungeon.sunken_belfry",
+   "chapter": "dungeons",
+   "icon": "minecraft:bell",
+   "runes": 800,
+   "links": [
+    "seals"
+   ],
+   "mod": "dragon_dungeons"
+  },
+  {
+   "id": "echo.heart",
+   "chapter": "echo",
+   "icon": "dragon_deep:warden_heart",
+   "runes": 120,
+   "links": [
+    "foe.warden"
+   ],
+   "mod": "dragon_deep"
+  },
+  {
+   "id": "echo.door",
+   "chapter": "echo",
+   "icon": "minecraft:reinforced_deepslate",
+   "runes": 150,
+   "links": [
+    "echo.heart"
+   ]
+  },
+  {
+   "id": "echo",
+   "chapter": "echo",
+   "icon": "dragon_deep:calm_bell",
+   "runes": 200,
+   "links": [
+    "echo.door",
+    "echo.dark",
+    "echo.silence"
+   ],
+   "mod": "dragon_deep"
+  },
+  {
+   "id": "echo.dark",
+   "chapter": "echo",
+   "icon": "minecraft:torch",
+   "runes": 40,
+   "links": [
+    "echo",
+    "echo.silence"
+   ]
+  },
+  {
+   "id": "echo.silence",
+   "chapter": "echo",
+   "icon": "dragon_deep:hush_silk",
+   "runes": 120,
+   "links": [
+    "echo"
+   ],
+   "mod": "dragon_deep"
+  },
+  {
+   "id": "echo.shells",
+   "chapter": "echo",
+   "icon": "dragon_deep:echo_shell",
+   "runes": 100,
+   "links": [
+    "echo"
+   ],
+   "mod": "dragon_deep"
+  },
+  {
+   "id": "echo.lamp_gardens",
+   "chapter": "echo",
+   "icon": "dragon_deep:lamp_sprout",
+   "runes": 120,
+   "links": [
+    "echo"
+   ],
+   "mod": "dragon_deep"
+  },
+  {
+   "id": "echo.titan_ossuary",
+   "chapter": "echo",
+   "icon": "dragon_deep:titan_bone",
+   "runes": 120,
+   "links": [
+    "echo"
+   ],
+   "mod": "dragon_deep"
+  },
+  {
+   "id": "echo.silent_sea",
+   "chapter": "echo",
+   "icon": "dragon_deep:pale_reed",
+   "runes": 120,
+   "links": [
+    "echo"
+   ],
+   "mod": "dragon_deep"
+  },
+  {
+   "id": "echo.hanging_quarter",
+   "chapter": "echo",
+   "icon": "dragon_deep:echo_tiles",
+   "runes": 120,
+   "links": [
+    "echo"
+   ],
+   "mod": "dragon_deep"
+  },
+  {
+   "id": "echo.crystal_desert",
+   "chapter": "echo",
+   "icon": "dragon_deep:singing_crystal",
+   "runes": 120,
+   "links": [
+    "echo"
+   ],
+   "mod": "dragon_deep"
+  },
+  {
+   "id": "echo.lamp_moth",
+   "chapter": "echo",
+   "icon": "dragon_deep:hush_silk",
+   "runes": 60,
+   "links": [
+    "echo.silence"
+   ],
+   "mod": "dragon_deep"
+  },
+  {
+   "id": "echo.sigh",
+   "chapter": "echo",
+   "icon": "dragon_deep:pale_reed",
+   "runes": 60,
+   "links": [
+    "echo.silence"
+   ],
+   "mod": "dragon_deep"
+  },
+  {
+   "id": "echo.bell_snail",
+   "chapter": "echo",
+   "icon": "dragon_deep:calm_bell",
+   "runes": 60,
+   "links": [
+    "echo.silence"
+   ],
+   "mod": "dragon_deep"
+  },
+  {
+   "id": "echo.lantern_stag",
+   "chapter": "echo",
+   "icon": "dragon_deep:lamp_fruit",
+   "runes": 60,
+   "links": [
+    "echo.silence"
+   ],
+   "mod": "dragon_deep"
+  },
+  {
+   "id": "beast.listener",
+   "chapter": "echo",
+   "icon": "dragon_deep:listener_spawn_egg",
+   "entity": "dragon_deep:listener",
+   "kills": [
+    "dragon_deep:listener"
+   ],
+   "runes": 60,
+   "links": [
+    "echo.silence"
+   ],
+   "tiers": [
+    6,
+    20,
+    50,
+    120
+   ],
+   "mod": "dragon_deep"
+  },
+  {
+   "id": "beast.bone_gnawer",
+   "chapter": "echo",
+   "icon": "dragon_deep:bone_gnawer_spawn_egg",
+   "entity": "dragon_deep:bone_gnawer",
+   "kills": [
+    "dragon_deep:bone_gnawer"
+   ],
+   "runes": 50,
+   "links": [
+    "echo.silence"
+   ],
+   "tiers": [
+    6,
+    20,
+    50,
+    120
+   ],
+   "mod": "dragon_deep"
+  },
+  {
+   "id": "beast.chorister",
+   "chapter": "echo",
+   "icon": "dragon_deep:chorister_spawn_egg",
+   "entity": "dragon_deep:chorister",
+   "kills": [
+    "dragon_deep:chorister"
+   ],
+   "runes": 70,
+   "links": [
+    "echo.silence"
+   ],
+   "tiers": [
+    6,
+    20,
+    50,
+    120
+   ],
+   "mod": "dragon_deep"
+  },
+  {
+   "id": "beast.bell_golem",
+   "chapter": "echo",
+   "icon": "dragon_deep:bell_golem_spawn_egg",
+   "entity": "dragon_deep:bell_golem",
+   "kills": [
+    "dragon_deep:bell_golem"
+   ],
+   "runes": 90,
+   "links": [
+    "echo.silence"
+   ],
+   "tiers": [
+    6,
+    20,
+    50,
+    120
+   ],
+   "mod": "dragon_deep"
+  },
+  {
+   "id": "beast.crystal_urchin",
+   "chapter": "echo",
+   "icon": "dragon_deep:crystal_urchin_spawn_egg",
+   "entity": "dragon_deep:crystal_urchin",
+   "kills": [
+    "dragon_deep:crystal_urchin"
+   ],
+   "runes": 50,
+   "links": [
+    "echo.silence"
+   ],
+   "tiers": [
+    6,
+    20,
+    50,
+    120
+   ],
+   "mod": "dragon_deep"
+  },
+  {
+   "id": "echo.still_one",
+   "chapter": "echo",
+   "icon": "dragon_deep:still_one_spawn_egg",
+   "runes": 60,
+   "links": [
+    "echo.silence"
+   ],
+   "mod": "dragon_deep"
+  },
+  {
+   "id": "echo.organ",
+   "chapter": "echo",
+   "icon": "dragon_deep:tuning_fork",
+   "runes": 200,
+   "links": [
+    "echo.crystal_desert"
+   ],
+   "mod": "dragon_deep"
+  },
+  {
+   "id": "boss.hondura",
+   "chapter": "echo",
+   "icon": "dragon_relics:deep_voice",
+   "entity": "dragon_deep:hondura",
+   "kills": [
+    "dragon_deep:hondura"
+   ],
+   "runes": 1800,
+   "links": [
+    "foe.warden",
+    "echo.silence"
+   ],
+   "tiers": [
+    1,
+    3,
+    6,
+    10
+   ],
+   "mod": "dragon_deep"
+  },
+  {
+   "id": "echo.cradle",
+   "chapter": "echo",
+   "icon": "dragon_deep:echo_shell",
+   "runes": 300,
+   "links": [
+    "boss.hondura"
+   ],
+   "mod": "dragon_deep"
+  },
+  {
+   "id": "echo.kept",
+   "chapter": "echo",
+   "icon": "minecraft:oak_door",
+   "runes": 300,
+   "links": [
+    "echo.shells"
+   ]
+  },
+  {
+   "id": "boss.the_void",
+   "chapter": "void",
+   "icon": "dragon_void:void_shard",
+   "entity": "dragon_void:the_void",
+   "kills": [
+    "dragon_void:the_void"
+   ],
+   "runes": 4000,
+   "links": [
+    "boss.zeus",
+    "boss.odin",
+    "boss.hondura"
+   ],
+   "tiers": [
+    1,
+    3,
+    6,
+    10
+   ],
+   "mod": "dragon_void"
+  },
+  {
+   "id": "aether.door",
+   "chapter": "aether",
+   "icon": "dragon_aether:ice_flint",
+   "runes": 300,
+   "links": [
+    "aether"
+   ],
+   "mod": "dragon_aether"
+  },
+  {
+   "id": "aether",
+   "chapter": "aether",
+   "icon": "dragon_aether:aetherrack",
+   "runes": 300,
+   "links": [
+    "aether.door"
+   ],
+   "mod": "dragon_aether"
+  },
+  {
+   "id": "aether.aether_wastes",
+   "chapter": "aether",
+   "icon": "dragon_aether:aetherrack",
+   "runes": 120,
+   "links": [
+    "aether"
+   ],
+   "mod": "dragon_aether"
+  },
+  {
+   "id": "aether.dawn_forest",
+   "chapter": "aether",
+   "icon": "dragon_aether:dawn_sprout",
+   "runes": 120,
+   "links": [
+    "aether"
+   ],
+   "mod": "dragon_aether"
+  },
+  {
+   "id": "aether.dusk_forest",
+   "chapter": "aether",
+   "icon": "dragon_aether:dusk_sprout",
+   "runes": 120,
+   "links": [
+    "aether"
+   ],
+   "mod": "dragon_aether"
+  },
+  {
+   "id": "aether.anima_valley",
+   "chapter": "aether",
+   "icon": "dragon_aether:anima_sand",
+   "runes": 120,
+   "links": [
+    "aether"
+   ],
+   "mod": "dragon_aether"
+  },
+  {
+   "id": "aether.ice_deltas",
+   "chapter": "aether",
+   "icon": "dragon_aether:ice_column",
+   "runes": 120,
+   "links": [
+    "aether"
+   ],
+   "mod": "dragon_aether"
+  },
+  {
+   "id": "aether.cowling",
+   "chapter": "aether",
+   "icon": "iceandfire:silver_ingot",
+   "entity": "dragon_aether:cowling",
+   "kills": [
+    "dragon_aether:cowling"
+   ],
+   "runes": 150,
+   "links": [
+    "aether"
+   ],
+   "tiers": [
+    6,
+    20,
+    50,
+    120
+   ],
+   "mod": "dragon_aether"
+  },
+  {
+   "id": "beast.cowling_brute",
+   "chapter": "aether",
+   "icon": "dragon_aether:cowling_brute_spawn_egg",
+   "entity": "dragon_aether:cowling_brute",
+   "kills": [
+    "dragon_aether:cowling_brute"
+   ],
+   "runes": 90,
+   "links": [
+    "aether"
+   ],
+   "tiers": [
+    6,
+    20,
+    50,
+    120
+   ],
+   "mod": "dragon_aether"
+  },
+  {
+   "id": "beast.zombified_cowling",
+   "chapter": "aether",
+   "icon": "dragon_aether:zombified_cowling_spawn_egg",
+   "entity": "dragon_aether:zombified_cowling",
+   "kills": [
+    "dragon_aether:zombified_cowling"
+   ],
+   "runes": 40,
+   "links": [
+    "aether"
+   ],
+   "tiers": [
+    6,
+    20,
+    50,
+    120
+   ],
+   "mod": "dragon_aether"
+  },
+  {
+   "id": "beast.aurochs",
+   "chapter": "aether",
+   "icon": "dragon_aether:aurochs_spawn_egg",
+   "entity": "dragon_aether:aurochs",
+   "kills": [
+    "dragon_aether:aurochs"
+   ],
+   "runes": 50,
+   "links": [
+    "aether"
+   ],
+   "tiers": [
+    6,
+    20,
+    50,
+    120
+   ],
+   "mod": "dragon_aether"
+  },
+  {
+   "id": "beast.ice_blaze",
+   "chapter": "aether",
+   "icon": "dragon_aether:ice_blaze_spawn_egg",
+   "entity": "dragon_aether:ice_blaze",
+   "kills": [
+    "dragon_aether:ice_blaze"
+   ],
+   "runes": 60,
+   "links": [
+    "aether"
+   ],
+   "tiers": [
+    6,
+    20,
+    50,
+    120
+   ],
+   "mod": "dragon_aether"
+  },
+  {
+   "id": "beast.ice_slime",
+   "chapter": "aether",
+   "icon": "dragon_aether:ice_slime_spawn_egg",
+   "entity": "dragon_aether:ice_slime",
+   "kills": [
+    "dragon_aether:ice_slime"
+   ],
+   "runes": 30,
+   "links": [
+    "aether"
+   ],
+   "tiers": [
+    6,
+    20,
+    50,
+    120
+   ],
+   "mod": "dragon_aether"
+  },
+  {
+   "id": "beast.skyray",
+   "chapter": "aether",
+   "icon": "dragon_aether:skyray_spawn_egg",
+   "entity": "dragon_aether:skyray",
+   "kills": [
+    "dragon_aether:skyray"
+   ],
+   "runes": 60,
+   "links": [
+    "aether"
+   ],
+   "tiers": [
+    6,
+    20,
+    50,
+    120
+   ],
+   "mod": "dragon_aether"
+  },
+  {
+   "id": "beast.hoar_skeleton",
+   "chapter": "aether",
+   "icon": "dragon_aether:hoar_skeleton_spawn_egg",
+   "entity": "dragon_aether:hoar_skeleton",
+   "kills": [
+    "dragon_aether:hoar_skeleton"
+   ],
+   "runes": 70,
+   "links": [
+    "aether"
+   ],
+   "tiers": [
+    6,
+    20,
+    50,
+    120
+   ],
+   "mod": "dragon_aether"
+  },
+  {
+   "id": "beast.snowstrider",
+   "chapter": "aether",
+   "icon": "dragon_aether:dusk_sprout",
+   "entity": "dragon_aether:snowstrider",
+   "kills": [
+    "dragon_aether:snowstrider"
+   ],
+   "runes": 60,
+   "links": [
+    "aether"
+   ],
+   "tiers": [
+    6,
+    20,
+    50,
+    120
+   ],
+   "mod": "dragon_aether"
+  },
+  {
+   "id": "aether.aetherite",
+   "chapter": "aether",
+   "icon": "dragon_aether:aetherite_ingot",
+   "runes": 200,
+   "links": [
+    "aether"
+   ],
+   "mod": "dragon_aether"
+  },
+  {
+   "id": "aether.solstice",
+   "chapter": "aether",
+   "icon": "dragon_aether:solstice_tablet",
+   "entity": "dragon_aether:solstice",
+   "kills": [
+    "dragon_aether:solstice"
+   ],
+   "runes": 1800,
+   "links": [
+    "aether",
+    "beast.hoar_skeleton"
+   ],
+   "tiers": [
+    1,
+    3,
+    6,
+    10
+   ],
+   "mod": "dragon_aether"
+  },
+  {
+   "id": "aether.solstice_end",
+   "chapter": "aether",
+   "icon": "dragon_aether:solstice_star",
+   "runes": 300,
+   "links": [
+    "aether.solstice"
+   ],
+   "mod": "dragon_aether"
+  },
+  {
+   "id": "hamlet",
+   "chapter": "realms",
+   "icon": "minecraft:hay_block",
+   "runes": 50,
+   "links": [
+    "lineages",
+    "errands"
+   ],
+   "mod": "dragon_realms"
+  },
+  {
+   "id": "inn",
+   "chapter": "realms",
+   "icon": "minecraft:red_bed",
+   "runes": 50,
+   "links": [
+    "errands"
+   ],
+   "mod": "dragon_realms"
+  },
+  {
+   "id": "town",
+   "chapter": "realms",
+   "icon": "minecraft:barrel",
+   "runes": 80,
+   "links": [
+    "errands",
+    "law"
+   ],
+   "mod": "dragon_realms"
+  },
+  {
+   "id": "city",
+   "chapter": "realms",
+   "icon": "minecraft:stone_brick_wall",
+   "runes": 120,
+   "links": [
+    "law",
+    "church",
+    "abyss"
+   ],
+   "mod": "dragon_realms"
+  },
+  {
+   "id": "kingdom",
+   "chapter": "realms",
+   "icon": "minecraft:golden_helmet",
+   "runes": 200,
+   "links": [
+    "city",
+    "law",
+    "faiths"
+   ],
+   "mod": "dragon_realms"
+  },
+  {
+   "id": "errands",
+   "chapter": "realms",
+   "icon": "minecraft:paper",
+   "runes": 80,
+   "links": [
+    "town",
+    "seals"
+   ],
+   "mod": "dragon_realms"
+  },
+  {
+   "id": "law",
+   "chapter": "realms",
+   "icon": "minecraft:iron_bars",
+   "open": true,
+   "links": [
+    "city"
+   ],
+   "mod": "dragon_realms"
+  },
+  {
+   "id": "church",
+   "chapter": "realms",
+   "icon": "dragon_realms:templar_helmet",
+   "runes": 80,
+   "links": [
+    "faiths",
+    "abyss",
+    "boss.ares"
+   ],
+   "mod": "dragon_realms"
+  },
+  {
+   "id": "abyss",
+   "chapter": "realms",
+   "icon": "dragon_realms:infernal_helmet",
+   "runes": 80,
+   "links": [
+    "faiths",
+    "church",
+    "boss.ares"
+   ],
+   "mod": "dragon_realms"
+  },
+  {
+   "id": "old_ways",
+   "chapter": "realms",
+   "icon": "minecraft:oak_sapling",
+   "runes": 60,
+   "links": [
+    "faiths",
+    "lineages"
+   ],
+   "mod": "dragon_realms"
+  },
+  {
+   "id": "friends",
+   "chapter": "realms",
+   "icon": "minecraft:poppy",
+   "runes": 60,
+   "links": [
+    "hamlet"
+   ],
+   "mod": "dragon_realms"
+  },
+  {
+   "id": "companions",
+   "chapter": "realms",
+   "icon": "minecraft:goat_horn",
+   "runes": 80,
+   "links": [
+    "friends"
+   ],
+   "mod": "dragon_realms"
+  },
+  {
+   "id": "love",
+   "chapter": "realms",
+   "icon": "dragon_realms:promise_ring",
+   "runes": 120,
+   "links": [
+    "friends",
+    "home"
+   ],
+   "mod": "dragon_realms"
+  },
+  {
+   "id": "home",
+   "chapter": "realms",
+   "icon": "dragon_realms:hearth",
+   "runes": 60,
+   "links": [
+    "town"
+   ],
+   "mod": "dragon_realms"
+  },
+  {
+   "id": "children",
+   "chapter": "realms",
+   "icon": "dragon_realms:cradle",
+   "runes": 120,
+   "links": [
+    "home",
+    "lineages"
+   ],
+   "mod": "dragon_realms"
+  },
+  {
+   "id": "worldmap",
+   "chapter": "realms",
+   "icon": "minecraft:cartography_table",
+   "runes": 60,
+   "links": [
+    "accords",
+    "town"
+   ],
+   "mod": "dragon_realms"
+  },
+  {
+   "id": "accords",
+   "chapter": "realms",
+   "icon": "minecraft:filled_map",
+   "runes": 60,
+   "links": [
+    "town",
+    "errands"
+   ],
+   "mod": "dragon_realms"
+  },
+  {
+   "id": "treaty",
+   "chapter": "realms",
+   "icon": "minecraft:writable_book",
+   "runes": 150,
+   "links": [
+    "accords"
+   ],
+   "mod": "dragon_realms"
+  },
+  {
+   "id": "dreams",
+   "chapter": "realms",
+   "icon": "minecraft:amethyst_shard",
+   "runes": 80,
+   "links": [
+    "friends"
+   ],
+   "mod": "dragon_realms"
+  },
+  {
+   "id": "travellers",
+   "chapter": "realms",
+   "icon": "minecraft:campfire",
+   "runes": 80,
+   "links": [
+    "friends",
+    "companions"
+   ],
+   "mod": "dragon_realms"
+  },
+  {
+   "id": "outing",
+   "chapter": "realms",
+   "icon": "minecraft:map",
+   "runes": 100,
+   "links": [
+    "travellers",
+    "companions"
+   ],
+   "mod": "dragon_realms"
+  },
+  {
+   "id": "masters",
+   "chapter": "realms",
+   "icon": "minecraft:anvil",
+   "runes": 60,
+   "links": [
+    "friends",
+    "companions"
+   ],
+   "mod": "dragon_realms"
+  },
+  {
+   "id": "skills",
+   "chapter": "arts",
+   "icon": "minecraft:experience_bottle",
+   "open": true,
+   "links": [
+    "runes",
+    "gestas"
+   ],
+   "mod": "dragon_skills"
+  },
+  {
+   "id": "magic",
+   "chapter": "arts",
+   "icon": "dragon_grimoires:arcane_grimoire",
+   "open": true,
+   "links": [
+    "wheel",
+    "sorcery"
+   ],
+   "mod": "dragon_grimoires"
+  },
+  {
+   "id": "sorcery",
+   "chapter": "arts",
+   "icon": "dragon_grimoires:sorcery_table",
+   "open": true,
+   "links": [
+    "magic",
+    "seals"
+   ],
+   "mod": "dragon_grimoires"
+  },
+  {
+   "id": "relics",
+   "chapter": "arts",
+   "icon": "dragon_relics:dragon_heart",
+   "open": true,
+   "links": [
+    "wheel",
+    "seals"
+   ],
+   "mod": "dragon_relics"
+  },
+  {
+   "id": "temper",
+   "chapter": "arts",
+   "icon": "minecraft:anvil",
+   "open": true,
+   "links": [
+    "relics",
+    "weapons"
+   ]
+  },
+  {
+   "id": "styles",
+   "chapter": "arts",
+   "icon": "dragon_arsenal:shade_helmet",
+   "open": true,
+   "links": [
+    "temper",
+    "magic"
+   ],
+   "mod": "dragon_arsenal"
+  },
+  {
+   "id": "treasure",
+   "chapter": "arts",
+   "icon": "dragon_dungeons:treasure_map_1",
+   "open": true,
+   "links": [
+    "temper"
+   ],
+   "mod": "dragon_dungeons"
+  },
+  {
+   "id": "red_moon",
+   "chapter": "arts",
+   "icon": "minecraft:redstone",
+   "open": true,
+   "links": [
+    "runes"
+   ]
+  },
+  {
+   "id": "weapons",
+   "chapter": "arts",
+   "icon": "spartan_weaponry_unofficial:diamond_greatsword",
+   "open": true,
+   "links": [
+    "forge",
+    "wheel"
+   ],
+   "mod": "spartan_weaponry_unofficial"
+  },
+  {
+   "id": "packs",
+   "chapter": "arts",
+   "icon": "dragon_packs:satchel",
+   "open": true,
+   "links": [
+    "seals"
+   ],
+   "mod": "dragon_packs"
+  },
+  {
+   "id": "stealth",
+   "chapter": "arts",
+   "icon": "minecraft:ink_sac",
+   "open": true,
+   "links": [
+    "law",
+    "skills"
+   ]
+  },
+  {
+   "id": "tomb",
+   "chapter": "arts",
+   "icon": "minecraft:soul_lantern",
+   "open": true,
+   "links": [
+    "runes",
+    "boss.hades"
+   ]
+  },
+  {
+   "id": "trades",
+   "chapter": "arts",
+   "icon": "dragon_heroes:golden_rune_3",
+   "links": [
+    "skills",
+    "talents"
+   ]
+  },
+  {
+   "id": "talents",
+   "chapter": "arts",
+   "icon": "minecraft:nether_star",
+   "open": true,
+   "links": [
+    "runes",
+    "trades"
+   ]
+  },
+  {
+   "id": "mastery",
+   "chapter": "arts",
+   "icon": "minecraft:golden_sword",
+   "open": true,
+   "links": [
+    "weapons",
+    "talents"
+   ]
+  },
+  {
+   "id": "bestiary",
+   "chapter": "arts",
+   "icon": "minecraft:book",
+   "open": true,
+   "links": [
+    "foe.zombie",
+    "dragon.fire"
+   ]
+  },
+  {
+   "id": "three",
+   "chapter": "arts",
+   "icon": "minecraft:dragon_egg",
+   "open": true,
+   "links": [
+    "giants",
+    "bestiary"
+   ]
+  },
+  {
+   "id": "giants",
+   "chapter": "arts",
+   "icon": "minecraft:dragon_head",
+   "open": true,
+   "links": [
+    "bestiary",
+    "talents"
+   ]
+  },
+  {
+   "id": "levels",
+   "chapter": "arts",
+   "icon": "minecraft:zombie_head",
+   "open": true,
+   "links": [
+    "giants",
+    "bestiary"
+   ]
+  },
+  {
+   "id": "tricks",
+   "chapter": "arts",
+   "icon": "minecraft:spider_eye",
+   "open": true,
+   "links": [
+    "levels",
+    "foe.zombie",
+    "foe.skeleton"
+   ],
+   "mod": "dragon_beasts"
+  },
+  {
+   "id": "nemesis",
+   "chapter": "arts",
+   "icon": "dragon_heroes:nemesis_trophy",
+   "runes": 50,
+   "links": [
+    "tomb",
+    "gestas"
+   ]
+  },
+  {
+   "id": "gestas",
+   "chapter": "arts",
+   "icon": "minecraft:writable_book",
+   "runes": 40,
+   "links": [
+    "errands",
+    "runes"
+   ]
+  },
+  {
+   "id": "rest",
+   "chapter": "arts",
+   "icon": "minecraft:red_bed",
+   "open": true,
+   "links": [
+    "town",
+    "skills"
+   ]
+  }
+ ]
+}

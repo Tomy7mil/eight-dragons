@@ -1,0 +1,20 @@
+{
+ "parent": "dragon_aether:solstice",
+ "display": {
+  "icon": {
+   "id": "dragon_aether:daystar"
+  },
+  "title": {
+   "translate": "advancement.dragon_aether.daystar"
+  },
+  "description": {
+   "translate": "advancement.dragon_aether.daystar.desc"
+  },
+  "frame": "goal"
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

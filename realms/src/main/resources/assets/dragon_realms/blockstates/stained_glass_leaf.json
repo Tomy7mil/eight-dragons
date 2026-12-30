@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "dragon_realms:block/stained_glass_leaf"
+    },
+    "facing=east": {
+      "model": "dragon_realms:block/stained_glass_leaf",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "dragon_realms:block/stained_glass_leaf",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "dragon_realms:block/stained_glass_leaf",
+      "y": 270
+    }
+  }
+}

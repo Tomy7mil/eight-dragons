@@ -1,0 +1,28 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "arrows",
+        "netherite_ammo"
+      ]
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "#c:ingots/netherite",
+    "spartan_weaponry_unofficial:diamond_arrow",
+    "spartan_weaponry_unofficial:diamond_arrow",
+    "spartan_weaponry_unofficial:diamond_arrow",
+    "spartan_weaponry_unofficial:diamond_arrow",
+    "spartan_weaponry_unofficial:diamond_arrow",
+    "spartan_weaponry_unofficial:diamond_arrow",
+    "spartan_weaponry_unofficial:diamond_arrow",
+    "spartan_weaponry_unofficial:diamond_arrow"
+  ],
+  "result": {
+    "count": 8,
+    "id": "spartan_weaponry_unofficial:netherite_arrow"
+  }
+}

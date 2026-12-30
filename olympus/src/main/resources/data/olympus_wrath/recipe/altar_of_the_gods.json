@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BOB",
+    "PPP",
+    "PPP"
+  ],
+  "key": {
+    "B": "olympus_wrath:celestial_bronze_ingot",
+    "O": "olympus_wrath:obol",
+    "P": "olympus_wrath:polished_marble"
+  },
+  "result": {
+    "id": "olympus_wrath:altar_of_the_gods"
+  }
+}

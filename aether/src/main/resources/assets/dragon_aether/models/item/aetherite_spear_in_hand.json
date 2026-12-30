@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:item/spear_in_hand",
+ "textures": {
+  "layer0": "dragon_aether:item/aetherite_spear_in_hand"
+ }
+}

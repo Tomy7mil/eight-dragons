@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "  T",
+    " S ",
+    "G  "
+  ],
+  "key": {
+    "T": "dragon_grimoires:arcane_gem",
+    "S": "dragon_grimoires:apprentice_wand",
+    "G": "minecraft:echo_shard"
+  },
+  "result": {
+    "id": "dragon_grimoires:arcane_wand"
+  }
+}

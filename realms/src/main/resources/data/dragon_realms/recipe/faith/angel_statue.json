@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "FQF",
+    "QQQ",
+    " Q "
+  ],
+  "key": {
+    "Q": "minecraft:quartz_block",
+    "F": "minecraft:feather"
+  },
+  "result": {
+    "id": "dragon_realms:angel_statue",
+    "count": 1
+  }
+}

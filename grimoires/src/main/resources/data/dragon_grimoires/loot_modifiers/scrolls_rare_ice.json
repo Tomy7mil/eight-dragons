@@ -1,0 +1,12 @@
+{
+  "type": "dragon_grimoires:add_scrolls",
+  "tier": 1,
+  "school": "ice",
+  "tables": {
+    "iceandfire:entities/troll_frost": 0.12,
+    "minecraft:chests/ancient_city_ice_box": 0.5,
+    "minecraft:chests/igloo_chest": 0.3,
+    "iceandfire:chest/ice_dragon_roost": 0.6,
+    "iceandfire:chest/ice_dragon_male_cave": 0.8
+  }
+}

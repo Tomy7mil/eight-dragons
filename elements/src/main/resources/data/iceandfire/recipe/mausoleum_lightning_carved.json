@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "iceandfire:mausoleum_lightning_bricks",
+  "result": {
+    "id": "iceandfire:mausoleum_lightning_carved"
+  }
+}

@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=south": {
+   "model": "dragon_realms:block/notice_board"
+  },
+  "facing=west": {
+   "model": "dragon_realms:block/notice_board",
+   "y": 90
+  },
+  "facing=north": {
+   "model": "dragon_realms:block/notice_board",
+   "y": 180
+  },
+  "facing=east": {
+   "model": "dragon_realms:block/notice_board",
+   "y": 270
+  }
+ }
+}

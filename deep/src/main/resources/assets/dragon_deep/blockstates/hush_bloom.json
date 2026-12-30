@@ -1,0 +1,10 @@
+{
+ "variants": {
+  "open=true": {
+   "model": "dragon_deep:block/hush_bloom_open"
+  },
+  "open=false": {
+   "model": "dragon_deep:block/hush_bloom_shut"
+  }
+ }
+}

@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/door_bottom_left",
+ "textures": {
+  "bottom": "dragon_aether:block/dusk_door_bottom",
+  "top": "dragon_aether:block/dusk_door_top"
+ }
+}

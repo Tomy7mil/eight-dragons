@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "spartan_weaponry_unofficial:pike",
+  "ingredients": [
+    "spartanfire:dragon_bone_pike",
+    "iceandfire:lightning_dragon_blood"
+  ],
+  "result": {
+    "count": 1,
+    "id": "spartanfire:lightning_dragon_bone_pike"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "pike"
+      ]
+    }
+  ]
+}

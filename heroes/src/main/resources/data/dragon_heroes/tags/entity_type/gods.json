@@ -1,0 +1,35 @@
+{
+  "values": [
+    "minecraft:ender_dragon",
+    "minecraft:wither",
+    "minecraft:warden",
+    {
+      "id": "olympus_wrath:ares",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:poseidon",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:hades",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:zeus",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:loki",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:thor",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:odin",
+      "required": false
+    }
+  ]
+}

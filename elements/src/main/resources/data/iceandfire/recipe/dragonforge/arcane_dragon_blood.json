@@ -1,0 +1,10 @@
+{
+  "type": "iceandfire:dragonforge",
+  "dragonType": "arcane",
+  "cookTime": 750,
+  "input": "#iceandfire:scales/dragon/arcane",
+  "blood": "minecraft:glass_bottle",
+  "result": {
+    "id": "iceandfire:arcane_dragon_blood"
+  }
+}

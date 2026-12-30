@@ -1,0 +1,184 @@
+{
+  "variants": {
+    "facing=north,god=0": {
+      "model": "dragon_realms:block/shrine_circle_human"
+    },
+    "facing=north,god=1": {
+      "model": "dragon_realms:block/shrine_circle_elf"
+    },
+    "facing=north,god=2": {
+      "model": "dragon_realms:block/shrine_circle_dwarf"
+    },
+    "facing=north,god=3": {
+      "model": "dragon_realms:block/shrine_circle_orc"
+    },
+    "facing=north,god=4": {
+      "model": "dragon_realms:block/shrine_circle_dragonborn"
+    },
+    "facing=north,god=5": {
+      "model": "dragon_realms:block/shrine_circle_feline"
+    },
+    "facing=north,god=6": {
+      "model": "dragon_realms:block/shrine_circle_lycan"
+    },
+    "facing=north,god=7": {
+      "model": "dragon_realms:block/shrine_circle_tiefling"
+    },
+    "facing=north,god=8": {
+      "model": "dragon_realms:block/shrine_circle_triton"
+    },
+    "facing=north,god=9": {
+      "model": "dragon_realms:block/shrine_circle_fae"
+    },
+    "facing=north,god=10": {
+      "model": "dragon_realms:block/shrine_circle_revenant"
+    },
+    "facing=north,god=11": {
+      "model": "dragon_realms:block/shrine_circle_stonekin"
+    },
+    "facing=east,god=0": {
+      "model": "dragon_realms:block/shrine_circle_human",
+      "y": 90
+    },
+    "facing=east,god=1": {
+      "model": "dragon_realms:block/shrine_circle_elf",
+      "y": 90
+    },
+    "facing=east,god=2": {
+      "model": "dragon_realms:block/shrine_circle_dwarf",
+      "y": 90
+    },
+    "facing=east,god=3": {
+      "model": "dragon_realms:block/shrine_circle_orc",
+      "y": 90
+    },
+    "facing=east,god=4": {
+      "model": "dragon_realms:block/shrine_circle_dragonborn",
+      "y": 90
+    },
+    "facing=east,god=5": {
+      "model": "dragon_realms:block/shrine_circle_feline",
+      "y": 90
+    },
+    "facing=east,god=6": {
+      "model": "dragon_realms:block/shrine_circle_lycan",
+      "y": 90
+    },
+    "facing=east,god=7": {
+      "model": "dragon_realms:block/shrine_circle_tiefling",
+      "y": 90
+    },
+    "facing=east,god=8": {
+      "model": "dragon_realms:block/shrine_circle_triton",
+      "y": 90
+    },
+    "facing=east,god=9": {
+      "model": "dragon_realms:block/shrine_circle_fae",
+      "y": 90
+    },
+    "facing=east,god=10": {
+      "model": "dragon_realms:block/shrine_circle_revenant",
+      "y": 90
+    },
+    "facing=east,god=11": {
+      "model": "dragon_realms:block/shrine_circle_stonekin",
+      "y": 90
+    },
+    "facing=south,god=0": {
+      "model": "dragon_realms:block/shrine_circle_human",
+      "y": 180
+    },
+    "facing=south,god=1": {
+      "model": "dragon_realms:block/shrine_circle_elf",
+      "y": 180
+    },
+    "facing=south,god=2": {
+      "model": "dragon_realms:block/shrine_circle_dwarf",
+      "y": 180
+    },
+    "facing=south,god=3": {
+      "model": "dragon_realms:block/shrine_circle_orc",
+      "y": 180
+    },
+    "facing=south,god=4": {
+      "model": "dragon_realms:block/shrine_circle_dragonborn",
+      "y": 180
+    },
+    "facing=south,god=5": {
+      "model": "dragon_realms:block/shrine_circle_feline",
+      "y": 180
+    },
+    "facing=south,god=6": {
+      "model": "dragon_realms:block/shrine_circle_lycan",
+      "y": 180
+    },
+    "facing=south,god=7": {
+      "model": "dragon_realms:block/shrine_circle_tiefling",
+      "y": 180
+    },
+    "facing=south,god=8": {
+      "model": "dragon_realms:block/shrine_circle_triton",
+      "y": 180
+    },
+    "facing=south,god=9": {
+      "model": "dragon_realms:block/shrine_circle_fae",
+      "y": 180
+    },
+    "facing=south,god=10": {
+      "model": "dragon_realms:block/shrine_circle_revenant",
+      "y": 180
+    },
+    "facing=south,god=11": {
+      "model": "dragon_realms:block/shrine_circle_stonekin",
+      "y": 180
+    },
+    "facing=west,god=0": {
+      "model": "dragon_realms:block/shrine_circle_human",
+      "y": 270
+    },
+    "facing=west,god=1": {
+      "model": "dragon_realms:block/shrine_circle_elf",
+      "y": 270
+    },
+    "facing=west,god=2": {
+      "model": "dragon_realms:block/shrine_circle_dwarf",
+      "y": 270
+    },
+    "facing=west,god=3": {
+      "model": "dragon_realms:block/shrine_circle_orc",
+      "y": 270
+    },
+    "facing=west,god=4": {
+      "model": "dragon_realms:block/shrine_circle_dragonborn",
+      "y": 270
+    },
+    "facing=west,god=5": {
+      "model": "dragon_realms:block/shrine_circle_feline",
+      "y": 270
+    },
+    "facing=west,god=6": {
+      "model": "dragon_realms:block/shrine_circle_lycan",
+      "y": 270
+    },
+    "facing=west,god=7": {
+      "model": "dragon_realms:block/shrine_circle_tiefling",
+      "y": 270
+    },
+    "facing=west,god=8": {
+      "model": "dragon_realms:block/shrine_circle_triton",
+      "y": 270
+    },
+    "facing=west,god=9": {
+      "model": "dragon_realms:block/shrine_circle_fae",
+      "y": 270
+    },
+    "facing=west,god=10": {
+      "model": "dragon_realms:block/shrine_circle_revenant",
+      "y": 270
+    },
+    "facing=west,god=11": {
+      "model": "dragon_realms:block/shrine_circle_stonekin",
+      "y": 270
+    }
+  }
+}

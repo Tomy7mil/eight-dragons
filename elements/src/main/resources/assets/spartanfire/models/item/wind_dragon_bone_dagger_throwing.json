@@ -1,0 +1,7 @@
+{
+  "parent": "spartan_weaponry_unofficial:item/base/dagger_throwing",
+  "textures": {
+    "coating": "spartan_weaponry_unofficial:item/coating/dagger",
+    "layer0": "spartanfire:item/wind_dragon_bone_dagger"
+  }
+}

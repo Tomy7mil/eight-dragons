@@ -1,0 +1,353 @@
+{
+  "values": [
+    "dragon_realms:recommendation_letter",
+    "dragon_realms:promise_ring",
+    "dragon_realms:wedding_ring",
+    "dragon_realms:drawing",
+    "dragon_realms:keepsake",
+    "dragon_realms:letter",
+    "dragon_realms:treaty",
+    "dragon_realms:crusader_seal",
+    "dragon_realms:infernal_seal",
+    "dragon_realms:cursed_doll",
+    "dragon_realms:hearth",
+    "dragon_realms:cradle",
+    {
+      "id": "olympus_wrath:minotaur_trophy",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:nemean_lion_trophy",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:chimera_trophy",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:medusa_trophy",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:arachne_trophy",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:talos_trophy",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:cerberus_trophy",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:hydra_trophy",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:scylla_trophy",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:achilles_trophy",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:ares_trophy",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:poseidon_trophy",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:hades_trophy",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:zeus_trophy",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:kronos_trophy",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:typhon_trophy",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:garm_trophy",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:loki_trophy",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:thor_trophy",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:odin_trophy",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:song_of_minotaur",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:song_of_nemean_lion",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:song_of_chimera",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:song_of_medusa",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:song_of_arachne",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:song_of_talos",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:song_of_cerberus",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:song_of_hydra",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:song_of_scylla",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:song_of_achilles",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:song_of_ares",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:song_of_poseidon",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:song_of_hades",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:song_of_zeus",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:song_of_kronos",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:song_of_typhon",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:song_of_garm",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:song_of_loki",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:song_of_thor",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:song_of_odin",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:asterion_labrys",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:chimera_breath",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:medusa_head",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:arachne_spindle",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:hephaestus_hammer",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:cerberus_collar",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:heracles_bow",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:achilles_spear",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:ares_sword",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:poseidon_trident",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:hades_bident",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:zeus_bolt",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:kronos_harpe",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:artemis_bow",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:aegis",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:mirror_shield",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:nemean_pelt",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:golden_fleece",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:hades_helm",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:hermes_sandals",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:typhon_heart",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:mjolnir",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:gungnir",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:gleipnir",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:draupnir",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:loki_shoes",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:ariadne_thread",
+      "required": false
+    },
+    {
+      "id": "dragon_heroes:nemesis_trophy",
+      "required": false
+    },
+    {
+      "id": "dragon_heroes:fate_mirror",
+      "required": false
+    },
+    {
+      "id": "dragon_deep:warden_heart",
+      "required": false
+    },
+    {
+      "id": "dragon_deep:return_chime",
+      "required": false
+    },
+    {
+      "id": "dragon_deep:tuning_fork",
+      "required": false
+    },
+    {
+      "id": "dragon_aether:solstice_star",
+      "required": false
+    },
+    {
+      "id": "dragon_aether:solstice_tablet",
+      "required": false
+    },
+    {
+      "id": "dragon_aether:disc_aether",
+      "required": false
+    },
+    {
+      "id": "dragon_deep:disc_echo",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragon_debug_stick",
+      "required": false
+    },
+    {
+      "id": "iceandfire:creative_dragon_meal",
+      "required": false
+    },
+    {
+      "id": "iceandfire:stone_statue",
+      "required": false
+    },
+    {
+      "id": "iceandfire:gorgon_head",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dread_queen_staff",
+      "required": false
+    },
+    {
+      "id": "iceandfire:tide_trident_inventory",
+      "required": false
+    },
+    {
+      "id": "iceandfire:weezer_blue_album",
+      "required": false
+    },
+    "dragon_realms:open_book",
+    "minecraft:debug_stick",
+    "minecraft:knowledge_book",
+    "minecraft:filled_map",
+    "minecraft:written_book"
+  ]
+}

@@ -1,0 +1,36 @@
+<image><drawings_hatchlings.png 46 60 206 0 102 54 1>
+<link><12.2 135.9 168 22 dragoneggs>
+<text><207.9 163 0.945 6A3FB0 0 §lTodo lo que vale>
+<image><drawings_signs.png 209 176 15 0 18 17 1>
+Cuando juntó sus seis minutos
+cayó un rayo sobre él. No hace
+daño a nadie, y deja una cría.
+
+
+
+
+
+
+
+
+
+Lo que come y cómo crece está
+en «Huevos y crías».
+
+
+
+
+
+
+§lDónde:§r a cielo abierto y donde
+llueva. En el desierto no llueve
+nunca, y la nieve no cuenta.
+
+§lCuánto:§r seis minutos de lluvia,
+seguidos o no, con alguien cerca.
+
+§lSe para:§r cuando escampa, y
+sigue con la próxima lluvia.
+
+§lNo le sirve:§r nada que lo tape, ni
+siquiera un cristal.

@@ -1,0 +1,24 @@
+<item><iceandfire:dragonforge_plant_brick 0 11 21 0.625>
+<text><39.2 32 0.945 3A741C 0 §lPlanta>
+<text><14.2 50 0.945 303030 0 Un túmulo con un árbol encima y>
+<text><14.2 59.45 0.945 303030 0 una bodega entre las raíces, en>
+<text><14.2 68.9 0.945 303030 0 junglas y bosques. Espinillos,>
+<text><14.2 78.35 0.945 303030 0 sátiros e hijas de Aracne.>
+<item><iceandfire:dragonforge_earth_brick 0 11 94 0.625>
+<text><39.2 124 0.945 8A5A22 0 §lTierra>
+<text><14.2 142 0.945 303030 0 Un foso, y dentro un edificio con>
+<text><14.2 151.45 0.945 303030 0 el tejado a ras de suelo, en>
+<text><14.2 160.9 0.945 303030 0 tierras baldías, cumbres y taigas.>
+<text><14.2 170.35 0.945 303030 0 Momias y escorpiones.>
+<item><iceandfire:dragonforge_wind_brick 0 166 14 0.625>
+<text><232.9 24 0.945 3F7583 0 §lViento>
+<text><207.9 42 0.945 303030 0 Una sala blanca sobre arcos: se>
+<text><207.9 51.45 0.945 303030 0 sube por dentro de una torre. En>
+<text><207.9 60.9 0.945 303030 0 prados y colinas. Arpías, hoplitas>
+<text><207.9 70.35 0.945 303030 0 y einherjar.>
+<item><iceandfire:dragonforge_arcane_brick 0 166 88 0.625>
+<text><232.9 116 0.945 7A2FB0 0 §lArcano>
+<text><207.9 134 0.945 303030 0 Una esfera negra con dos anillos>
+<text><207.9 143.45 0.945 303030 0 que nadie sujeta, en las islas>
+<text><207.9 152.9 0.945 303030 0 exteriores del End. Sombras y>
+<text><207.9 162.35 0.945 303030 0 acechadores del vacío.>

@@ -1,0 +1,45 @@
+{
+  "parent": "iceandfire:iceandfire/root",
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "olympus_wrath:obol",
+              "olympus_wrath:tablet_fragment",
+              "olympus_wrath:theogony",
+              "olympus_wrath:bronze_shard",
+              "olympus_wrath:satyr_horn",
+              "olympus_wrath:harpy_feather",
+              "olympus_wrath:shade_essence",
+              "olympus_wrath:empusa_ember",
+              "olympus_wrath:arachne_silk",
+              "olympus_wrath:automaton_core"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "olympus_wrath:theogony"
+    },
+    "title": {
+      "translate": "advancement.olympus_wrath.root"
+    },
+    "description": {
+      "translate": "advancement.olympus_wrath.root.desc"
+    },
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "requirements": [
+    [
+      "has"
+    ]
+  ]
+}

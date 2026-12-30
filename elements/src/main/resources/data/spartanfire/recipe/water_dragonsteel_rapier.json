@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "spartan_weaponry_unofficial:rapier",
+  "key": {
+    "#": "#c:ingots/water_dragonsteel",
+    "|": "#spartanfire:bone_handles"
+  },
+  "pattern": [
+    "  #",
+    "## ",
+    "|# "
+  ],
+  "result": {
+    "count": 1,
+    "id": "spartanfire:water_dragonsteel_rapier"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "rapier"
+      ]
+    }
+  ]
+}

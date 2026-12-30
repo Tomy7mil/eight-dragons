@@ -1,0 +1,9 @@
+{
+ "type": "minecraft:smelting",
+ "cookingtime": 200,
+ "experience": 2.0,
+ "ingredient": "dragon_aether:celestial_debris",
+ "result": {
+  "id": "dragon_aether:aetherite_scrap"
+ }
+}

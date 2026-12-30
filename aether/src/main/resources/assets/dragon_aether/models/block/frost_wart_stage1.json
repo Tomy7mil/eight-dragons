@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:block/crop",
+ "textures": {
+  "crop": "dragon_aether:block/frost_wart_stage1"
+ }
+}

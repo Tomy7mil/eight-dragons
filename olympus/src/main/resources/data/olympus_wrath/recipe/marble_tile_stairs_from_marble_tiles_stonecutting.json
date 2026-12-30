@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "olympus_wrath:marble_tiles",
+  "result": {
+    "id": "olympus_wrath:marble_tile_stairs",
+    "count": 1
+  }
+}

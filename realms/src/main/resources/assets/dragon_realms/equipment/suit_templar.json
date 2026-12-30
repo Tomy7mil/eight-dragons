@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "dragon_realms:suit_templar"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "dragon_realms:suit_templar"
+      }
+    ]
+  }
+}

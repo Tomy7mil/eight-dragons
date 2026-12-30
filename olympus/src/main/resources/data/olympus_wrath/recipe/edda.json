@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:book",
+    "olympus_wrath:tablet_fragment",
+    "minecraft:feather"
+  ],
+  "result": {
+    "id": "olympus_wrath:edda"
+  }
+}

@@ -1,0 +1,74 @@
+<item><iceandfire:fire_dragon_blood 0 14 62 0.5>
+<text><34.2 67 0.945 A0301C 0 §lFire>
+<image><drawings_signs.png 86 66 51 0 14 9 1>
+<item><iceandfire:ice_dragon_blood 0 106 62 0.5>
+<item><iceandfire:plant_dragon_blood 0 142 62 0.5>
+<item><iceandfire:ice_dragon_blood 0 14 82 0.5>
+<text><34.2 87 0.945 2A7396 0 §lIce>
+<image><drawings_signs.png 86 86 51 0 14 9 1>
+<item><iceandfire:water_dragon_blood 0 106 82 0.5>
+<item><iceandfire:plant_dragon_blood 0 142 82 0.5>
+<item><iceandfire:lightning_dragon_blood 0 14 102 0.5>
+<text><34.2 107 0.945 6A3FB0 0 §lLightning>
+<image><drawings_signs.png 86 106 51 0 14 9 1>
+<item><iceandfire:water_dragon_blood 0 106 102 0.5>
+<item><iceandfire:wind_dragon_blood 0 142 102 0.5>
+<item><iceandfire:water_dragon_blood 0 14 122 0.5>
+<text><34.2 127 0.945 1F55A8 0 §lWater>
+<image><drawings_signs.png 86 126 51 0 14 9 1>
+<item><iceandfire:fire_dragon_blood 0 106 122 0.5>
+<item><iceandfire:earth_dragon_blood 0 142 122 0.5>
+<item><iceandfire:plant_dragon_blood 0 14 142 0.5>
+<text><34.2 147 0.945 3A741C 0 §lPlant>
+<image><drawings_signs.png 86 146 51 0 14 9 1>
+<item><iceandfire:earth_dragon_blood 0 106 142 0.5>
+<item><iceandfire:lightning_dragon_blood 0 142 142 0.5>
+<item><iceandfire:earth_dragon_blood 0 14 162 0.5>
+<text><34.2 167 0.945 8A5A22 0 §lEarth>
+<image><drawings_signs.png 86 166 51 0 14 9 1>
+<item><iceandfire:lightning_dragon_blood 0 106 162 0.5>
+<item><iceandfire:wind_dragon_blood 0 142 162 0.5>
+<item><iceandfire:wind_dragon_blood 0 14 182 0.5>
+<text><34.2 187 0.945 3F7583 0 §lWind>
+<image><drawings_signs.png 86 186 51 0 14 9 1>
+<item><iceandfire:fire_dragon_blood 0 106 182 0.5>
+<item><iceandfire:ice_dragon_blood 0 142 182 0.5>
+Every element beats two others,
+and two others beat it. So it is for
+dragons, weapons, spells and
+creatures.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+§lThe winner§r does half as much
+damage again, and sparks fly. §lThe
+§lloser§r does a third less, and
+there is smoke.
+
+§lWeapons with the blood§r of an
+element do 8 more damage to
+dragons of the two that it beats.
+
+§lThe arcane§r stands in the middle:
+it neither beats nor is beaten. Its
+weapons do 3 more damage to any
+dragon.
+
+§lSome advice.§r Look at the land
+where a dragon lives: that tells
+you its element, and which blood to
+bring. Lairs are always more than
+250 blocks apart.

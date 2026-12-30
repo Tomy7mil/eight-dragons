@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "CCC",
+    "SSS",
+    " S "
+  ],
+  "key": {
+    "C": "minecraft:candle",
+    "S": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "dragon_realms:black_candelabra",
+    "count": 1
+  }
+}

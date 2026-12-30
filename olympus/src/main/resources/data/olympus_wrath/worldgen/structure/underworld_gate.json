@@ -1,0 +1,7 @@
+{
+  "type": "olympus_wrath:lair",
+  "lair": "underworld_gate",
+  "biomes": "#olympus_wrath:has_structure/underworld_gate",
+  "spawn_overrides": {},
+  "step": "top_layer_modification"
+}

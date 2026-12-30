@@ -1,0 +1,12 @@
+{
+  "values": [
+    "#c:foods/cooked_meat",
+    "#c:foods/cooked_fish",
+    "#c:foods/bread",
+    "#c:foods/soup",
+    "#c:foods/pie",
+    "#c:foods/cookie",
+    "minecraft:baked_potato",
+    "minecraft:dried_kelp"
+  ]
+}

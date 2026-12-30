@@ -1,0 +1,33 @@
+{
+ "type": "minecraft:block",
+ "pools": [
+  {
+   "rolls": 1,
+   "condition": {
+    "type": "minecraft:all_of",
+    "terms": [
+     {
+      "type": "minecraft:inverted",
+      "term": "minecraft:tool/can_silk_touch"
+     },
+     {
+      "type": "minecraft:table_bonus",
+      "enchantment": "minecraft:fortune",
+      "chances": [
+       0.1,
+       0.14285715,
+       0.25,
+       1.0
+      ]
+     }
+    ]
+   },
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "dragon_aether:ice_flint"
+    }
+   ]
+  }
+ ]
+}

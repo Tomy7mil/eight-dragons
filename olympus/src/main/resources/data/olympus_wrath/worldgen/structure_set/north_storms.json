@@ -1,0 +1,14 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 70484621,
+    "spacing": 27,
+    "separation": 11
+  },
+  "structures": [
+    {
+      "structure": "olympus_wrath:bilskirnir",
+      "weight": 1
+    }
+  ]
+}

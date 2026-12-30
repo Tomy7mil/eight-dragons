@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "#iceandfire:soaked_blocks",
+    "#iceandfire:soaked_blocks",
+    "#iceandfire:soaked_blocks",
+    "#iceandfire:soaked_blocks",
+    "#iceandfire:soaked_blocks",
+    "#iceandfire:soaked_blocks",
+    "#iceandfire:soaked_blocks",
+    "#iceandfire:soaked_blocks",
+    "#iceandfire:soaked_blocks"
+  ],
+  "result": {
+    "id": "minecraft:gravel"
+  }
+}

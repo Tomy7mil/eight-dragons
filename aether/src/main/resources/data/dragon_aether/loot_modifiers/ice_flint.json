@@ -1,0 +1,25 @@
+{
+ "type": "neoforge:add_table",
+ "condition": {
+  "type": "minecraft:any_of",
+  "terms": [
+   {
+    "type": "neoforge:loot_table_id",
+    "loot_table_id": "minecraft:blocks/ice"
+   },
+   {
+    "type": "neoforge:loot_table_id",
+    "loot_table_id": "minecraft:blocks/packed_ice"
+   },
+   {
+    "type": "neoforge:loot_table_id",
+    "loot_table_id": "minecraft:blocks/blue_ice"
+   },
+   {
+    "type": "neoforge:loot_table_id",
+    "loot_table_id": "minecraft:blocks/snow_block"
+   }
+  ]
+ },
+ "table": "dragon_aether:gameplay/ice_flint"
+}

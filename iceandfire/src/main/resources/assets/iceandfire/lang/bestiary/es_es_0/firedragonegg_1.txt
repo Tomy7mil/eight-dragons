@@ -1,0 +1,40 @@
+<image><drawings_hatchlings.png 46 60 0 0 102 56 1>
+<link><12.2 135.9 168 22 dragoneggs>
+<text><207.9 163 0.945 A0301C 0 §lTodo lo que vale>
+<item><minecraft:netherrack 0 166 139 0.625>
+<image><drawings_signs.png 233 176 0 0 14 16 1>
+<item><minecraft:lava_bucket 0 205 139 0.625>
+A los seis minutos se abrió, y del
+fuego salió una cría que ya me
+conocía.
+
+
+
+
+
+
+
+
+
+Lo que come y cómo crece está
+en «Huevos y crías».
+
+
+
+
+
+
+§lDónde:§r dentro del fuego. Sobre
+netherrack no se apaga nunca;
+sobre madera, enseguida. La lava
+también vale.
+
+§lCuánto:§r seis minutos con alguien
+cerca.
+
+§lSe para:§r si el fuego se apaga. Al
+encenderlo, sigue.
+
+§lNo le sirven:§r la hoguera, el
+fuego de almas ni el bloque de
+magma.

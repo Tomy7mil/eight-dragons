@@ -1,0 +1,34 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 918273646,
+    "spacing": 40,
+    "separation": 18
+  },
+  "structures": [
+    {
+      "structure": "dragon_realms:inn_human",
+      "weight": 1
+    },
+    {
+      "structure": "dragon_realms:inn_elf",
+      "weight": 1
+    },
+    {
+      "structure": "dragon_realms:inn_dwarf",
+      "weight": 1
+    },
+    {
+      "structure": "dragon_realms:inn_feline",
+      "weight": 1
+    },
+    {
+      "structure": "dragon_realms:inn_orc",
+      "weight": 1
+    },
+    {
+      "structure": "dragon_realms:inn_tiefling",
+      "weight": 1
+    }
+  ]
+}

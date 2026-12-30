@@ -1,0 +1,9 @@
+{
+  "values": [
+    "minecraft:poison",
+    {
+      "id": "dragon_elements:rooted",
+      "required": false
+    }
+  ]
+}

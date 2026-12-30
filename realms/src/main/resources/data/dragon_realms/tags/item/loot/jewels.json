@@ -1,0 +1,40 @@
+{
+  "values": [
+    {
+      "id": "dragon_relics:mana_ring",
+      "required": false
+    },
+    {
+      "id": "dragon_relics:greed_ring",
+      "required": false
+    },
+    {
+      "id": "dragon_relics:hawk_ring",
+      "required": false
+    },
+    {
+      "id": "dragon_relics:magnet_ring",
+      "required": false
+    },
+    {
+      "id": "dragon_relics:arcane_circlet",
+      "required": false
+    },
+    {
+      "id": "dragon_relics:treasure_necklace",
+      "required": false
+    },
+    {
+      "id": "dragon_relics:lucky_die",
+      "required": false
+    },
+    {
+      "id": "dragon_relics:rune_bracelet",
+      "required": false
+    },
+    {
+      "id": "dragon_relics:duelist_gloves",
+      "required": false
+    }
+  ]
+}

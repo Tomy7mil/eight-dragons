@@ -1,0 +1,7 @@
+{
+  "type": "dragon_elements:mausoleum",
+  "tomb": "earth",
+  "biomes": "#iceandfire:structure_gen/mausoleum_earth",
+  "spawn_overrides": {},
+  "step": "surface_structures"
+}

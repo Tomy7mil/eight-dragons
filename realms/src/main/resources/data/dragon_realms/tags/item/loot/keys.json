@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "dragon_dungeons:dungeon_key",
+      "required": false
+    },
+    {
+      "id": "dragon_dungeons:dungeon_seeker",
+      "required": false
+    },
+    {
+      "id": "dragon_dungeons:rare_casket",
+      "required": false
+    }
+  ]
+}

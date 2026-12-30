@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "dragon_deep:lamp_gardens",
+      "required": false
+    },
+    {
+      "id": "dragon_deep:titan_ossuary",
+      "required": false
+    },
+    {
+      "id": "dragon_deep:hanging_quarter",
+      "required": false
+    },
+    {
+      "id": "dragon_deep:crystal_desert",
+      "required": false
+    }
+  ]
+}

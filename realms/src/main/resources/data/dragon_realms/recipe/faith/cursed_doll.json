@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:wheat",
+    "minecraft:wheat",
+    "minecraft:wheat",
+    "dragon_realms:infernal_seal"
+  ],
+  "result": {
+    "id": "dragon_realms:cursed_doll",
+    "count": 2
+  }
+}

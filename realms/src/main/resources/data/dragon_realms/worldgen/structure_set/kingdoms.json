@@ -1,0 +1,14 @@
+{
+  "placement": {
+    "type": "dragon_realms:cluster",
+    "salt": 918273645,
+    "spacing": 140,
+    "separation": 64
+  },
+  "structures": [
+    {
+      "structure": "dragon_realms:kingdom",
+      "weight": 1
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+<image><drawings_hatchlings.png 46 60 309 61 102 55 1>
+<link><12.2 135.9 168 22 dragoneggs>
+<text><207.9 163 0.945 7A2FB0 0 §lTodo lo que vale>
+<item><minecraft:enchanting_table 0 166 139 0.625>
+<item><dragon_grimoires:sorcery_table 0 186 139 0.625>
+<item><minecraft:amethyst_block 0 205 139 0.625>
+<item><minecraft:budding_amethyst 0 224 139 0.625>
+<item><minecraft:amethyst_cluster 0 243 139 0.625>
+<item><minecraft:large_amethyst_bud 0 262 139 0.625>
+En una mesa hay que ponerlo
+agachado y en lo alto; si no, lo
+que se abre es la mesa.
+
+
+
+
+
+
+
+
+
+Lo que come y cómo crece está
+en «Huevos y crías».
+
+
+
+
+
+
+§lDónde:§r sobre una mesa de
+encantamientos o de hechicería, o
+con cuatro amatistas alrededor o
+debajo.
+
+§lCuánto:§r seis minutos con alguien
+cerca, también bajo techo.
+
+§lSe para:§r si le quitas la mesa o
+una amatista.
+
+§lNo le sirven:§r tres amatistas ni
+una estantería.

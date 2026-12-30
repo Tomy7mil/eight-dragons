@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "spartan_weaponry_unofficial:greatsword",
+  "key": {
+    "#": "#c:chitin_desert",
+    "|": "#spartanfire:bone_handles"
+  },
+  "pattern": [
+    " # ",
+    "###",
+    "#|#"
+  ],
+  "result": {
+    "count": 1,
+    "id": "spartanfire:desert_myrmex_chitin_greatsword"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "greatsword"
+      ]
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:chitin_desert"
+      }
+    }
+  ]
+}

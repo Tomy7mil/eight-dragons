@@ -1,0 +1,2341 @@
+{
+ "chapters": [
+  {
+   "id": "p",
+   "icon": "dragon_heroes:fate_mirror",
+   "rewards": [],
+   "lines": 3
+  },
+  {
+   "id": "1",
+   "icon": "dragon_heroes:golden_rune_2",
+   "rewards": [
+    "dragon_heroes:golden_rune_2",
+    "minecraft:cooked_beef*12"
+   ],
+   "lines": 2
+  },
+  {
+   "id": "2",
+   "icon": "minecraft:oak_door",
+   "rewards": [
+    "dragon_heroes:golden_rune_2",
+    "minecraft:leather*9",
+    "minecraft:string*4"
+   ],
+   "lines": 3
+  },
+  {
+   "id": "3",
+   "icon": "dragon_packs:satchel",
+   "rewards": [
+    "dragon_heroes:golden_rune_2",
+    "minecraft:book*2",
+    "minecraft:ink_sac*2",
+    "minecraft:amethyst_shard*4"
+   ],
+   "lines": 2
+  },
+  {
+   "id": "4",
+   "icon": "dragon_grimoires:novice_grimoire",
+   "rewards": [
+    "dragon_heroes:golden_rune_2",
+    "dragon_dungeons:dungeon_seeker",
+    "minecraft:golden_apple*2"
+   ],
+   "lines": 2
+  },
+  {
+   "id": "5",
+   "icon": "dragon_dungeons:dungeon_key",
+   "rewards": [
+    "dragon_heroes:golden_rune_3",
+    "minecraft:golden_apple*3"
+   ],
+   "lines": 3
+  },
+  {
+   "id": "6",
+   "icon": "minecraft:filled_map",
+   "rewards": [
+    "dragon_heroes:golden_rune_3",
+    "minecraft:emerald*16"
+   ],
+   "lines": 2
+  },
+  {
+   "id": "7",
+   "icon": "iceandfire:dragon_skull_fire",
+   "rewards": [
+    "dragon_heroes:golden_rune_3",
+    "iceandfire:dragon_meal*8",
+    "minecraft:golden_apple*4"
+   ],
+   "lines": 3
+  },
+  {
+   "id": "8",
+   "icon": "olympus_wrath:theogony",
+   "rewards": [
+    "dragon_heroes:golden_rune_4",
+    "dragon_dungeons:legendary_casket",
+    "minecraft:enchanted_golden_apple"
+   ],
+   "lines": 2
+  },
+  {
+   "id": "e",
+   "icon": "dragon_deep:warden_heart",
+   "rewards": [
+    "dragon_heroes:golden_rune_4",
+    "dragon_dungeons:legendary_casket",
+    "dragon_deep:pure_note*3"
+   ],
+   "lines": 3,
+   "waits": "9"
+  },
+  {
+   "id": "a",
+   "icon": "dragon_aether:ice_lighter",
+   "rewards": [
+    "dragon_heroes:golden_rune_4",
+    "dragon_dungeons:legendary_casket",
+    "dragon_aether:aetherite_ingot*2"
+   ],
+   "lines": 2,
+   "waits": "9"
+  },
+  {
+   "id": "v",
+   "icon": "dragon_void:void_shard",
+   "rewards": [
+    "dragon_heroes:golden_rune_4*2",
+    "dragon_dungeons:legendary_casket",
+    "minecraft:enchanted_golden_apple*2"
+   ],
+   "lines": 2,
+   "waits": "a"
+  },
+  {
+   "id": "9",
+   "icon": "minecraft:clock",
+   "rewards": [
+    "dragon_heroes:golden_rune_4*2",
+    "dragon_dungeons:legendary_casket"
+   ],
+   "lines": 2
+  }
+ ],
+ "missions": [
+  {
+   "id": "birth",
+   "chapter": "p",
+   "icon": "dragon_heroes:fate_mirror",
+   "level": 1,
+   "need": "born",
+   "rewards": [],
+   "runes": 45,
+   "was": "path.birth",
+   "own": true,
+   "say": [
+    "c"
+   ],
+   "done": [
+    "c"
+   ]
+  },
+  {
+   "id": "book",
+   "chapter": "p",
+   "icon": "minecraft:writable_book",
+   "level": 1,
+   "need": "did:book:1",
+   "rewards": [
+    "minecraft:bread*6"
+   ],
+   "runes": 45,
+   "own": true,
+   "say": [
+    "c"
+   ],
+   "done": [
+    "c"
+   ]
+  },
+  {
+   "id": "casilda",
+   "chapter": "p",
+   "icon": "minecraft:feather",
+   "level": 1,
+   "need": "scene:casilda",
+   "rewards": [
+    "dragon_heroes:golden_rune_1",
+    "minecraft:torch*16"
+   ],
+   "runes": 45,
+   "guide": "cast",
+   "mod": "dragon_realms",
+   "scene": "casilda",
+   "say": [
+    "c"
+   ],
+   "done": []
+  },
+  {
+   "id": "runes",
+   "chapter": "1",
+   "icon": "dragon_heroes:golden_rune_1",
+   "level": 1,
+   "need": "level:5",
+   "rewards": [
+    "dragon_heroes:golden_rune_1"
+   ],
+   "runes": 45,
+   "was": "path.level",
+   "own": true,
+   "say": [
+    "c"
+   ],
+   "done": [
+    "c"
+   ]
+  },
+  {
+   "id": "gift",
+   "chapter": "1",
+   "icon": "minecraft:goat_horn",
+   "level": 2,
+   "need": "used",
+   "rewards": [
+    "minecraft:golden_carrot*6"
+   ],
+   "runes": 55,
+   "own": true,
+   "say": [
+    "c"
+   ],
+   "done": [
+    "c"
+   ]
+  },
+  {
+   "id": "skill",
+   "chapter": "1",
+   "icon": "minecraft:experience_bottle",
+   "level": 2,
+   "need": "skill",
+   "rewards": [
+    "minecraft:iron_ingot*6"
+   ],
+   "runes": 55,
+   "own": true,
+   "mod": "dragon_skills",
+   "say": [
+    "c"
+   ],
+   "done": [
+    "c"
+   ]
+  },
+  {
+   "id": "night",
+   "chapter": "1",
+   "icon": "minecraft:clock",
+   "level": 3,
+   "need": "did:kill_undead:8",
+   "rewards": [
+    "minecraft:iron_helmet",
+    "minecraft:cooked_beef*8"
+   ],
+   "runes": 65,
+   "danger": true,
+   "say": [
+    "c"
+   ],
+   "done": [
+    "c",
+    "m",
+    "c"
+   ]
+  },
+  {
+   "id": "plan",
+   "chapter": "2",
+   "icon": "minecraft:map",
+   "level": 3,
+   "need": "did:plan:1",
+   "rewards": [
+    "minecraft:emerald*4"
+   ],
+   "runes": 65,
+   "guide": "realm",
+   "was": "path.people",
+   "own": true,
+   "mod": "dragon_realms",
+   "say": [
+    "c"
+   ],
+   "done": [
+    "c"
+   ]
+  },
+  {
+   "id": "bed",
+   "chapter": "2",
+   "icon": "minecraft:red_bed",
+   "level": 3,
+   "need": "stat:sleep_in_bed",
+   "rewards": [
+    "minecraft:emerald*4"
+   ],
+   "runes": 65,
+   "guide": "realm:tavern",
+   "own": true,
+   "say": [
+    "c"
+   ],
+   "done": [
+    "c"
+   ]
+  },
+  {
+   "id": "talk",
+   "chapter": "2",
+   "icon": "minecraft:bell",
+   "level": 3,
+   "need": "did:chat:3",
+   "rewards": [
+    "minecraft:emerald*6"
+   ],
+   "runes": 65,
+   "guide": "realm",
+   "mod": "dragon_realms",
+   "say": [
+    "c"
+   ],
+   "done": [
+    "c",
+    "m"
+   ]
+  },
+  {
+   "id": "errand",
+   "chapter": "2",
+   "icon": "minecraft:paper",
+   "level": 5,
+   "need": "known:errands",
+   "rewards": [
+    "minecraft:iron_ingot*8"
+   ],
+   "runes": 95,
+   "guide": "realm:board",
+   "was": "path.errand",
+   "mod": "dragon_realms",
+   "say": [
+    "c"
+   ],
+   "done": [
+    "c"
+   ]
+  },
+  {
+   "id": "lope",
+   "chapter": "2",
+   "icon": "minecraft:filled_map",
+   "level": 5,
+   "need": "scene:lope",
+   "rewards": [
+    "dragon_dungeons:treasure_map_1",
+    "minecraft:emerald*6"
+   ],
+   "runes": 95,
+   "guide": "cast",
+   "mod": "dragon_realms",
+   "scene": "lope",
+   "say": [
+    "c"
+   ],
+   "done": []
+  },
+  {
+   "id": "company",
+   "chapter": "2",
+   "icon": "minecraft:campfire",
+   "level": 6,
+   "need": "known:companions",
+   "rewards": [
+    "minecraft:cooked_beef*16",
+    "minecraft:leather*4"
+   ],
+   "runes": 110,
+   "guide": "realm",
+   "mod": "dragon_realms",
+   "say": [
+    "l"
+   ],
+   "done": [
+    "l"
+   ]
+  },
+  {
+   "id": "road",
+   "chapter": "2",
+   "icon": "minecraft:campfire",
+   "level": 8,
+   "need": "known:outing",
+   "rewards": [
+    "minecraft:emerald*8",
+    "minecraft:golden_carrot*8"
+   ],
+   "runes": 140,
+   "side": true,
+   "mod": "dragon_realms",
+   "say": [],
+   "done": [
+    "l"
+   ]
+  },
+  {
+   "id": "friend",
+   "chapter": "2",
+   "icon": "minecraft:poppy",
+   "level": 5,
+   "need": "known:friends",
+   "rewards": [
+    "minecraft:emerald*6"
+   ],
+   "runes": 95,
+   "guide": "realm",
+   "side": true,
+   "mod": "dragon_realms",
+   "say": [],
+   "done": [
+    "c"
+   ]
+  },
+  {
+   "id": "pack",
+   "chapter": "3",
+   "icon": "dragon_packs:satchel",
+   "level": 5,
+   "need": "has:#curios:backpack",
+   "rewards": [
+    "minecraft:chest*2",
+    "dragon_packs:collector"
+   ],
+   "runes": 95,
+   "own": true,
+   "recipe": "dragon_packs:satchel",
+   "mod": "dragon_packs",
+   "say": [
+    "c"
+   ],
+   "done": [
+    "c"
+   ]
+  },
+  {
+   "id": "tidy",
+   "chapter": "3",
+   "icon": "minecraft:barrel",
+   "level": 5,
+   "need": "did:tidy:1",
+   "rewards": [
+    "minecraft:iron_ingot*8",
+    "minecraft:stick*8"
+   ],
+   "runes": 95,
+   "own": true,
+   "mod": "dragon_packs",
+   "say": [
+    "c"
+   ],
+   "done": [
+    "c"
+   ]
+  },
+  {
+   "id": "blade",
+   "chapter": "3",
+   "icon": "spartan_weaponry_unofficial:iron_longsword|minecraft:iron_sword",
+   "level": 6,
+   "need": "from:spartan_weaponry_unofficial|spartanfire",
+   "rewards": [
+    "spartan_weaponry_unofficial:iron_dagger|minecraft:iron_sword"
+   ],
+   "runes": 110,
+   "recipe": "spartan_weaponry_unofficial:iron_longsword",
+   "mod": "spartan_weaponry_unofficial",
+   "say": [
+    "l"
+   ],
+   "done": [
+    "l"
+   ]
+  },
+  {
+   "id": "hands",
+   "chapter": "3",
+   "icon": "spartan_weaponry_unofficial:iron_dagger|minecraft:iron_sword",
+   "level": 7,
+   "need": "did:hands:5",
+   "rewards": [
+    "spartan_weaponry_unofficial:throwing_knife_iron|minecraft:snowball*16"
+   ],
+   "runes": 125,
+   "mod": "dragon_motion",
+   "say": [
+    "c"
+   ],
+   "done": [
+    "c"
+   ]
+  },
+  {
+   "id": "throw",
+   "chapter": "3",
+   "icon": "spartan_weaponry_unofficial:throwing_knife_iron|minecraft:trident",
+   "level": 8,
+   "need": "did:throw:5",
+   "rewards": [
+    "minecraft:arrow*32",
+    "minecraft:golden_apple"
+   ],
+   "runes": 140,
+   "recipe": "spartan_weaponry_unofficial:throwing_knife_iron",
+   "mod": "spartan_weaponry_unofficial",
+   "say": [
+    "l"
+   ],
+   "done": [
+    "l"
+   ]
+  },
+  {
+   "id": "ruin",
+   "chapter": "3",
+   "icon": "minecraft:mossy_stone_bricks",
+   "level": 8,
+   "need": "at:1:dragon_realms:ruin_*",
+   "rewards": [
+    "minecraft:golden_apple",
+    "dragon_heroes:golden_rune_1"
+   ],
+   "runes": 140,
+   "guide": "place:dragon_realms:ruin_*",
+   "mod": "dragon_realms",
+   "say": [
+    "c"
+   ],
+   "done": [
+    "c",
+    "m"
+   ]
+  },
+  {
+   "id": "hearth",
+   "chapter": "3",
+   "icon": "dragon_realms:hearth",
+   "level": 8,
+   "need": "known:home",
+   "rewards": [
+    "minecraft:oak_log*32",
+    "minecraft:lantern*4"
+   ],
+   "runes": 140,
+   "side": true,
+   "recipe": "dragon_realms:hearth",
+   "mod": "dragon_realms",
+   "say": [],
+   "done": [
+    "c"
+   ]
+  },
+  {
+   "id": "master",
+   "chapter": "3",
+   "icon": "minecraft:anvil",
+   "level": 10,
+   "need": "known:masters",
+   "rewards": [
+    "minecraft:emerald*8"
+   ],
+   "runes": 175,
+   "guide": "realm",
+   "side": true,
+   "mod": "dragon_realms",
+   "say": [],
+   "done": [
+    "c"
+   ]
+  },
+  {
+   "id": "ink",
+   "chapter": "4",
+   "icon": "dragon_grimoires:arcane_ink",
+   "level": 8,
+   "need": "has:dragon_grimoires:arcane_ink",
+   "rewards": [
+    "minecraft:book",
+    "dragon_grimoires:blank_scroll*2"
+   ],
+   "runes": 140,
+   "recipe": "dragon_grimoires:arcane_ink",
+   "mod": "dragon_grimoires",
+   "say": [
+    "c"
+   ],
+   "done": [
+    "c"
+   ]
+  },
+  {
+   "id": "spell",
+   "chapter": "4",
+   "icon": "dragon_grimoires:novice_grimoire",
+   "level": 8,
+   "need": "has:#curios:grimoire",
+   "rewards": [
+    "dragon_grimoires:arcane_ink*3"
+   ],
+   "runes": 140,
+   "was": "path.spell",
+   "own": true,
+   "recipe": "dragon_grimoires:novice_grimoire",
+   "mod": "dragon_grimoires",
+   "say": [
+    "c"
+   ],
+   "done": [
+    "c"
+   ]
+  },
+  {
+   "id": "cast",
+   "chapter": "4",
+   "icon": "minecraft:blaze_powder",
+   "level": 9,
+   "need": "did:cast:10",
+   "rewards": [
+    "dragon_grimoires:sorcery_table",
+    "@scroll"
+   ],
+   "runes": 160,
+   "own": true,
+   "mod": "dragon_grimoires",
+   "say": [
+    "c"
+   ],
+   "done": [
+    "c"
+   ]
+  },
+  {
+   "id": "scroll",
+   "chapter": "4",
+   "icon": "dragon_grimoires:sorcery_table",
+   "level": 10,
+   "need": "did:sorcery:1",
+   "rewards": [
+    "dragon_grimoires:arcane_ink*4",
+    "dragon_heroes:golden_rune_1"
+   ],
+   "runes": 175,
+   "guide": "place:dragon_grimoires:mage_tower",
+   "recipe": "dragon_grimoires:leather_codex",
+   "mod": "dragon_grimoires",
+   "say": [
+    "c"
+   ],
+   "done": [
+    "m",
+    "c"
+   ]
+  },
+  {
+   "id": "seal",
+   "chapter": "5",
+   "icon": "dragon_dungeons:dungeon_shard",
+   "level": 10,
+   "need": "done:dragon_dungeons:root",
+   "rewards": [
+    "dragon_dungeons:dungeon_shard*4",
+    "dragon_dungeons:escape_rope"
+   ],
+   "runes": 175,
+   "guide": "fresh:dragon_dungeons:*",
+   "was": "path.seal",
+   "danger": true,
+   "recipe": "dragon_dungeons:dungeon_seeker",
+   "mod": "dragon_dungeons",
+   "say": [
+    "c"
+   ],
+   "done": [
+    "c"
+   ]
+  },
+  {
+   "id": "relic",
+   "chapter": "5",
+   "icon": "dragon_relics:mana_ring",
+   "level": 10,
+   "need": "done:dragon_relics:first_relic",
+   "rewards": [
+    "dragon_relics:relic_altar",
+    "dragon_relics:relic_dust*8"
+   ],
+   "runes": 175,
+   "guide": "place:dragon_dungeons:*",
+   "was": "path.relic",
+   "mod": "dragon_relics",
+   "say": [
+    "l"
+   ],
+   "done": [
+    "c"
+   ]
+  },
+  {
+   "id": "temper",
+   "chapter": "5",
+   "icon": "minecraft:anvil",
+   "level": 11,
+   "need": "done:dragon_relics:tempered",
+   "rewards": [
+    "dragon_relics:relic_dust*8",
+    "minecraft:diamond*2"
+   ],
+   "runes": 195,
+   "was": "path.temper",
+   "recipe": "dragon_relics:relic_altar",
+   "mod": "dragon_relics",
+   "say": [
+    "c"
+   ],
+   "done": [
+    "c"
+   ]
+  },
+  {
+   "id": "treasure",
+   "chapter": "5",
+   "icon": "dragon_dungeons:treasure_map_1",
+   "level": 10,
+   "need": "done:dragon_dungeons:treasure",
+   "rewards": [
+    "minecraft:golden_apple*2",
+    "dragon_dungeons:escape_rope"
+   ],
+   "runes": 175,
+   "was": "path.treasure",
+   "danger": true,
+   "mod": "dragon_dungeons",
+   "say": [
+    "l"
+   ],
+   "done": [
+    "c"
+   ]
+  },
+  {
+   "id": "conquer",
+   "chapter": "5",
+   "icon": "dragon_dungeons:dungeon_key",
+   "level": 20,
+   "need": "known:dungeon.root_warren|dungeon.frozen_keep|dungeon.buried_pyramid|dungeon.cinder_forge|dungeon.catacombs|dungeon.abyssal_sanctuary|dungeon.colossus_tower|dungeon.void_spire",
+   "rewards": [
+    "dragon_dungeons:epic_casket",
+    "minecraft:diamond*3"
+   ],
+   "runes": 410,
+   "guide": "fresh:dragon_dungeons:root_warren|dragon_dungeons:frozen_keep|dragon_dungeons:buried_pyramid|dragon_dungeons:cinder_forge",
+   "was": "path.conquer",
+   "danger": true,
+   "mod": "dragon_dungeons",
+   "say": [
+    "c"
+   ],
+   "done": [
+    "c"
+   ]
+  },
+  {
+   "id": "clock",
+   "chapter": "5",
+   "icon": "minecraft:clock",
+   "level": 20,
+   "need": "scene:clock",
+   "rewards": [
+    "dragon_heroes:golden_rune_2"
+   ],
+   "runes": 410,
+   "guide": "cast",
+   "mod": "dragon_realms",
+   "scene": "clock",
+   "say": [
+    "m"
+   ],
+   "done": [
+    "c"
+   ]
+  },
+  {
+   "id": "moon",
+   "chapter": "5",
+   "icon": "minecraft:redstone",
+   "level": 20,
+   "need": "done:dragon_dungeons:red_moon",
+   "rewards": [
+    "dragon_relics:relic_dust*12",
+    "dragon_heroes:golden_rune_2"
+   ],
+   "runes": 410,
+   "side": true,
+   "danger": true,
+   "mod": "dragon_dungeons",
+   "say": [],
+   "done": [
+    "c"
+   ]
+  },
+  {
+   "id": "chart",
+   "chapter": "6",
+   "icon": "minecraft:filled_map",
+   "level": 15,
+   "need": "known:accords",
+   "rewards": [
+    "minecraft:emerald*8"
+   ],
+   "runes": 280,
+   "mod": "dragon_realms",
+   "say": [
+    "c"
+   ],
+   "done": [
+    "c"
+   ]
+  },
+  {
+   "id": "pact",
+   "chapter": "6",
+   "icon": "minecraft:writable_book",
+   "level": 18,
+   "need": "did:accord:1",
+   "rewards": [
+    "minecraft:emerald*16",
+    "dragon_realms:recommendation_letter"
+   ],
+   "runes": 355,
+   "guide": "realm:ruler",
+   "mod": "dragon_realms",
+   "say": [
+    "c"
+   ],
+   "done": [
+    "c"
+   ]
+  },
+  {
+   "id": "faith",
+   "chapter": "6",
+   "icon": "minecraft:candle",
+   "level": 15,
+   "need": "did:pray:1",
+   "rewards": [
+    "minecraft:golden_apple*2"
+   ],
+   "runes": 280,
+   "guide": "realm:temple",
+   "mod": "dragon_realms",
+   "say": [
+    "c"
+   ],
+   "done": [
+    "c"
+   ]
+  },
+  {
+   "id": "twin",
+   "chapter": "6",
+   "icon": "minecraft:enchanted_book",
+   "level": 20,
+   "need": "scene:twin",
+   "rewards": [
+    "dragon_heroes:golden_rune_2",
+    "dragon_relics:relic_dust*8"
+   ],
+   "runes": 410,
+   "guide": "cast",
+   "mod": "dragon_realms",
+   "scene": "twin",
+   "say": [
+    "c"
+   ],
+   "done": []
+  },
+  {
+   "id": "couple",
+   "chapter": "6",
+   "icon": "dragon_realms:promise_ring|minecraft:poppy",
+   "level": 15,
+   "need": "done:dragon_realms:bond/wed",
+   "rewards": [
+    "minecraft:cake",
+    "dragon_heroes:golden_rune_2"
+   ],
+   "runes": 280,
+   "side": true,
+   "recipe": "dragon_realms:promise_ring",
+   "mod": "dragon_realms",
+   "say": [],
+   "done": [
+    "c"
+   ]
+  },
+  {
+   "id": "beast",
+   "chapter": "7",
+   "icon": "iceandfire:troll_tusk",
+   "level": 18,
+   "need": "known:beast.troll|beast.cyclops|beast.gorgon|beast.hydra|beast.siren|beast.sea_serpent|beast.cockatrice|beast.stymphalian_bird|beast.deathworm|beast.amphithere|beast.ghost|beast.dread",
+   "rewards": [
+    "minecraft:golden_apple*2",
+    "iceandfire:manuscript*4"
+   ],
+   "runes": 355,
+   "guide": "place:iceandfire:graveyard",
+   "danger": true,
+   "say": [
+    "c"
+   ],
+   "done": [
+    "c"
+   ]
+  },
+  {
+   "id": "wheel",
+   "chapter": "7",
+   "icon": "dragon_grimoires:arcane_gem|minecraft:compass",
+   "level": 18,
+   "need": "did:wheel:8",
+   "rewards": [
+    "dragon_grimoires:fire_gem",
+    "dragon_grimoires:ice_gem"
+   ],
+   "runes": 355,
+   "say": [
+    "c"
+   ],
+   "done": [
+    "c"
+   ]
+  },
+  {
+   "id": "dragon",
+   "chapter": "7",
+   "icon": "iceandfire:dragonbone",
+   "level": 28,
+   "need": "known:dragon.fire|dragon.ice|dragon.lightning|dragon.water|dragon.plant|dragon.earth|dragon.wind",
+   "rewards": [
+    "minecraft:diamond*4",
+    "minecraft:golden_apple*2"
+   ],
+   "runes": 660,
+   "guide": "place:iceandfire:*_dragon_roost",
+   "was": "path.dragon",
+   "danger": true,
+   "say": [
+    "c"
+   ],
+   "done": [
+    "c",
+    "m"
+   ]
+  },
+  {
+   "id": "bone",
+   "chapter": "7",
+   "icon": "iceandfire:dragonbone",
+   "level": 28,
+   "need": "from:spartanfire|iceandfire:dragonbone_|iceandfire:dragonsteel_",
+   "rewards": [
+    "minecraft:diamond*3",
+    "iceandfire:dragon_meal*4"
+   ],
+   "runes": 660,
+   "recipe": "iceandfire:dragonbone_sword",
+   "mod": "spartanfire",
+   "say": [
+    "l"
+   ],
+   "done": [
+    "l"
+   ]
+  },
+  {
+   "id": "egg",
+   "chapter": "7",
+   "icon": "iceandfire:dragonegg_red",
+   "level": 25,
+   "need": "scene:egg",
+   "rewards": [
+    "iceandfire:dragon_meal*4"
+   ],
+   "runes": 560,
+   "guide": "cast",
+   "own": true,
+   "mod": "dragon_realms",
+   "scene": "egg",
+   "say": [
+    "l"
+   ],
+   "done": []
+  },
+  {
+   "id": "hatch",
+   "chapter": "7",
+   "icon": "iceandfire:dragon_stick",
+   "level": 25,
+   "need": "dragon",
+   "rewards": [
+    "iceandfire:dragon_meal*8",
+    "iceandfire:dragon_stick"
+   ],
+   "runes": 560,
+   "own": true,
+   "say": [
+    "c"
+   ],
+   "done": [
+    "c",
+    "m"
+   ]
+  },
+  {
+   "id": "four",
+   "chapter": "7",
+   "icon": "iceandfire:dragon_skull_water",
+   "level": 35,
+   "need": "known:dragon.water|dragon.plant|dragon.earth|dragon.wind",
+   "rewards": [
+    "minecraft:diamond*4",
+    "minecraft:golden_apple*2"
+   ],
+   "runes": 925,
+   "guide": "place:iceandfire:water_dragon_roost|iceandfire:plant_dragon_roost|iceandfire:earth_dragon_roost|iceandfire:wind_dragon_roost",
+   "danger": true,
+   "mod": "dragon_elements",
+   "say": [
+    "c"
+   ],
+   "done": [
+    "c"
+   ]
+  },
+  {
+   "id": "steel",
+   "chapter": "7",
+   "icon": "iceandfire:dragonsteel_fire_ingot",
+   "level": 40,
+   "need": "done:iceandfire:iceandfire/dragonsteel",
+   "rewards": [
+    "minecraft:diamond*6",
+    "dragon_relics:relic_dust*16"
+   ],
+   "runes": 1140,
+   "was": "path.steel",
+   "say": [
+    "c"
+   ],
+   "done": [
+    "c"
+   ]
+  },
+  {
+   "id": "seven",
+   "chapter": "7",
+   "icon": "dragon_grimoires:draconic_grimoire",
+   "level": 45,
+   "need": "known:7:dragon.",
+   "rewards": [
+    "dragon_relics:dragon_heart",
+    "dragon_heroes:golden_rune_4"
+   ],
+   "runes": 1380,
+   "side": true,
+   "danger": true,
+   "mod": "dragon_elements",
+   "say": [],
+   "done": [
+    "c"
+   ]
+  },
+  {
+   "id": "theogony",
+   "chapter": "8",
+   "icon": "olympus_wrath:theogony",
+   "level": 25,
+   "need": "done:olympus_wrath:theogony",
+   "rewards": [
+    "olympus_wrath:obol*12"
+   ],
+   "runes": 560,
+   "guide": "place:olympus_wrath:greek_shrine",
+   "recipe": "olympus_wrath:theogony",
+   "mod": "olympus_wrath",
+   "say": [
+    "c"
+   ],
+   "done": [
+    "c"
+   ]
+  },
+  {
+   "id": "first",
+   "chapter": "8",
+   "icon": "olympus_wrath:minotaur_trophy",
+   "level": 30,
+   "need": "done:olympus_wrath:first",
+   "rewards": [
+    "olympus_wrath:obol*16",
+    "minecraft:golden_apple*4"
+   ],
+   "runes": 730,
+   "guide": "place:olympus_wrath:labyrinth|olympus_wrath:nemean_cave",
+   "was": "path.god",
+   "danger": true,
+   "mod": "olympus_wrath",
+   "say": [
+    "c"
+   ],
+   "done": [
+    "c"
+   ]
+  },
+  {
+   "id": "names",
+   "chapter": "8",
+   "icon": "olympus_wrath:medusa_trophy",
+   "level": 45,
+   "need": "known:4:boss.",
+   "rewards": [
+    "dragon_dungeons:legendary_casket",
+    "olympus_wrath:obol*24"
+   ],
+   "runes": 1380,
+   "guide": "place:olympus_wrath:chimera_crag|olympus_wrath:gorgon_temple|olympus_wrath:weavers_hall|olympus_wrath:bronze_foundry|olympus_wrath:walls_of_troy",
+   "danger": true,
+   "mod": "olympus_wrath",
+   "say": [
+    "c"
+   ],
+   "done": [
+    "m"
+   ]
+  },
+  {
+   "id": "tower",
+   "chapter": "8",
+   "icon": "dragon_dungeons:legendary_casket",
+   "level": 45,
+   "need": "known:dungeon.colossus_tower",
+   "rewards": [
+    "dragon_dungeons:legendary_casket",
+    "minecraft:enchanted_golden_apple"
+   ],
+   "runes": 1380,
+   "guide": "place:dragon_dungeons:colossus_tower",
+   "was": "path.tower",
+   "danger": true,
+   "mod": "dragon_dungeons",
+   "say": [
+    "c"
+   ],
+   "done": [
+    "c",
+    "l"
+   ]
+  },
+  {
+   "id": "zeus",
+   "chapter": "8",
+   "icon": "olympus_wrath:zeus_bolt",
+   "level": 60,
+   "need": "known:boss.zeus",
+   "rewards": [
+    "olympus_wrath:obol*32",
+    "dragon_relics:relic_dust*32",
+    "minecraft:enchanted_golden_apple"
+   ],
+   "runes": 2235,
+   "guide": "place:olympus_wrath:mount_olympus",
+   "was": "path.zeus",
+   "danger": true,
+   "mod": "olympus_wrath",
+   "say": [
+    "c"
+   ],
+   "done": [
+    "c"
+   ]
+  },
+  {
+   "id": "twelve",
+   "chapter": "8",
+   "icon": "minecraft:lectern",
+   "level": 15,
+   "need": "at:12:dragon_realms:ruin_*",
+   "rewards": [
+    "dragon_heroes:golden_rune_4",
+    "dragon_dungeons:legendary_casket"
+   ],
+   "runes": 280,
+   "guide": "place:dragon_realms:ruin_*",
+   "side": true,
+   "mod": "dragon_realms",
+   "say": [],
+   "done": [
+    "c"
+   ]
+  },
+  {
+   "id": "below",
+   "chapter": "e",
+   "icon": "dragon_deep:warden_heart",
+   "level": 50,
+   "need": "known:echo.heart",
+   "rewards": [
+    "dragon_heroes:golden_rune_3",
+    "minecraft:white_wool*32",
+    "minecraft:golden_apple*4"
+   ],
+   "runes": 1645,
+   "guide": "place:minecraft:ancient_city",
+   "danger": true,
+   "mod": "dragon_deep",
+   "say": [
+    "c",
+    "l"
+   ],
+   "done": [
+    "c"
+   ]
+  },
+  {
+   "id": "door",
+   "chapter": "e",
+   "icon": "minecraft:reinforced_deepslate",
+   "level": 50,
+   "need": "did:echo_door:1",
+   "rewards": [
+    "dragon_deep:hush_felt*16",
+    "minecraft:cooked_beef*16"
+   ],
+   "runes": 1645,
+   "guide": "place:minecraft:ancient_city",
+   "danger": true,
+   "mod": "dragon_deep",
+   "say": [
+    "c"
+   ],
+   "done": [
+    "m",
+    "c"
+   ]
+  },
+  {
+   "id": "under",
+   "chapter": "e",
+   "icon": "dragon_deep:calm_bell",
+   "level": 50,
+   "need": "scene:under",
+   "rewards": [
+    "dragon_deep:lamp_fruit*12",
+    "dragon_deep:hush_felt*16"
+   ],
+   "runes": 1645,
+   "guide": "cast",
+   "mod": "dragon_deep",
+   "scene": "under",
+   "say": [
+    "l"
+   ],
+   "done": [
+    "c"
+   ]
+  },
+  {
+   "id": "hush",
+   "chapter": "e",
+   "icon": "dragon_deep:hush_silk",
+   "level": 50,
+   "need": "did:echo_silence:1",
+   "rewards": [
+    "dragon_deep:hush_silk*8",
+    "dragon_heroes:golden_rune_2"
+   ],
+   "runes": 1645,
+   "mod": "dragon_deep",
+   "say": [
+    "c"
+   ],
+   "done": [
+    "c",
+    "l"
+   ]
+  },
+  {
+   "id": "shells",
+   "chapter": "e",
+   "icon": "dragon_deep:echo_shell",
+   "level": 50,
+   "need": "did:echo_shell:3",
+   "rewards": [
+    "dragon_deep:pure_note",
+    "dragon_relics:relic_dust*16"
+   ],
+   "runes": 1645,
+   "guide": "place:dragon_deep:titan_skull|dragon_deep:hanging_house|dragon_deep:silent_lighthouse|dragon_deep:crystal_organ",
+   "danger": true,
+   "mod": "dragon_deep",
+   "say": [
+    "c"
+   ],
+   "done": [
+    "c"
+   ]
+  },
+  {
+   "id": "mother",
+   "chapter": "e",
+   "icon": "dragon_deep:resonant_shard",
+   "level": 60,
+   "need": "did:echo_hush:1",
+   "rewards": [
+    "dragon_heroes:golden_rune_4",
+    "minecraft:enchanted_golden_apple*2",
+    "dragon_deep:pure_note*2"
+   ],
+   "runes": 2235,
+   "guide": "place:dragon_deep:cradle",
+   "danger": true,
+   "mod": "dragon_deep",
+   "say": [
+    "c",
+    "m"
+   ],
+   "done": [
+    "c"
+   ]
+  },
+  {
+   "id": "kept",
+   "chapter": "e",
+   "icon": "dragon_deep:echo_shell",
+   "level": 60,
+   "need": "did:echo_voice:1",
+   "rewards": [
+    "minecraft:clock"
+   ],
+   "runes": 2235,
+   "guide": "place:dragon_deep:cradle",
+   "mod": "dragon_deep",
+   "say": [
+    "l"
+   ],
+   "done": [
+    "c",
+    "c"
+   ]
+  },
+  {
+   "id": "listen",
+   "chapter": "e",
+   "icon": "minecraft:oak_door",
+   "level": 50,
+   "need": "scene:listen",
+   "rewards": [
+    "dragon_heroes:golden_rune_4",
+    "minecraft:totem_of_undying"
+   ],
+   "runes": 1645,
+   "guide": "cast",
+   "mod": "dragon_deep",
+   "scene": "listen",
+   "say": [
+    "a"
+   ],
+   "done": []
+  },
+  {
+   "id": "belfry",
+   "chapter": "e",
+   "icon": "dragon_dungeons:legendary_casket",
+   "level": 55,
+   "need": "known:dungeon.sunken_belfry",
+   "rewards": [
+    "dragon_dungeons:legendary_casket",
+    "dragon_deep:pure_note"
+   ],
+   "runes": 1930,
+   "guide": "place:dragon_dungeons:sunken_belfry",
+   "side": true,
+   "danger": true,
+   "mod": "dragon_deep",
+   "say": [],
+   "done": [
+    "l"
+   ]
+  },
+  {
+   "id": "stag",
+   "chapter": "e",
+   "icon": "dragon_deep:lamp_fruit",
+   "level": 50,
+   "need": "did:echo_stag:1",
+   "rewards": [
+    "dragon_deep:lamp_fruit*16",
+    "minecraft:lead"
+   ],
+   "runes": 1645,
+   "side": true,
+   "mod": "dragon_deep",
+   "say": [],
+   "done": [
+    "l"
+   ]
+  },
+  {
+   "id": "fork",
+   "chapter": "e",
+   "icon": "dragon_deep:tuning_fork",
+   "level": 50,
+   "need": "done:dragon_deep:tuned",
+   "rewards": [
+    "dragon_deep:pure_note",
+    "dragon_heroes:golden_rune_2"
+   ],
+   "runes": 1645,
+   "side": true,
+   "recipe": "dragon_deep:tuning_fork",
+   "mod": "dragon_deep",
+   "say": [],
+   "done": [
+    "c"
+   ]
+  },
+  {
+   "id": "flint",
+   "chapter": "a",
+   "icon": "dragon_aether:ice_flint",
+   "level": 50,
+   "need": "has:dragon_aether:ice_lighter",
+   "rewards": [
+    "dragon_heroes:golden_rune_3",
+    "dragon_aether:ice_shard*18",
+    "minecraft:golden_apple*4"
+   ],
+   "runes": 1645,
+   "recipe": "dragon_aether:ice_lighter",
+   "mod": "dragon_aether",
+   "say": [
+    "c",
+    "l"
+   ],
+   "done": [
+    "c"
+   ]
+  },
+  {
+   "id": "snow",
+   "chapter": "a",
+   "icon": "dragon_aether:eternal_ice",
+   "level": 50,
+   "need": "did:aether_door:1",
+   "rewards": [
+    "iceandfire:silver_ingot*12",
+    "minecraft:cooked_beef*16"
+   ],
+   "runes": 1645,
+   "danger": true,
+   "mod": "dragon_aether",
+   "say": [
+    "c"
+   ],
+   "done": [
+    "c",
+    "c"
+   ]
+  },
+  {
+   "id": "white",
+   "chapter": "a",
+   "icon": "dragon_aether:starstone",
+   "level": 50,
+   "need": "scene:white",
+   "rewards": [
+    "iceandfire:silver_ingot*8",
+    "dragon_aether:ice_flint*3"
+   ],
+   "runes": 1645,
+   "guide": "cast",
+   "mod": "dragon_aether",
+   "scene": "white",
+   "say": [
+    "l"
+   ],
+   "done": [
+    "c"
+   ]
+  },
+  {
+   "id": "silver",
+   "chapter": "a",
+   "icon": "iceandfire:silver_ingot",
+   "level": 50,
+   "need": "did:aether_barter:3",
+   "rewards": [
+    "dragon_aether:starstone*8",
+    "dragon_heroes:golden_rune_2"
+   ],
+   "runes": 1645,
+   "mod": "dragon_aether",
+   "say": [
+    "c"
+   ],
+   "done": [
+    "l"
+   ]
+  },
+  {
+   "id": "watch",
+   "chapter": "a",
+   "icon": "dragon_aether:hoar_skull",
+   "level": 55,
+   "need": "has:dragon_aether:hoar_skull",
+   "rewards": [
+    "dragon_heroes:golden_rune_3",
+    "dragon_aether:anima_sand*8",
+    "minecraft:golden_apple*4"
+   ],
+   "runes": 1930,
+   "guide": "place:dragon_aether:fortress",
+   "danger": true,
+   "mod": "dragon_aether",
+   "say": [
+    "c",
+    "m"
+   ],
+   "done": [
+    "c"
+   ]
+  },
+  {
+   "id": "noon",
+   "chapter": "a",
+   "icon": "dragon_aether:solstice_tablet",
+   "level": 65,
+   "need": "did:aether_solstice:1",
+   "rewards": [
+    "dragon_heroes:golden_rune_4",
+    "minecraft:enchanted_golden_apple*2",
+    "dragon_dungeons:legendary_casket"
+   ],
+   "runes": 2565,
+   "guide": "place:dragon_aether:observatory",
+   "danger": true,
+   "mod": "dragon_aether",
+   "say": [
+    "c",
+    "l"
+   ],
+   "done": [
+    "l",
+    "c"
+   ]
+  },
+  {
+   "id": "morning",
+   "chapter": "a",
+   "icon": "dragon_aether:daystar",
+   "level": 55,
+   "need": "has:dragon_aether:daystar",
+   "rewards": [
+    "dragon_heroes:golden_rune_4",
+    "dragon_aether:starstone*16",
+    "minecraft:cake"
+   ],
+   "runes": 1930,
+   "recipe": "dragon_aether:daystar",
+   "mod": "dragon_aether",
+   "say": [
+    "c"
+   ],
+   "done": [
+    "l",
+    "c"
+   ]
+  },
+  {
+   "id": "bird",
+   "chapter": "a",
+   "icon": "dragon_aether:dusk_sprout",
+   "level": 50,
+   "need": "has:dragon_aether:dusk_bud_on_a_stick",
+   "rewards": [
+    "minecraft:saddle",
+    "dragon_aether:dusk_sprout*12"
+   ],
+   "runes": 1645,
+   "side": true,
+   "recipe": "dragon_aether:dusk_bud_on_a_stick",
+   "mod": "dragon_aether",
+   "say": [],
+   "done": [
+    "l"
+   ]
+  },
+  {
+   "id": "sky",
+   "chapter": "a",
+   "icon": "dragon_aether:aetherite_ingot",
+   "level": 55,
+   "need": "has:dragon_aether:aetherite_ingot",
+   "rewards": [
+    "dragon_aether:aetherite_scrap*2",
+    "iceandfire:silver_ingot*8"
+   ],
+   "runes": 1930,
+   "side": true,
+   "danger": true,
+   "mod": "dragon_aether",
+   "say": [],
+   "done": [
+    "c"
+   ]
+  },
+  {
+   "id": "hail",
+   "chapter": "a",
+   "icon": "dragon_aether:skyray_tear",
+   "level": 50,
+   "need": "done:dragon_aether:return_to_sender",
+   "rewards": [
+    "dragon_aether:skyray_tear*2",
+    "dragon_heroes:golden_rune_2"
+   ],
+   "runes": 1645,
+   "side": true,
+   "danger": true,
+   "mod": "dragon_aether",
+   "say": [],
+   "done": [
+    "l"
+   ]
+  },
+  {
+   "id": "oneeye",
+   "chapter": "v",
+   "icon": "olympus_wrath:gungnir",
+   "level": 65,
+   "need": "known:boss.odin",
+   "rewards": [
+    "olympus_wrath:obol*32",
+    "dragon_relics:relic_dust*32",
+    "minecraft:enchanted_golden_apple"
+   ],
+   "runes": 2565,
+   "guide": "place:olympus_wrath:valhalla",
+   "danger": true,
+   "mod": "dragon_void",
+   "say": [
+    "c",
+    "l"
+   ],
+   "done": [
+    "c"
+   ]
+  },
+  {
+   "id": "locks",
+   "chapter": "v",
+   "icon": "dragon_void:void_shard",
+   "level": 70,
+   "need": "done:dragon_void:root",
+   "rewards": [
+    "dragon_heroes:golden_rune_4"
+   ],
+   "runes": 2915,
+   "danger": true,
+   "mod": "dragon_void",
+   "say": [
+    "c",
+    "c"
+   ],
+   "done": []
+  },
+  {
+   "id": "void",
+   "chapter": "v",
+   "icon": "dragon_void:last_star",
+   "level": 75,
+   "need": "done:dragon_void:end",
+   "rewards": [
+    "dragon_heroes:golden_rune_4*2",
+    "dragon_dungeons:legendary_casket*2"
+   ],
+   "runes": 3290,
+   "danger": true,
+   "mod": "dragon_void",
+   "say": [],
+   "done": [
+    "c",
+    "l",
+    "m"
+   ]
+  },
+  {
+   "id": "truce",
+   "chapter": "9",
+   "icon": "minecraft:clock",
+   "level": 60,
+   "need": "scene:truce",
+   "rewards": [
+    "minecraft:clock",
+    "minecraft:totem_of_undying"
+   ],
+   "runes": 2235,
+   "guide": "cast",
+   "mod": "dragon_realms",
+   "scene": "truce",
+   "say": [
+    "a"
+   ],
+   "done": []
+  },
+  {
+   "id": "kronos",
+   "chapter": "9",
+   "icon": "olympus_wrath:kronos_harpe",
+   "level": 65,
+   "need": "known:boss.kronos",
+   "rewards": [
+    "olympus_wrath:obol*48",
+    "minecraft:enchanted_golden_apple*2"
+   ],
+   "runes": 2565,
+   "guide": "place:olympus_wrath:tartarus",
+   "danger": true,
+   "mod": "olympus_wrath",
+   "say": [
+    "a"
+   ],
+   "done": [
+    "a",
+    "c"
+   ]
+  },
+  {
+   "id": "typhon",
+   "chapter": "9",
+   "icon": "olympus_wrath:typhon_trophy",
+   "level": 70,
+   "need": "known:boss.typhon",
+   "rewards": [
+    "olympus_wrath:obol*64",
+    "minecraft:enchanted_golden_apple*2"
+   ],
+   "runes": 2915,
+   "guide": "place:olympus_wrath:mount_etna",
+   "was": "path.end",
+   "danger": true,
+   "mod": "olympus_wrath",
+   "say": [
+    "l"
+   ],
+   "done": [
+    "c"
+   ]
+  },
+  {
+   "id": "home",
+   "chapter": "9",
+   "icon": "minecraft:cake",
+   "level": 1,
+   "need": "scene:home",
+   "rewards": [
+    "minecraft:cake",
+    "dragon_heroes:golden_rune_4",
+    "dragon_heroes:fate_mirror"
+   ],
+   "runes": 4000,
+   "guide": "cast",
+   "mod": "dragon_realms",
+   "scene": "home",
+   "say": [
+    "c"
+   ],
+   "done": []
+  }
+ ],
+ "scenes": [
+  {
+   "id": "casilda",
+   "who": "casilda",
+   "nodes": {
+    "start": {
+     "choices": [
+      {
+       "to": "forty"
+      },
+      {
+       "to": "stairs"
+      }
+     ]
+    },
+    "stairs": {
+     "choices": [
+      {
+       "to": "forty"
+      }
+     ]
+    },
+    "forty": {
+     "choices": [
+      {
+       "to": "yes"
+      },
+      {
+       "to": "pay"
+      },
+      {
+       "to": "why"
+      }
+     ]
+    },
+    "pay": {
+     "choices": [
+      {
+       "to": "yes"
+      },
+      {
+       "to": "yes"
+      }
+     ]
+    },
+    "why": {
+     "choices": [
+      {
+       "to": "yes"
+      },
+      {
+       "to": "yes"
+      }
+     ]
+    },
+    "yes": {}
+   }
+  },
+  {
+   "id": "lope",
+   "who": "lope",
+   "nodes": {
+    "start": {
+     "choices": [
+      {
+       "to": "upside"
+      },
+      {
+       "to": "sent"
+      },
+      {
+       "to": "north"
+      }
+     ]
+    },
+    "upside": {
+     "choices": [
+      {
+       "to": "saw"
+      }
+     ]
+    },
+    "sent": {
+     "choices": [
+      {
+       "to": "saw"
+      }
+     ]
+    },
+    "north": {
+     "choices": [
+      {
+       "to": "saw"
+      }
+     ]
+    },
+    "saw": {
+     "choices": [
+      {
+       "to": "time"
+      },
+      {
+       "to": "went"
+      }
+     ]
+    },
+    "time": {
+     "choices": [
+      {
+       "to": "went"
+      }
+     ]
+    },
+    "went": {}
+   }
+  },
+  {
+   "id": "clock",
+   "who": "clock",
+   "nodes": {
+    "start": {
+     "choices": [
+      {
+       "to": "me"
+      },
+      {
+       "to": "casilda"
+      },
+      {
+       "to": "me"
+      }
+     ]
+    },
+    "casilda": {
+     "choices": [
+      {
+       "to": "me"
+      }
+     ]
+    },
+    "me": {
+     "choices": [
+      {
+       "to": "hours"
+      },
+      {
+       "to": "bait"
+      }
+     ]
+    },
+    "bait": {
+     "choices": [
+      {
+       "to": "hours"
+      }
+     ]
+    },
+    "hours": {
+     "choices": [
+      {
+       "to": "which"
+      },
+      {
+       "to": "all"
+      }
+     ]
+    },
+    "which": {
+     "choices": [
+      {
+       "to": "stop"
+      },
+      {
+       "to": "sorry"
+      }
+     ]
+    },
+    "all": {
+     "choices": [
+      {
+       "to": "stop"
+      },
+      {
+       "to": "sorry"
+      }
+     ]
+    },
+    "sorry": {},
+    "stop": {}
+   }
+  },
+  {
+   "id": "twin",
+   "who": "casilda",
+   "nodes": {
+    "start": {
+     "choices": [
+      {
+       "to": "guess"
+      },
+      {
+       "to": "guess"
+      }
+     ]
+    },
+    "guess": {
+     "choices": [
+      {
+       "to": "mill"
+      },
+      {
+       "to": "before"
+      }
+     ]
+    },
+    "before": {
+     "choices": [
+      {
+       "to": "mill"
+      }
+     ]
+    },
+    "mill": {
+     "choices": [
+      {
+       "to": "now"
+      },
+      {
+       "to": "help"
+      }
+     ]
+    },
+    "help": {
+     "choices": [
+      {
+       "to": "now"
+      }
+     ]
+    },
+    "now": {}
+   }
+  },
+  {
+   "id": "egg",
+   "who": "lope",
+   "nodes": {
+    "start": {
+     "choices": [
+      {
+       "to": "how"
+      },
+      {
+       "to": "pick"
+      }
+     ]
+    },
+    "how": {
+     "choices": [
+      {
+       "to": "pick"
+      }
+     ]
+    },
+    "pick": {
+     "choices": [
+      {
+       "to": "bye",
+       "do": "egg:dragonegg_red"
+      },
+      {
+       "to": "bye",
+       "do": "egg:dragonegg_blue"
+      },
+      {
+       "to": "bye",
+       "do": "egg:dragonegg_electric"
+      },
+      {
+       "to": "bye",
+       "do": "egg:dragonegg_turquoise|iceandfire:dragonegg_blue"
+      },
+      {
+       "to": "bye",
+       "do": "egg:dragonegg_verdant|iceandfire:dragonegg_green"
+      },
+      {
+       "to": "bye",
+       "do": "egg:dragonegg_granite|iceandfire:dragonegg_bronze"
+      },
+      {
+       "to": "bye",
+       "do": "egg:dragonegg_zephyr|iceandfire:dragonegg_white"
+      }
+     ]
+    },
+    "bye": {}
+   }
+  },
+  {
+   "id": "under",
+   "who": "lope",
+   "where": "dragon_deep:echo",
+   "nodes": {
+    "start": {
+     "choices": [
+      {
+       "to": "well"
+      },
+      {
+       "to": "echo"
+      }
+     ]
+    },
+    "well": {
+     "choices": [
+      {
+       "to": "echo"
+      }
+     ]
+    },
+    "echo": {
+     "choices": [
+      {
+       "to": "who"
+      },
+      {
+       "to": "noise"
+      }
+     ]
+    },
+    "who": {
+     "choices": [
+      {
+       "to": "noise"
+      }
+     ]
+    },
+    "noise": {
+     "choices": [
+      {
+       "to": "stay"
+      },
+      {
+       "to": "stay"
+      }
+     ]
+    },
+    "stay": {}
+   }
+  },
+  {
+   "id": "listen",
+   "who": "clock",
+   "nodes": {
+    "start": {
+     "choices": [
+      {
+       "to": "ear"
+      },
+      {
+       "to": "name"
+      }
+     ]
+    },
+    "name": {
+     "choices": [
+      {
+       "to": "ear"
+      }
+     ]
+    },
+    "ear": {
+     "choices": [
+      {
+       "to": "heard"
+      }
+     ]
+    },
+    "heard": {
+     "choices": [
+      {
+       "to": "glad"
+      },
+      {
+       "to": "fault"
+      },
+      {
+       "to": "now"
+      }
+     ]
+    },
+    "glad": {
+     "choices": [
+      {
+       "to": "now"
+      }
+     ]
+    },
+    "fault": {
+     "choices": [
+      {
+       "to": "now"
+      }
+     ]
+    },
+    "now": {
+     "by": "scene.home+1",
+     "choices": [
+      {
+       "to": "end"
+      }
+     ]
+    },
+    "end": {}
+   }
+  },
+  {
+   "id": "white",
+   "who": "lope",
+   "where": "dragon_aether:aether",
+   "nodes": {
+    "start": {
+     "choices": [
+      {
+       "to": "place"
+      },
+      {
+       "to": "silver"
+      }
+     ]
+    },
+    "place": {
+     "choices": [
+      {
+       "to": "silver"
+      }
+     ]
+    },
+    "silver": {
+     "choices": [
+      {
+       "to": "sun"
+      }
+     ]
+    },
+    "sun": {
+     "choices": [
+      {
+       "to": "guard"
+      }
+     ]
+    },
+    "guard": {
+     "choices": [
+      {
+       "to": "stay"
+      },
+      {
+       "to": "stay"
+      }
+     ]
+    },
+    "stay": {}
+   }
+  },
+  {
+   "id": "truce",
+   "who": "clock",
+   "nodes": {
+    "start": {
+     "choices": [
+      {
+       "to": "told"
+      },
+      {
+       "to": "fine"
+      }
+     ]
+    },
+    "told": {
+     "choices": [
+      {
+       "to": "watch"
+      }
+     ]
+    },
+    "fine": {
+     "choices": [
+      {
+       "to": "watch"
+      }
+     ]
+    },
+    "watch": {
+     "choices": [
+      {
+       "to": "yes",
+       "do": "mercy:1"
+      },
+      {
+       "to": "her",
+       "do": "mercy:2"
+      },
+      {
+       "to": "later",
+       "do": "mercy:3"
+      }
+     ]
+    },
+    "yes": {},
+    "her": {},
+    "later": {}
+   }
+  },
+  {
+   "id": "home",
+   "who": "casilda",
+   "nodes": {
+    "start": {
+     "choices": [
+      {
+       "to": "anselmo"
+      },
+      {
+       "to": "over"
+      }
+     ]
+    },
+    "over": {
+     "choices": [
+      {
+       "to": "anselmo"
+      }
+     ]
+    },
+    "anselmo": {
+     "by": "mercy",
+     "choices": [
+      {
+       "to": "time"
+      }
+     ]
+    },
+    "time": {
+     "choices": [
+      {
+       "to": "end"
+      },
+      {
+       "to": "end"
+      }
+     ]
+    },
+    "end": {}
+   }
+  }
+ ]
+}

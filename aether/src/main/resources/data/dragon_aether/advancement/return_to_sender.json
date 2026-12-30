@@ -1,0 +1,23 @@
+{
+ "parent": "dragon_aether:root",
+ "display": {
+  "icon": {
+   "id": "dragon_aether:frost_charge"
+  },
+  "title": {
+   "translate": "advancement.dragon_aether.return_to_sender"
+  },
+  "description": {
+   "translate": "advancement.dragon_aether.return_to_sender.desc"
+  },
+  "frame": "challenge"
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "rewards": {
+  "experience": 50
+ }
+}

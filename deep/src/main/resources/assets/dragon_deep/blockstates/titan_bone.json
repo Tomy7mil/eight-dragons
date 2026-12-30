@@ -1,0 +1,16 @@
+{
+ "variants": {
+  "axis=x": {
+   "model": "dragon_deep:block/titan_bone_horizontal",
+   "x": 90,
+   "y": 90
+  },
+  "axis=y": {
+   "model": "dragon_deep:block/titan_bone"
+  },
+  "axis=z": {
+   "model": "dragon_deep:block/titan_bone_horizontal",
+   "x": 90
+  }
+ }
+}

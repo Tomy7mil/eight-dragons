@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "part=shaft": {
+      "model": "olympus_wrath:block/runestone_column_shaft"
+    },
+    "part=base": {
+      "model": "olympus_wrath:block/runestone_column_base"
+    },
+    "part=capital": {
+      "model": "olympus_wrath:block/runestone_column_capital"
+    },
+    "part=whole": {
+      "model": "olympus_wrath:block/runestone_column_whole"
+    }
+  }
+}

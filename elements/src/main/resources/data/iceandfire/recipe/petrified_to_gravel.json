@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "#iceandfire:petrified_blocks",
+    "#iceandfire:petrified_blocks",
+    "#iceandfire:petrified_blocks",
+    "#iceandfire:petrified_blocks",
+    "#iceandfire:petrified_blocks",
+    "#iceandfire:petrified_blocks",
+    "#iceandfire:petrified_blocks",
+    "#iceandfire:petrified_blocks",
+    "#iceandfire:petrified_blocks"
+  ],
+  "result": {
+    "id": "minecraft:gravel"
+  }
+}

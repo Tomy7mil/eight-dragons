@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "olympus_wrath:chimera_breath",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:hephaestus_hammer",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:ares_sword",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:typhon_heart",
+      "required": false
+    }
+  ]
+}

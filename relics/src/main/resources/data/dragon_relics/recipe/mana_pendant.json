@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "MMM",
+    "M M",
+    " G "
+  ],
+  "key": {
+    "M": "minecraft:gold_ingot",
+    "G": "iceandfire:sapphire_gem"
+  },
+  "result": {
+    "id": "dragon_relics:mana_pendant"
+  }
+}

@@ -1,0 +1,57 @@
+<item><iceandfire:dragonscales_cirrus,iceandfire:dragonscales_dusk,iceandfire:dragonscales_zephyr,iceandfire:dragonscales_tempest 0 208 16 0.5>
+<item><iceandfire:dragonbone 0 226 16 0.5>
+<item><iceandfire:wind_dragon_blood 0 244 16 0.5>
+<item><iceandfire:wind_dragon_heart 0 262 16 0.5>
+<item><iceandfire:wind_dragon_flesh 0 280 16 0.5>
+<item><iceandfire:dragon_skull_wind 0 298 16 0.5>
+<item><iceandfire:breeze_lily 0 316 16 0.5>
+<item><iceandfire:wind_stew 0 334 16 0.5>
+<item><iceandfire:summoning_crystal_wind 0 352 16 0.5>
+<item><iceandfire:armor_cirrus_helmet,iceandfire:armor_dusk_helmet,iceandfire:armor_zephyr_helmet,iceandfire:armor_tempest_helmet 0 208 35 0.5>
+<item><iceandfire:armor_cirrus_chestplate,iceandfire:armor_dusk_chestplate,iceandfire:armor_zephyr_chestplate,iceandfire:armor_tempest_chestplate 0 226 35 0.5>
+<item><iceandfire:armor_cirrus_leggings,iceandfire:armor_dusk_leggings,iceandfire:armor_zephyr_leggings,iceandfire:armor_tempest_leggings 0 244 35 0.5>
+<item><iceandfire:armor_cirrus_boots,iceandfire:armor_dusk_boots,iceandfire:armor_zephyr_boots,iceandfire:armor_tempest_boots 0 262 35 0.5>
+<item><iceandfire:dragonbone_sword_wind 0 280 35 0.5>
+<item><iceandfire:dragonsteel_wind_ingot 0 298 35 0.5>
+<item><iceandfire:dragonsteel_wind_sword 0 316 35 0.5>
+<item><iceandfire:dragonforge_wind_core 0 334 35 0.5>
+<item><iceandfire:dragonforge_wind_brick 0 352 35 0.5>
+§lWhat is left.§r A body gives
+scales, bones, flesh, a heart and
+the skull to an empty hand. The
+blood is taken with bottles, before
+one gets to the heart.
+
+Its flesh gives speed and lets you
+fall like a feather.
+
+§lWith its blood,§r weapons of bone
+leave adrift and throw into the
+air.
+
+Its lily, that of the breeze, grows
+in meadows, cherry groves and
+windswept hills.
+
+
+
+
+
+
+
+
+
+§lFour pieces§r of its armour give
+25% more damage with its element,
+half of what you take from it, and
+also: you jump higher, falls do not
+hurt you and nothing leaves you
+adrift.
+
+§lIts forge§r asks for bricks of its
+scales and for its own breath. Out
+of iron and its blood comes
+dragonsteel.
+
+§lIts mausoleum§r is a white hall on
+arches.

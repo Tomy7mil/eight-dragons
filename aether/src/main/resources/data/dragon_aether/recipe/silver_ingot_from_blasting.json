@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:blasting",
+ "category": "misc",
+ "ingredient": "dragon_aether:aether_silver_ore",
+ "result": {
+  "id": "iceandfire:silver_ingot"
+ },
+ "experience": 1.0,
+ "cookingtime": 200
+}

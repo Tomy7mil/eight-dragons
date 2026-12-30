@@ -1,0 +1,9 @@
+{
+  "parent": "olympus_wrath:block/pedestal",
+  "textures": {
+    "mould": "olympus_wrath:block/runestone_moulding",
+    "marble": "olympus_wrath:block/polished_runestone",
+    "side": "olympus_wrath:block/runestone_frieze",
+    "particle": "olympus_wrath:block/polished_runestone"
+  }
+}

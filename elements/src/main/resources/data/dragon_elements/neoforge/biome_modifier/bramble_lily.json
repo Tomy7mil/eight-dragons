@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#dragon_elements:has_bramble_lily",
+  "features": "dragon_elements:bramble_lily",
+  "step": "vegetal_decoration"
+}

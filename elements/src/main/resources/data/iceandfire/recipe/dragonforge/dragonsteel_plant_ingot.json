@@ -1,0 +1,10 @@
+{
+  "type": "iceandfire:dragonforge",
+  "dragonType": "plant",
+  "cookTime": 1000,
+  "input": "minecraft:iron_ingot",
+  "blood": "iceandfire:plant_dragon_blood",
+  "result": {
+    "id": "iceandfire:dragonsteel_plant_ingot"
+  }
+}

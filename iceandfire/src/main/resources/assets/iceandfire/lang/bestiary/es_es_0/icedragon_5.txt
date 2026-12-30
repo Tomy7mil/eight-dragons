@@ -1,0 +1,56 @@
+<item><iceandfire:dragonscales_blue,iceandfire:dragonscales_white,iceandfire:dragonscales_sapphire,iceandfire:dragonscales_silver 0 208 16 0.5>
+<item><iceandfire:dragonbone 0 226 16 0.5>
+<item><iceandfire:ice_dragon_blood 0 244 16 0.5>
+<item><iceandfire:ice_dragon_heart 0 262 16 0.5>
+<item><iceandfire:ice_dragon_flesh 0 280 16 0.5>
+<item><iceandfire:dragon_skull_ice 0 298 16 0.5>
+<item><iceandfire:frost_lily 0 316 16 0.5>
+<item><iceandfire:frost_stew 0 334 16 0.5>
+<item><iceandfire:summoning_crystal_ice 0 352 16 0.5>
+<item><iceandfire:armor_blue_helmet,iceandfire:armor_white_helmet,iceandfire:armor_sapphire_helmet,iceandfire:armor_silver_helmet 0 208 35 0.5>
+<item><iceandfire:armor_blue_chestplate,iceandfire:armor_white_chestplate,iceandfire:armor_sapphire_chestplate,iceandfire:armor_silver_chestplate 0 226 35 0.5>
+<item><iceandfire:armor_blue_leggings,iceandfire:armor_white_leggings,iceandfire:armor_sapphire_leggings,iceandfire:armor_silver_leggings 0 244 35 0.5>
+<item><iceandfire:armor_blue_boots,iceandfire:armor_white_boots,iceandfire:armor_sapphire_boots,iceandfire:armor_silver_boots 0 262 35 0.5>
+<item><iceandfire:dragonbone_sword_ice 0 280 35 0.5>
+<item><iceandfire:dragonsteel_ice_ingot 0 298 35 0.5>
+<item><iceandfire:dragonsteel_ice_sword 0 316 35 0.5>
+<item><iceandfire:dragonforge_ice_core 0 334 35 0.5>
+<item><iceandfire:dragonforge_ice_brick 0 352 35 0.5>
+§lDónde viven.§r En todo lo helado:
+llanuras, playas, ríos, taigas,
+montañas y mares. Los nidos de
+los jóvenes están a la vista,
+sobre un corro de tierra helada.
+
+Las cuevas, no: están muy hondas,
+donde empieza la pizarra
+profunda, y por fuera nada las
+delata. La mitad las guarda un
+macho, y esos no tienen huevo.
+
+Come también pescado, y nada
+bien.
+
+§lVence§r al agua y a la planta.
+§lTeme§r al fuego y al viento.
+
+
+
+
+
+
+
+
+§lCon su sangre,§r las armas de
+hueso congelan al enemigo. Su
+carne te deja casi parado. Su
+lirio crece en tierras nevadas.
+
+§lCuatro piezas§r de su armadura
+dan un 25 % más de daño con su
+elemento, la mitad del que recibes
+de él, y además nada te congela ni
+te frena.
+
+§lSu mausoleo§r es el de los
+Terrores, bajo la nieve.

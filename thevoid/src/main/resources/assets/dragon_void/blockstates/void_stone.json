@@ -1,0 +1,21 @@
+{
+ "variants": {
+  "": [
+   {
+    "model": "dragon_void:block/void_stone"
+   },
+   {
+    "model": "dragon_void:block/void_stone",
+    "y": 90
+   },
+   {
+    "model": "dragon_void:block/void_stone",
+    "y": 180
+   },
+   {
+    "model": "dragon_void:block/void_stone",
+    "y": 270
+   }
+  ]
+ }
+}

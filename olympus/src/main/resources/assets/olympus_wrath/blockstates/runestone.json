@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "olympus_wrath:block/runestone"
+      },
+      {
+        "model": "olympus_wrath:block/runestone",
+        "y": 180
+      }
+    ]
+  }
+}

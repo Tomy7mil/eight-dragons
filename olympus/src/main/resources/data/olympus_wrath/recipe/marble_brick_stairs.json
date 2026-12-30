@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "X  ",
+    "XX ",
+    "XXX"
+  ],
+  "key": {
+    "X": "olympus_wrath:marble_bricks"
+  },
+  "result": {
+    "id": "olympus_wrath:marble_brick_stairs",
+    "count": 4
+  }
+}

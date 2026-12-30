@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "iceandfire:mausoleum_water_bricks",
+  "result": {
+    "id": "iceandfire:mausoleum_water_carved"
+  }
+}

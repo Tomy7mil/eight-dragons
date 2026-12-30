@@ -1,0 +1,36 @@
+<image><drawings_hatchlings.png 46 60 103 0 102 53 1>
+<link><12.2 135.9 168 22 dragoneggs>
+<text><207.9 163 0.945 2A7396 0 §lTodo lo que vale>
+<item><minecraft:water_bucket 0 166 139 0.625>
+Seis minutos después el hielo se
+rompió y había una cría en el
+charco.
+
+
+
+
+
+
+
+
+
+Lo que come y cómo crece está
+en «Huevos y crías».
+
+
+
+
+
+
+§lDónde:§r en un bloque de agua. El
+hielo lo pone él, casi siempre en
+menos de un minuto.
+
+§lCuánto:§r seis minutos desde que
+se hiela, con alguien cerca.
+
+§lNo rompas el hielo:§r el huevo
+vuelve, pero empieza de cero.
+
+§lNo le sirven:§r la nieve ni el hielo
+que ya estaba.

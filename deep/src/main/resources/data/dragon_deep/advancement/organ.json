@@ -1,0 +1,28 @@
+{
+ "parent": "dragon_deep:root",
+ "display": {
+  "icon": {
+   "id": "dragon_deep:singing_crystal"
+  },
+  "title": {
+   "translate": "advancement.dragon_deep.organ"
+  },
+  "description": {
+   "translate": "advancement.dragon_deep.organ.desc"
+  },
+  "frame": "goal"
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "requirements": [
+  [
+   "done"
+  ]
+ ],
+ "rewards": {
+  "experience": 100
+ }
+}

@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:block/cross",
+ "textures": {
+  "cross": "dragon_deep:block/pale_reed"
+ }
+}

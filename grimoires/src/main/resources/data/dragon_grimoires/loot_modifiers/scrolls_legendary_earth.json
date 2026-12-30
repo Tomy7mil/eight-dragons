@@ -1,0 +1,8 @@
+{
+  "type": "dragon_grimoires:add_scrolls",
+  "tier": 3,
+  "school": "earth",
+  "tables": {
+    "iceandfire:chest/earth_dragon_female_cave": 0.2
+  }
+}

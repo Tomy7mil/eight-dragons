@@ -1,0 +1,11 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "group": "netherite_ingot",
+ "ingredients": [
+  "dragon_aether:aetherite_block"
+ ],
+ "result": {
+  "count": 9,
+  "id": "dragon_aether:aetherite_ingot"
+ }
+}

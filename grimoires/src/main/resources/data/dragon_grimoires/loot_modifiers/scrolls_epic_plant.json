@@ -1,0 +1,10 @@
+{
+  "type": "dragon_grimoires:add_scrolls",
+  "tier": 2,
+  "school": "plant",
+  "tables": {
+    "iceandfire:chest/plant_dragon_male_cave": 0.3,
+    "iceandfire:chest/plant_dragon_female_cave": 0.8,
+    "iceandfire:chest/plant_dragon_roost": 0.12
+  }
+}

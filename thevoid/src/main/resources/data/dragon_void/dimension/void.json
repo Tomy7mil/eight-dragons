@@ -1,0 +1,13 @@
+{
+ "type": "dragon_void:void",
+ "generator": {
+  "type": "minecraft:flat",
+  "settings": {
+   "structure_overrides": [],
+   "layers": [],
+   "lakes": false,
+   "features": false,
+   "biome": "dragon_void:nothing"
+  }
+ }
+}

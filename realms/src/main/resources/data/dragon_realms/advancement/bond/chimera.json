@@ -1,0 +1,26 @@
+{
+  "parent": "dragon_realms:bond/child",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "dragon_realms:toy_bear"
+    },
+    "title": {
+      "translate": "advancement.dragon_realms.bond.chimera"
+    },
+    "description": {
+      "translate": "advancement.dragon_realms.bond.chimera.desc"
+    },
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

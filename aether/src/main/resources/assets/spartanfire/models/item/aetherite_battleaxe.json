@@ -1,0 +1,7 @@
+{
+ "parent": "spartan_weaponry_unofficial:item/base/battleaxe",
+ "textures": {
+  "coating": "spartan_weaponry_unofficial:item/coating/battleaxe",
+  "layer0": "spartanfire:item/aetherite_battleaxe"
+ }
+}

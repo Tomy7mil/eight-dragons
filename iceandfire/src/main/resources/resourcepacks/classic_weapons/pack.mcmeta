@@ -1,0 +1,13 @@
+{
+  "pack": {
+    "description": "Weapon textures from before the 32x32 redesign",
+    "min_format": [
+      104,
+      0
+    ],
+    "max_format": [
+      104,
+      0
+    ]
+  }
+}

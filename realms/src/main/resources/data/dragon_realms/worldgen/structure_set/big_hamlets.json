@@ -1,0 +1,54 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 918273644,
+    "spacing": 46,
+    "separation": 24
+  },
+  "structures": [
+    {
+      "structure": "dragon_realms:big_hamlet_human",
+      "weight": 2
+    },
+    {
+      "structure": "dragon_realms:big_hamlet_elf",
+      "weight": 3
+    },
+    {
+      "structure": "dragon_realms:big_hamlet_dwarf",
+      "weight": 4
+    },
+    {
+      "structure": "dragon_realms:big_hamlet_orc",
+      "weight": 3
+    },
+    {
+      "structure": "dragon_realms:big_hamlet_dragonborn",
+      "weight": 4
+    },
+    {
+      "structure": "dragon_realms:big_hamlet_feline",
+      "weight": 4
+    },
+    {
+      "structure": "dragon_realms:big_hamlet_lycan",
+      "weight": 4
+    },
+    {
+      "structure": "dragon_realms:big_hamlet_tiefling",
+      "weight": 4
+    },
+    {
+      "structure": "dragon_realms:big_hamlet_fae",
+      "weight": 4
+    },
+    {
+      "structure": "dragon_realms:big_hamlet_revenant",
+      "weight": 4
+    },
+    {
+      "structure": "dragon_realms:big_hamlet_stonekin",
+      "weight": 3
+    }
+  ]
+}

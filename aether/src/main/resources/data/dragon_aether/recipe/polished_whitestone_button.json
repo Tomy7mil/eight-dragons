@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "redstone",
+ "ingredients": [
+  "dragon_aether:polished_whitestone"
+ ],
+ "result": {
+  "id": "dragon_aether:polished_whitestone_button"
+ }
+}

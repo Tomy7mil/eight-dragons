@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "key": {
+  "#": [
+   "dragon_aether:chiseled_sky_basalt",
+   "dragon_aether:sky_basalt_block",
+   "dragon_aether:sky_basalt_pillar"
+  ]
+ },
+ "pattern": [
+  "###"
+ ],
+ "result": {
+  "count": 6,
+  "id": "dragon_aether:sky_basalt_slab"
+ }
+}

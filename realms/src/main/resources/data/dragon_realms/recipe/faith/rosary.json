@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "KKK",
+    "K K",
+    " G "
+  ],
+  "key": {
+    "K": "minecraft:string",
+    "G": "minecraft:gold_ingot"
+  },
+  "result": {
+    "id": "dragon_realms:rosary",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "dragon_grimoires:codex_upgrade",
+  "category": "misc",
+  "pattern": [
+    "MIM",
+    "MBM",
+    "MIM"
+  ],
+  "key": {
+    "M": "minecraft:gold_ingot",
+    "I": "dragon_grimoires:arcane_ink",
+    "B": "dragon_grimoires:leather_codex"
+  },
+  "result": {
+    "id": "dragon_grimoires:gilded_codex"
+  }
+}

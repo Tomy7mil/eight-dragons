@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "iceandfire:water_dragon_blood",
+    "minecraft:ender_pearl",
+    "minecraft:diamond",
+    "minecraft:emerald"
+  ],
+  "result": {
+    "id": "iceandfire:summoning_crystal_water",
+    "count": 1
+  }
+}

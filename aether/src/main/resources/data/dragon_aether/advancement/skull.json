@@ -1,0 +1,27 @@
+{
+ "parent": "dragon_aether:rod",
+ "display": {
+  "icon": {
+   "id": "dragon_aether:hoar_skull"
+  },
+  "title": {
+   "translate": "advancement.dragon_aether.skull"
+  },
+  "description": {
+   "translate": "advancement.dragon_aether.skull.desc"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "has": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "dragon_aether:hoar_skull"
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "group": "bark",
+ "key": {
+  "#": "dragon_aether:stripped_dawn_stem"
+ },
+ "pattern": [
+  "##",
+  "##"
+ ],
+ "result": {
+  "count": 3,
+  "id": "dragon_aether:stripped_dawn_hyphae"
+ }
+}

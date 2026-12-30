@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "X",
+    "X",
+    "X"
+  ],
+  "key": {
+    "X": "olympus_wrath:polished_runestone"
+  },
+  "result": {
+    "id": "olympus_wrath:runestone_column",
+    "count": 3
+  }
+}

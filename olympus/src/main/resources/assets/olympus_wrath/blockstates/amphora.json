@@ -1,0 +1,104 @@
+{
+  "variants": {
+    "full=false,shape=0": [
+      {
+        "model": "olympus_wrath:block/amphora_0",
+        "y": 0
+      },
+      {
+        "model": "olympus_wrath:block/amphora_0",
+        "y": 90
+      }
+    ],
+    "full=false,shape=1": [
+      {
+        "model": "olympus_wrath:block/amphora_1",
+        "y": 0
+      },
+      {
+        "model": "olympus_wrath:block/amphora_1",
+        "y": 90
+      }
+    ],
+    "full=false,shape=2": [
+      {
+        "model": "olympus_wrath:block/amphora_2",
+        "y": 0
+      },
+      {
+        "model": "olympus_wrath:block/amphora_2",
+        "y": 90
+      }
+    ],
+    "full=false,shape=3": [
+      {
+        "model": "olympus_wrath:block/amphora_3",
+        "y": 0
+      },
+      {
+        "model": "olympus_wrath:block/amphora_3",
+        "y": 90
+      }
+    ],
+    "full=false,shape=4": [
+      {
+        "model": "olympus_wrath:block/amphora_4",
+        "y": 0
+      },
+      {
+        "model": "olympus_wrath:block/amphora_4",
+        "y": 90
+      }
+    ],
+    "full=true,shape=0": [
+      {
+        "model": "olympus_wrath:block/amphora_0",
+        "y": 0
+      },
+      {
+        "model": "olympus_wrath:block/amphora_0",
+        "y": 90
+      }
+    ],
+    "full=true,shape=1": [
+      {
+        "model": "olympus_wrath:block/amphora_1",
+        "y": 0
+      },
+      {
+        "model": "olympus_wrath:block/amphora_1",
+        "y": 90
+      }
+    ],
+    "full=true,shape=2": [
+      {
+        "model": "olympus_wrath:block/amphora_2",
+        "y": 0
+      },
+      {
+        "model": "olympus_wrath:block/amphora_2",
+        "y": 90
+      }
+    ],
+    "full=true,shape=3": [
+      {
+        "model": "olympus_wrath:block/amphora_3",
+        "y": 0
+      },
+      {
+        "model": "olympus_wrath:block/amphora_3",
+        "y": 90
+      }
+    ],
+    "full=true,shape=4": [
+      {
+        "model": "olympus_wrath:block/amphora_4",
+        "y": 0
+      },
+      {
+        "model": "olympus_wrath:block/amphora_4",
+        "y": 90
+      }
+    ]
+  }
+}

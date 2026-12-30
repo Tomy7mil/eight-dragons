@@ -1,0 +1,43 @@
+<image><drawings_arcanedragon.png 15 22 284 92 168 60 1>
+<image><drawings_arcanedragon.png 82 155 453 92 30 30 1>
+<image><drawings_arcanedragon.png 254 13 0 169 72 52 1>
+
+
+
+
+
+
+
+§lIts breath§r is a straight beam of
+light. It hurts everyone in its way,
+goes through half of the
+enchantments and breaks the
+wards of those it touches.
+
+Its charge folds into a singularity.
+
+
+
+
+
+
+
+
+
+
+
+
+§lSingularities and stars.§r
+Singularities drag enemies in and
+burst without breaking a single
+block; stars chase them. Yours do
+not touch friends, villagers or
+cattle.
+
+§lBefore every breath§r its chest
+swells for a second. That is the
+moment to get away.
+
+§lOn the wheel§r it stands in the
+middle: it beats nobody and nobody
+beats it.

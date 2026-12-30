@@ -1,0 +1,10 @@
+{
+ "variants": {
+  "lit=true": {
+   "model": "dragon_deep:block/star_crystal"
+  },
+  "lit=false": {
+   "model": "dragon_deep:block/star_crystal_shut"
+  }
+ }
+}

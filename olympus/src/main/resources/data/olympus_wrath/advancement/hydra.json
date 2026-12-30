@@ -1,0 +1,31 @@
+{
+  "parent": "olympus_wrath:chimera",
+  "criteria": {
+    "beaten": {
+      "trigger": "olympus_wrath:defeated",
+      "conditions": {
+        "boss": "hydra"
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "olympus_wrath:hydra_trophy"
+    },
+    "title": {
+      "translate": "advancement.olympus_wrath.hydra"
+    },
+    "description": {
+      "translate": "advancement.olympus_wrath.hydra.desc"
+    },
+    "frame": "goal"
+  },
+  "requirements": [
+    [
+      "beaten"
+    ]
+  ],
+  "rewards": {
+    "experience": 250
+  }
+}

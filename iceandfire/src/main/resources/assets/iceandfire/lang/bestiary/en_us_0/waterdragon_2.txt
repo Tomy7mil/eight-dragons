@@ -1,0 +1,40 @@
+<image><drawings_waterdragon.png 15 22 262 100 169 66 1>
+<image><drawings_waterdragon.png 82 165 432 100 30 30 1>
+<image><drawings_waterdragon.png 254 13 0 177 72 52 1>
+
+
+
+
+
+
+
+
+§lIts breath§r is a jet under
+pressure. It pushes, puts out fire,
+turns lava into rock and soaks:
+whoever is soaked takes 25%
+more from ice and lightning.
+
+It also spits balls of water.
+
+
+
+
+
+
+
+
+
+
+
+§lThe whirlpool.§r From 50 days on
+it opens one under its prey: it
+drags in and then bursts. Swim out
+sideways.
+
+§lBefore every breath§r its chest
+swells for a second. That is the
+moment to get away.
+
+§lIt beats§r fire and earth. §lIt
+§lfears§r ice and lightning.

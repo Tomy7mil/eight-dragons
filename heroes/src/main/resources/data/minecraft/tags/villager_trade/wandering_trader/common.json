@@ -1,0 +1,16 @@
+{
+ "values": [
+  {
+   "id": "dragon_heroes:wandering_trader/common/arcane_ink",
+   "required": false
+  },
+  {
+   "id": "dragon_heroes:wandering_trader/common/escape_rope",
+   "required": false
+  },
+  {
+   "id": "dragon_heroes:wandering_trader/common/obol",
+   "required": false
+  }
+ ]
+}

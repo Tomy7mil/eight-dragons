@@ -1,0 +1,41 @@
+<image><drawings_winddragon.png 15 22 302 87 168 55 1>
+<image><drawings_winddragon.png 82 155 471 87 30 30 1>
+<image><drawings_winddragon.png 254 13 0 164 72 52 1>
+
+
+
+
+
+
+
+§lIts breath§r is a gale that drags
+you away and leaves you adrift:
+you float, hit weakly, and lightning
+and earth hurt you 25% more.
+
+Its balls of storm lift one off the
+ground.
+
+
+
+
+
+
+
+
+
+
+
+
+§lTornadoes.§r It lets go one, two
+or three that come after you. And
+if you come near, one beat of its
+wings sends you far: do not fight
+at the edge of anything.
+
+§lBefore every breath§r its chest
+swells for a second. That is the
+moment to get away.
+
+§lIt beats§r fire and ice. §lIt fears§r
+lightning and earth.

@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  " S ",
+  "SAS",
+  "LSL"
+ ],
+ "key": {
+  "S": "minecraft:stick",
+  "A": "minecraft:amethyst_shard",
+  "L": "minecraft:lapis_lazuli"
+ },
+ "result": {
+  "id": "dragon_arsenal:apprentice_ward"
+ }
+}

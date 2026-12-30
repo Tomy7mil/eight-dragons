@@ -1,0 +1,15 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "key": {
+  "#": "dragon_aether:sky_basalt_block"
+ },
+ "pattern": [
+  "##",
+  "##"
+ ],
+ "result": {
+  "count": 4,
+  "id": "dragon_aether:sky_basalt_bricks"
+ }
+}

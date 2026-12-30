@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "MMM",
+  "J J",
+  "M M"
+ ],
+ "key": {
+  "M": "#dragon_grimoires:plant_dragon_scales",
+  "J": "dragon_arsenal:plant_feathered_scaled_leather"
+ },
+ "result": {
+  "id": "dragon_arsenal:plant_archer_hide_leggings"
+ }
+}

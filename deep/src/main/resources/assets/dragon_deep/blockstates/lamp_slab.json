@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "type=bottom": {
+   "model": "dragon_deep:block/lamp_slab"
+  },
+  "type=double": {
+   "model": "dragon_deep:block/lamp_planks"
+  },
+  "type=top": {
+   "model": "dragon_deep:block/lamp_slab_top"
+  }
+ }
+}

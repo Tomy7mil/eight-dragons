@@ -1,0 +1,26 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 70438756,
+    "spacing": 38,
+    "separation": 15,
+    "exclusion_zone": {
+      "other_set": "olympus_wrath:trials",
+      "chunk_count": 7
+    }
+  },
+  "structures": [
+    {
+      "structure": "olympus_wrath:amphitheatre_of_ares",
+      "weight": 2
+    },
+    {
+      "structure": "olympus_wrath:mount_olympus",
+      "weight": 3
+    },
+    {
+      "structure": "olympus_wrath:mount_etna",
+      "weight": 2
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "dragon_realms:block/pact_stele"
+    },
+    "facing=east": {
+      "model": "dragon_realms:block/pact_stele",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "dragon_realms:block/pact_stele",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "dragon_realms:block/pact_stele",
+      "y": 270
+    }
+  }
+}

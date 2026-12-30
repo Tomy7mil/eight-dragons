@@ -1,0 +1,15 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "dragon_aether"
+  }
+ ],
+ "type": "minecraft:smithing_transform",
+ "addition": "#dragon_aether:aetherite_materials",
+ "base": "dragon_arsenal:diamond_ward",
+ "result": {
+  "id": "dragon_arsenal:aetherite_ward"
+ },
+ "template": "dragon_aether:aetherite_upgrade_smithing_template"
+}

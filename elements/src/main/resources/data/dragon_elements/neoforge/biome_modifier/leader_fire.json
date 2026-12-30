@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "dragon_dungeons"
+    }
+  ],
+  "type": "neoforge:add_spawns",
+  "biomes": "#iceandfire:structure_gen/mausoleum_fire",
+  "spawners": [
+    {
+      "type": "dragon_dungeons:rogue_mage",
+      "count": 1,
+      "weight": 4
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+ "model": {
+  "type": "minecraft:select",
+  "property": "minecraft:display_context",
+  "cases": [
+   {
+    "when": [
+     "thirdperson_righthand",
+     "thirdperson_lefthand",
+     "firstperson_righthand",
+     "firstperson_lefthand"
+    ],
+    "model": {
+     "type": "minecraft:condition",
+     "property": "minecraft:using_item",
+     "on_true": {
+      "type": "minecraft:special",
+      "base": "dragon_arsenal:item/grip_ward_block",
+      "model": {
+       "type": "olympus_wrath:held",
+       "rig": "dragon_arsenal:shield_plant_dragonsteel_ward"
+      }
+     },
+     "on_false": {
+      "type": "minecraft:special",
+      "base": "dragon_arsenal:item/grip_ward_hold",
+      "model": {
+       "type": "olympus_wrath:held",
+       "rig": "dragon_arsenal:shield_plant_dragonsteel_ward"
+      }
+     }
+    }
+   }
+  ],
+  "fallback": {
+   "type": "minecraft:model",
+   "model": "dragon_arsenal:item/plant_dragonsteel_ward"
+  }
+ }
+}

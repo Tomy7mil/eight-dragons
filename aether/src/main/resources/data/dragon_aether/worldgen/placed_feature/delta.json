@@ -1,0 +1,12 @@
+{
+ "feature": "dragon_aether:delta",
+ "placement": [
+  {
+   "type": "minecraft:count_on_every_layer",
+   "count": 34
+  },
+  {
+   "type": "minecraft:biome"
+  }
+ ]
+}

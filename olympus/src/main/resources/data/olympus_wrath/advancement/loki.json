@@ -1,0 +1,31 @@
+{
+  "parent": "olympus_wrath:garm",
+  "criteria": {
+    "beaten": {
+      "trigger": "olympus_wrath:defeated",
+      "conditions": {
+        "boss": "loki"
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "olympus_wrath:loki_trophy"
+    },
+    "title": {
+      "translate": "advancement.olympus_wrath.loki"
+    },
+    "description": {
+      "translate": "advancement.olympus_wrath.loki.desc"
+    },
+    "frame": "challenge"
+  },
+  "requirements": [
+    [
+      "beaten"
+    ]
+  ],
+  "rewards": {
+    "experience": 600
+  }
+}

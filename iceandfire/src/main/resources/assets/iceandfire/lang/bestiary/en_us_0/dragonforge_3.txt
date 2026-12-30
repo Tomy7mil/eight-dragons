@@ -1,0 +1,48 @@
+The result is a metal known
+as dragonsteel. Dragonsteel is
+one of the strongest and most
+versatile materials known to man.
+It can be made into tools, armor,
+and dragon armor.
+<item><iceandfire:dragonsteel_fire_sword 0 10 40 1>
+<item><iceandfire:dragonsteel_fire_pickaxe 0 26 40 1>
+<item><iceandfire:dragonsteel_fire_axe 0 42 40 1>
+<item><iceandfire:dragonsteel_fire_shovel 0 58 40 1>
+<item><iceandfire:dragonsteel_fire_hoe 0 74 40 1>
+<item><iceandfire:dragonsteel_fire_helmet 0 20 60 1>
+<item><iceandfire:dragonsteel_fire_chestplate 0 35 60 1>
+<item><iceandfire:dragonsteel_fire_leggings 0 50 60 1>
+<item><iceandfire:dragonsteel_fire_boots 0 65 60 1>
+
+
+
+
+
+
+
+
+Dragon forges can be built for the
+other elements too, each one with
+bricks of its scales. The steel then
+has the power of the dragon that
+lights the forge.
+<item><iceandfire:dragonforge_ice_brick,iceandfire:dragonforge_water_brick,iceandfire:dragonforge_plant_brick,iceandfire:dragonforge_wind_brick 0 70 4 1.5>
+<item><iceandfire:dragonforge_ice_input,iceandfire:dragonforge_water_input,iceandfire:dragonforge_plant_input,iceandfire:dragonforge_wind_input 0 90 4 1.5>
+<item><iceandfire:dragonforge_ice_core,iceandfire:dragonforge_water_core,iceandfire:dragonforge_plant_core,iceandfire:dragonforge_wind_core 0 110 4 1.5>
+
+
+
+
+
+
+Fire dragonsteel sets attackers
+aflame for up to 15 seconds and
+deals a large amount of knockback.
+Ice dragonsteel freezes targets
+into a giant block of ice. The rest
+do what the blood of their element
+does, but stronger and for longer.
+All can dispatch a large dragon.
+Dragonsteel armor also provides
+increased protection against
+dragon breath attacks.

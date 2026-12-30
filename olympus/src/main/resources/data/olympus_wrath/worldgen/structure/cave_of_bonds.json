@@ -1,0 +1,7 @@
+{
+  "type": "olympus_wrath:lair",
+  "lair": "cave_of_bonds",
+  "biomes": "#olympus_wrath:has_structure/cave_of_bonds",
+  "spawn_overrides": {},
+  "step": "top_layer_modification"
+}

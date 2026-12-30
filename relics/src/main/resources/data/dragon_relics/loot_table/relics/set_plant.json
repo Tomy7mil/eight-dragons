@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:plant_ring"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:plant_bracelet"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:plant_necklace"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:plant_belt"
+        }
+      ]
+    }
+  ]
+}

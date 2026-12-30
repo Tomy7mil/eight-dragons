@@ -1,0 +1,74 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 918273647,
+    "spacing": 16,
+    "separation": 7
+  },
+  "structures": [
+    {
+      "structure": "dragon_realms:wayside_shrine",
+      "weight": 6
+    },
+    {
+      "structure": "dragon_realms:watchtower",
+      "weight": 5
+    },
+    {
+      "structure": "dragon_realms:ruined_chapel",
+      "weight": 5
+    },
+    {
+      "structure": "dragon_realms:bandit_camp",
+      "weight": 9
+    },
+    {
+      "structure": "dragon_realms:ruin_human",
+      "weight": 2
+    },
+    {
+      "structure": "dragon_realms:ruin_elf",
+      "weight": 2
+    },
+    {
+      "structure": "dragon_realms:ruin_dwarf",
+      "weight": 2
+    },
+    {
+      "structure": "dragon_realms:ruin_orc",
+      "weight": 2
+    },
+    {
+      "structure": "dragon_realms:ruin_dragonborn",
+      "weight": 2
+    },
+    {
+      "structure": "dragon_realms:ruin_feline",
+      "weight": 2
+    },
+    {
+      "structure": "dragon_realms:ruin_lycan",
+      "weight": 2
+    },
+    {
+      "structure": "dragon_realms:ruin_tiefling",
+      "weight": 2
+    },
+    {
+      "structure": "dragon_realms:ruin_fae",
+      "weight": 2
+    },
+    {
+      "structure": "dragon_realms:ruin_revenant",
+      "weight": 2
+    },
+    {
+      "structure": "dragon_realms:ruin_stonekin",
+      "weight": 2
+    },
+    {
+      "structure": "dragon_realms:ruin_triton",
+      "weight": 2
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "olympus_wrath:block/pine_shingles",
+    "top": "olympus_wrath:block/pine_shingles",
+    "side": "olympus_wrath:block/pine_shingles"
+  }
+}

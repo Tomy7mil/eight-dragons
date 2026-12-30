@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/cube_bottom_top",
+ "textures": {
+  "top": "dragon_deep:block/murmur_moss_top",
+  "side": "dragon_deep:block/murmur_moss_side",
+  "bottom": "dragon_deep:block/echo_soil"
+ }
+}

@@ -1,0 +1,76 @@
+{
+  "values": [
+    {
+      "id": "dragon_dungeons:bone_guard",
+      "required": false
+    },
+    {
+      "id": "dragon_dungeons:ghoul",
+      "required": false
+    },
+    {
+      "id": "dragon_dungeons:necromancer",
+      "required": false
+    },
+    {
+      "id": "dragon_dungeons:frost_knight",
+      "required": false
+    },
+    {
+      "id": "dragon_dungeons:ice_wraith",
+      "required": false
+    },
+    {
+      "id": "dragon_dungeons:thornling",
+      "required": false
+    },
+    {
+      "id": "dragon_dungeons:root_shaman",
+      "required": false
+    },
+    {
+      "id": "dragon_dungeons:royal_mummy",
+      "required": false
+    },
+    {
+      "id": "dragon_dungeons:scorpion",
+      "required": false
+    },
+    {
+      "id": "dragon_dungeons:slag_golem",
+      "required": false
+    },
+    {
+      "id": "dragon_dungeons:forge_imp",
+      "required": false
+    },
+    {
+      "id": "dragon_dungeons:void_stalker",
+      "required": false
+    },
+    {
+      "id": "dragon_dungeons:watcher",
+      "required": false
+    },
+    {
+      "id": "dragon_dungeons:abyssal_guard",
+      "required": false
+    },
+    {
+      "id": "dragon_dungeons:living_armor",
+      "required": false
+    },
+    {
+      "id": "dragon_dungeons:gargoyle",
+      "required": false
+    },
+    {
+      "id": "dragon_dungeons:rogue_mage",
+      "required": false
+    },
+    {
+      "id": "dragon_dungeons:mimic",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "olympus_wrath:medusa_head",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:arachne_spindle",
+      "required": false
+    }
+  ]
+}

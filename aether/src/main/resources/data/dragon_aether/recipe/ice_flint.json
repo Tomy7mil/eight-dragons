@@ -1,0 +1,11 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "minecraft:flint",
+  "minecraft:packed_ice"
+ ],
+ "result": {
+  "id": "dragon_aether:ice_flint"
+ }
+}

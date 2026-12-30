@@ -1,0 +1,14 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 70475448,
+    "spacing": 52,
+    "separation": 20
+  },
+  "structures": [
+    {
+      "structure": "olympus_wrath:valhalla",
+      "weight": 1
+    }
+  ]
+}

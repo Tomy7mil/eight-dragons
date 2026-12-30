@@ -1,0 +1,21 @@
+{
+ "display": {
+  "icon": {
+   "id": "dragon_void:void_shard"
+  },
+  "title": {
+   "translate": "advancements.dragon_void.root.title"
+  },
+  "description": {
+   "translate": "advancements.dragon_void.root.description"
+  },
+  "frame": "task",
+  "hidden": true,
+  "background": "dragon_void:block/void_stone"
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

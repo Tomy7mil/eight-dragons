@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    " T ",
+    "TGT",
+    " T "
+  ],
+  "key": {
+    "T": "minecraft:mossy_cobblestone",
+    "G": "minecraft:glowstone_dust"
+  },
+  "result": {
+    "id": "dragon_realms:shrine_circle",
+    "count": 1
+  }
+}

@@ -1,0 +1,21 @@
+{
+ "variants": {
+  "": [
+   {
+    "model": "dragon_void:block/void_vein"
+   },
+   {
+    "model": "dragon_void:block/void_vein",
+    "y": 90
+   },
+   {
+    "model": "dragon_void:block/void_vein",
+    "y": 180
+   },
+   {
+    "model": "dragon_void:block/void_vein",
+    "y": 270
+   }
+  ]
+ }
+}

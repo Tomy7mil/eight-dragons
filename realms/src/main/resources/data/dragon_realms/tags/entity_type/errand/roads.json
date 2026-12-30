@@ -1,0 +1,188 @@
+{
+  "values": [
+    {
+      "id": "minecraft:zombie",
+      "required": false
+    },
+    {
+      "id": "minecraft:zombie_villager",
+      "required": false
+    },
+    {
+      "id": "minecraft:husk",
+      "required": false
+    },
+    {
+      "id": "minecraft:drowned",
+      "required": false
+    },
+    {
+      "id": "minecraft:skeleton",
+      "required": false
+    },
+    {
+      "id": "minecraft:stray",
+      "required": false
+    },
+    {
+      "id": "minecraft:bogged",
+      "required": false
+    },
+    {
+      "id": "minecraft:parched",
+      "required": false
+    },
+    {
+      "id": "minecraft:phantom",
+      "required": false
+    },
+    {
+      "id": "minecraft:wither_skeleton",
+      "required": false
+    },
+    {
+      "id": "minecraft:zombified_piglin",
+      "required": false
+    },
+    {
+      "id": "dragon_dungeons:bone_guard",
+      "required": false
+    },
+    {
+      "id": "dragon_dungeons:ghoul",
+      "required": false
+    },
+    {
+      "id": "dragon_dungeons:necromancer",
+      "required": false
+    },
+    {
+      "id": "dragon_dungeons:royal_mummy",
+      "required": false
+    },
+    {
+      "id": "iceandfire:ghost",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dread_thrall",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dread_ghoul",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:hoplite",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:shade",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:hel_draugr",
+      "required": false
+    },
+    {
+      "id": "minecraft:spider",
+      "required": false
+    },
+    {
+      "id": "minecraft:cave_spider",
+      "required": false
+    },
+    {
+      "id": "minecraft:silverfish",
+      "required": false
+    },
+    {
+      "id": "minecraft:endermite",
+      "required": false
+    },
+    {
+      "id": "minecraft:slime",
+      "required": false
+    },
+    {
+      "id": "dragon_dungeons:scorpion",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:spiderling",
+      "required": false
+    },
+    {
+      "id": "minecraft:pillager",
+      "required": false
+    },
+    {
+      "id": "minecraft:vindicator",
+      "required": false
+    },
+    {
+      "id": "minecraft:evoker",
+      "required": false
+    },
+    {
+      "id": "minecraft:illusioner",
+      "required": false
+    },
+    {
+      "id": "minecraft:witch",
+      "required": false
+    },
+    {
+      "id": "minecraft:ravager",
+      "required": false
+    },
+    {
+      "id": "dragon_dungeons:rogue_mage",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:satyr",
+      "required": false
+    },
+    {
+      "id": "minecraft:creeper",
+      "required": false
+    },
+    {
+      "id": "minecraft:enderman",
+      "required": false
+    },
+    {
+      "id": "minecraft:blaze",
+      "required": false
+    },
+    {
+      "id": "minecraft:magma_cube",
+      "required": false
+    },
+    {
+      "id": "minecraft:ghast",
+      "required": false
+    },
+    {
+      "id": "minecraft:vex",
+      "required": false
+    },
+    {
+      "id": "dragon_realms:imp",
+      "required": false
+    },
+    {
+      "id": "dragon_dungeons:forge_imp",
+      "required": false
+    },
+    {
+      "id": "dragon_dungeons:gargoyle",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:empusa",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+ "parent": "iceandfire:iceandfire/root",
+ "display": {
+  "icon": {
+   "id": "dragon_deep:warden_heart"
+  },
+  "title": {
+   "translate": "advancement.dragon_deep.root"
+  },
+  "description": {
+   "translate": "advancement.dragon_deep.root.desc"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "requirements": [
+  [
+   "done"
+  ]
+ ]
+}

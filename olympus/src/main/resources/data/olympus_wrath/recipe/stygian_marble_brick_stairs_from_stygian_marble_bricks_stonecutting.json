@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "olympus_wrath:stygian_marble_bricks",
+  "result": {
+    "id": "olympus_wrath:stygian_marble_brick_stairs",
+    "count": 1
+  }
+}

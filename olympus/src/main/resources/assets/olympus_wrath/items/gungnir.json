@@ -1,0 +1,36 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:display_context",
+    "cases": [
+      {
+        "when": [
+          "thirdperson_righthand",
+          "thirdperson_lefthand",
+          "firstperson_righthand",
+          "firstperson_lefthand"
+        ],
+        "model": {
+          "type": "minecraft:condition",
+          "property": "olympus_wrath:thrown",
+          "missile": "gungnir",
+          "on_true": {
+            "type": "minecraft:empty"
+          },
+          "on_false": {
+            "type": "minecraft:special",
+            "base": "olympus_wrath:item/grip_long",
+            "model": {
+              "type": "olympus_wrath:held",
+              "rig": "held_gungnir"
+            }
+          }
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "olympus_wrath:item/gungnir"
+    }
+  }
+}

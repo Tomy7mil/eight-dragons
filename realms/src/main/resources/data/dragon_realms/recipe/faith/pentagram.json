@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "RKR",
+    "KFK",
+    "RKR"
+  ],
+  "key": {
+    "R": "minecraft:redstone",
+    "K": "minecraft:polished_blackstone",
+    "F": "minecraft:magma_cream"
+  },
+  "result": {
+    "id": "dragon_realms:pentagram",
+    "count": 1
+  }
+}

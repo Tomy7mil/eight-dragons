@@ -1,0 +1,11 @@
+{
+  "type": "dragon_realms:sight",
+  "sort": "toll_bridge",
+  "races": [
+    "human"
+  ],
+  "biomes": "#dragon_realms:has_structure/toll_bridge",
+  "step": "surface_structures",
+  "terrain_adaptation": "none",
+  "spawn_overrides": {}
+}

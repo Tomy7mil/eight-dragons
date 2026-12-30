@@ -1,0 +1,31 @@
+{
+  "parent": "olympus_wrath:altar",
+  "criteria": {
+    "beaten": {
+      "trigger": "olympus_wrath:defeated",
+      "conditions": {
+        "count": 1
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "olympus_wrath:minotaur_trophy"
+    },
+    "title": {
+      "translate": "advancement.olympus_wrath.first"
+    },
+    "description": {
+      "translate": "advancement.olympus_wrath.first.desc"
+    },
+    "frame": "goal"
+  },
+  "requirements": [
+    [
+      "beaten"
+    ]
+  ],
+  "rewards": {
+    "experience": 50
+  }
+}

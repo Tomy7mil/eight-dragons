@@ -1,0 +1,12 @@
+{
+  "type": "dragon_realms:sight",
+  "sort": "watchtower",
+  "races": [
+    "human",
+    "dwarf"
+  ],
+  "biomes": "#dragon_realms:has_structure/watchtower",
+  "step": "surface_structures",
+  "terrain_adaptation": "none",
+  "spawn_overrides": {}
+}

@@ -1,0 +1,11 @@
+{
+  "type": "dragon_realms:sight",
+  "sort": "ruin",
+  "races": [
+    "dragonborn"
+  ],
+  "biomes": "#dragon_realms:has_structure/ruin_dragonborn",
+  "step": "surface_structures",
+  "terrain_adaptation": "none",
+  "spawn_overrides": {}
+}

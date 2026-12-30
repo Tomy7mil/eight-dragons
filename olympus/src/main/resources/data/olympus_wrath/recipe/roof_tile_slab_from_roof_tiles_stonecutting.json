@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "olympus_wrath:roof_tiles",
+  "result": {
+    "id": "olympus_wrath:roof_tile_slab",
+    "count": 2
+  }
+}

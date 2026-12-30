@@ -1,0 +1,83 @@
+{
+ "ambientocclusion": false,
+ "textures": {
+  "dark": "dragon_realms:block/way/dark",
+  "stone": "minecraft:block/cobblestone",
+  "iron": "dragon_realms:block/way/iron",
+  "particle": "dragon_realms:block/way/dark"
+ },
+ "elements": [
+  {
+   "from": [
+    6,
+    0,
+    6
+   ],
+   "to": [
+    10,
+    16,
+    10
+   ],
+   "faces": {
+    "north": {
+     "texture": "#dark",
+     "uv": [
+      0,
+      0,
+      16,
+      4
+     ],
+     "rotation": 90
+    },
+    "south": {
+     "texture": "#dark",
+     "uv": [
+      0,
+      0,
+      16,
+      4
+     ],
+     "rotation": 90
+    },
+    "east": {
+     "texture": "#dark",
+     "uv": [
+      0,
+      0,
+      16,
+      4
+     ],
+     "rotation": 90
+    },
+    "west": {
+     "texture": "#dark",
+     "uv": [
+      0,
+      0,
+      16,
+      4
+     ],
+     "rotation": 90
+    },
+    "up": {
+     "texture": "#dark",
+     "uv": [
+      0,
+      0,
+      4,
+      4
+     ]
+    },
+    "down": {
+     "texture": "#dark",
+     "uv": [
+      0,
+      0,
+      4,
+      4
+     ]
+    }
+   }
+  }
+ ]
+}

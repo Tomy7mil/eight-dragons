@@ -1,0 +1,28 @@
+{
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "minecraft:magma_block"
+    },
+    "title": {
+      "translate": "advancement.dragon_dungeons.cinder_forge"
+    },
+    "description": {
+      "translate": "advancement.dragon_dungeons.cinder_forge.desc"
+    },
+    "frame": "goal"
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "dragon_dungeons:root",
+  "rewards": {
+    "experience": 300
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PCP",
+    " P ",
+    "PPP"
+  ],
+  "key": {
+    "P": "olympus_wrath:bronze_plates",
+    "C": "minecraft:coal"
+  },
+  "result": {
+    "id": "olympus_wrath:greek_brazier"
+  }
+}

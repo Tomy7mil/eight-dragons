@@ -1,0 +1,57 @@
+<item><iceandfire:dragonscales_red,iceandfire:dragonscales_green,iceandfire:dragonscales_bronze,iceandfire:dragonscales_gray 0 208 16 0.5>
+<item><iceandfire:dragonbone 0 226 16 0.5>
+<item><iceandfire:fire_dragon_blood 0 244 16 0.5>
+<item><iceandfire:fire_dragon_heart 0 262 16 0.5>
+<item><iceandfire:fire_dragon_flesh 0 280 16 0.5>
+<item><iceandfire:dragon_skull_fire 0 298 16 0.5>
+<item><iceandfire:fire_lily 0 316 16 0.5>
+<item><iceandfire:fire_stew 0 334 16 0.5>
+<item><iceandfire:summoning_crystal_fire 0 352 16 0.5>
+<item><iceandfire:armor_red_helmet,iceandfire:armor_green_helmet,iceandfire:armor_bronze_helmet,iceandfire:armor_gray_helmet 0 208 35 0.5>
+<item><iceandfire:armor_red_chestplate,iceandfire:armor_green_chestplate,iceandfire:armor_bronze_chestplate,iceandfire:armor_gray_chestplate 0 226 35 0.5>
+<item><iceandfire:armor_red_leggings,iceandfire:armor_green_leggings,iceandfire:armor_bronze_leggings,iceandfire:armor_gray_leggings 0 244 35 0.5>
+<item><iceandfire:armor_red_boots,iceandfire:armor_green_boots,iceandfire:armor_bronze_boots,iceandfire:armor_gray_boots 0 262 35 0.5>
+<item><iceandfire:dragonbone_sword_fire 0 280 35 0.5>
+<item><iceandfire:dragonsteel_fire_ingot 0 298 35 0.5>
+<item><iceandfire:dragonsteel_fire_sword 0 316 35 0.5>
+<item><iceandfire:dragonforge_fire_core 0 334 35 0.5>
+<item><iceandfire:dragonforge_fire_brick 0 352 35 0.5>
+§lDónde viven.§r En desiertos,
+playas, costas rocosas y
+llanuras. Los nidos de los
+jóvenes están a la vista, sobre
+un corro de tierra calcinada.
+
+Las cuevas, no: están muy hondas,
+donde empieza la pizarra
+profunda, y por fuera nada las
+delata. La mitad las guarda un
+macho, y esos no tienen huevo.
+
+§lVence§r al hielo y a la planta.
+§lTeme§r al agua y al viento.
+
+
+
+
+
+
+
+
+
+
+
+§lCon su sangre,§r las armas de
+hueso prenden fuego al enemigo.
+Su carne prende fuego a quien la
+come. Su lirio crece en el
+desierto.
+
+§lCuatro piezas§r de su armadura
+dan un 25 % más de daño con su
+elemento, la mitad del que recibes
+de él, y además el fuego no te
+quema y la lava hace la mitad.
+
+§lSu mausoleo§r es un monte negro
+que humea.

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "spartan_weaponry_unofficial:rapier",
+  "ingredients": [
+    "spartanfire:dragon_bone_rapier",
+    "iceandfire:water_dragon_blood"
+  ],
+  "result": {
+    "count": 1,
+    "id": "spartanfire:water_dragon_bone_rapier"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "rapier"
+      ]
+    }
+  ]
+}

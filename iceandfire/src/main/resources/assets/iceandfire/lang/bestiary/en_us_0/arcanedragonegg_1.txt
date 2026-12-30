@@ -1,0 +1,41 @@
+<image><drawings_hatchlings.png 46 60 309 61 102 55 1>
+<link><12.2 135.9 168 22 dragoneggs>
+<text><207.9 163 0.945 7A2FB0 0 §lAll that works>
+<item><minecraft:enchanting_table 0 166 139 0.625>
+<item><dragon_grimoires:sorcery_table 0 186 139 0.625>
+<item><minecraft:amethyst_block 0 205 139 0.625>
+<item><minecraft:budding_amethyst 0 224 139 0.625>
+<item><minecraft:amethyst_cluster 0 243 139 0.625>
+<item><minecraft:large_amethyst_bud 0 262 139 0.625>
+On a table one has to sneak and
+place it on the top; if not, what
+opens is the table.
+
+
+
+
+
+
+
+
+
+What it eats and how it grows is
+told in "Eggs and Hatchlings".
+
+
+
+
+
+
+§lWhere:§r on an enchanting table or
+a sorcery table, or with four
+amethysts around or under it.
+
+§lHow long:§r six minutes with
+somebody near, under a roof too.
+
+§lIt stops:§r if the table or one
+amethyst is taken away.
+
+§lDoes not work:§r three amethysts,
+or a bookshelf.

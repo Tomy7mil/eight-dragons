@@ -1,0 +1,47 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "modifier": {
+            "type": "minecraft:set_count",
+            "add": false,
+            "count": {
+              "type": "minecraft:uniform",
+              "max": 3,
+              "min": 1
+            }
+          },
+          "name": "spartan_weaponry_unofficial:bolt",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "spartan_weaponry_unofficial:longbow_wooden_strengthened",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "spartan_weaponry_unofficial:longbow_iron_strengthened"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "spartan_weaponry_unofficial:heavy_crossbow_wooden_strengthened",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "spartan_weaponry_unofficial:heavy_crossbow_iron_strengthened"
+        }
+      ],
+      "rolls": {
+        "type": "minecraft:uniform",
+        "max": 2,
+        "min": 1
+      }
+    }
+  ],
+  "random_sequence": "spartan_weaponry_unofficial:inject/chests/village/village_fletcher"
+}

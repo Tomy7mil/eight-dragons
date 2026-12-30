@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "BFB",
+    "BBB",
+    " B "
+  ],
+  "key": {
+    "B": "olympus_wrath:celestial_bronze_ingot",
+    "F": "#c:ingots/silver"
+  },
+  "result": {
+    "id": "olympus_wrath:mirror_shield"
+  }
+}

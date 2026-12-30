@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "MWM",
+  "MMM",
+  " M "
+ ],
+ "key": {
+  "M": "iceandfire:dragonsteel_fire_ingot",
+  "W": "#minecraft:planks"
+ },
+ "result": {
+  "id": "dragon_arsenal:fire_dragonsteel_tower"
+ }
+}

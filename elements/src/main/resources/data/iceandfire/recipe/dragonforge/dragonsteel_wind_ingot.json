@@ -1,0 +1,10 @@
+{
+  "type": "iceandfire:dragonforge",
+  "dragonType": "wind",
+  "cookTime": 1000,
+  "input": "minecraft:iron_ingot",
+  "blood": "iceandfire:wind_dragon_blood",
+  "result": {
+    "id": "iceandfire:dragonsteel_wind_ingot"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "dragon_realms:place",
+  "kind": "big_hamlet",
+  "race": "human",
+  "faiths": [
+    "catholic",
+    "catholic",
+    "catholic",
+    "old"
+  ],
+  "biomes": "#dragon_realms:has_structure/big_hamlet_human",
+  "step": "surface_structures",
+  "terrain_adaptation": "none",
+  "spawn_overrides": {
+    "monster": {
+      "bounding_box": "full",
+      "spawns": []
+    },
+    "ambient": {
+      "bounding_box": "full",
+      "spawns": []
+    }
+  }
+}

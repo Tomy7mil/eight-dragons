@@ -1,0 +1,26 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "bolts"
+      ]
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "#": "#c:ingots/iron",
+    "F": "#c:feathers",
+    "|": "#c:nuggets/iron"
+  },
+  "pattern": [
+    "  #",
+    " | ",
+    "F  "
+  ],
+  "result": {
+    "count": 4,
+    "id": "spartan_weaponry_unofficial:bolt"
+  }
+}

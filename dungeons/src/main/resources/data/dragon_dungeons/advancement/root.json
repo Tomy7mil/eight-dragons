@@ -1,0 +1,25 @@
+{
+  "parent": "iceandfire:iceandfire/root",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "dragon_dungeons:dungeon_shard"
+    },
+    "title": {
+      "translate": "advancement.dragon_dungeons.root"
+    },
+    "description": {
+      "translate": "advancement.dragon_dungeons.root.desc"
+    },
+    "frame": "task"
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

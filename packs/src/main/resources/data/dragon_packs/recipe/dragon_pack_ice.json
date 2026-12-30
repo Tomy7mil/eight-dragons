@@ -1,0 +1,17 @@
+{
+  "type": "dragon_packs:pack_upgrade",
+  "category": "equipment",
+  "pattern": [
+    "BMB",
+    "MPM",
+    "BMB"
+  ],
+  "key": {
+    "B": "#iceandfire:scales/dragon/ice",
+    "M": "iceandfire:dragonbone",
+    "P": "dragon_packs:explorer_pack"
+  },
+  "result": {
+    "id": "dragon_packs:dragon_pack_ice"
+  }
+}

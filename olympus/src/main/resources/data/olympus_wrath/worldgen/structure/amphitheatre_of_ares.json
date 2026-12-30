@@ -1,0 +1,8 @@
+{
+  "type": "olympus_wrath:lair",
+  "lair": "amphitheatre_of_ares",
+  "biomes": "#olympus_wrath:has_structure/amphitheatre_of_ares",
+  "spawn_overrides": {},
+  "step": "surface_structures",
+  "terrain_adaptation": "beard_thin"
+}

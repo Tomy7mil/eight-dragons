@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "olympus_wrath:celestial_bronze_block"
+  ],
+  "result": {
+    "id": "olympus_wrath:celestial_bronze_ingot",
+    "count": 9
+  }
+}

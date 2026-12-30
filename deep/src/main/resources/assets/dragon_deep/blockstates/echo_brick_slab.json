@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "type=bottom": {
+   "model": "dragon_deep:block/echo_brick_slab"
+  },
+  "type=double": {
+   "model": "dragon_deep:block/echo_bricks"
+  },
+  "type=top": {
+   "model": "dragon_deep:block/echo_brick_slab_top"
+  }
+ }
+}

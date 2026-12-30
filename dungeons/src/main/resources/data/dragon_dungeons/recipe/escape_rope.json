@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " S ",
+    "RRR",
+    " R "
+  ],
+  "key": {
+    "S": "dragon_dungeons:dungeon_shard",
+    "R": "minecraft:string"
+  },
+  "result": {
+    "id": "dragon_dungeons:escape_rope",
+    "count": 2
+  }
+}

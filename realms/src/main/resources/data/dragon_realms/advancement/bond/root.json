@@ -1,0 +1,26 @@
+{
+  "parent": "iceandfire:iceandfire/root",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "dragon_realms:bouquet"
+    },
+    "title": {
+      "translate": "advancement.dragon_realms.bond.root"
+    },
+    "description": {
+      "translate": "advancement.dragon_realms.bond.root.desc"
+    },
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

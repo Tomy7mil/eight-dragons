@@ -1,0 +1,49 @@
+<item><minecraft:mud 0 137 61 1>
+<item><minecraft:terracotta 0 130 65 1>
+<item><minecraft:amethyst_block 0 145 65 1>
+<item><minecraft:clay 0 137 69 1>
+<image><drawings_earthdragon.png 279 111 148 172 24 33 1>
+<image><drawings_earthdragon.png 236 108 173 172 110 66 1>
+<image><drawings_earthdragon.png 28 69 73 172 24 33 1>
+<image><drawings_earthdragon.png 66 69 98 172 24 33 1>
+<image><drawings_earthdragon.png 104 69 123 172 24 33 1>
+<image><drawings_earthdragon.png 142 69 148 172 24 33 1>
+Vencida la dragona de tierra más
+vieja que he encontrado, vi lo que
+había estado guardando: un huevo
+cubierto de escamas.
+
+
+
+
+
+Los hay de terracota, granito,
+geoda y malaquita. Solo las
+hembras de 75 días o más, las que
+duermen en cuevas, llevan uno, y
+sale junto con el corazón.
+
+
+
+
+
+
+Pesaba como una piedra, y
+durante días creí que lo era.
+Hasta que lo dejé sobre un
+bloque de arcilla y se acomodó.
+
+La piedra del camino no le dice
+nada. Quiere tierra de la buena:
+barro, arcilla, lo que hay en una
+geoda.
+
+
+
+
+
+
+
+
+Se meció despacio, como se
+mueven las montañas.

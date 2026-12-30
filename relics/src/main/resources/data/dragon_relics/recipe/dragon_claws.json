@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "MDM",
+    "MGM",
+    "DDD"
+  ],
+  "key": {
+    "M": "#iceandfire:scales/dragon",
+    "G": "#iceandfire:dragon_steels",
+    "D": "dragon_relics:relic_dust"
+  },
+  "result": {
+    "id": "dragon_relics:dragon_claws"
+  }
+}

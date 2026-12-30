@@ -1,0 +1,32 @@
+{
+  "parent": "olympus_wrath:odin",
+  "criteria": {
+    "beaten": {
+      "trigger": "olympus_wrath:defeated",
+      "conditions": {
+        "count": 4,
+        "north": true
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "olympus_wrath:gungnir"
+    },
+    "title": {
+      "translate": "advancement.olympus_wrath.north_all"
+    },
+    "description": {
+      "translate": "advancement.olympus_wrath.north_all.desc"
+    },
+    "frame": "challenge"
+  },
+  "requirements": [
+    [
+      "beaten"
+    ]
+  ],
+  "rewards": {
+    "experience": 2000
+  }
+}

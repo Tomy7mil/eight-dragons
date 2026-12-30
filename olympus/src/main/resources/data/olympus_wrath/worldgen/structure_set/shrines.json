@@ -1,0 +1,18 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 70411237,
+    "spacing": 20,
+    "separation": 8,
+    "exclusion_zone": {
+      "other_set": "olympus_wrath:trials",
+      "chunk_count": 7
+    }
+  },
+  "structures": [
+    {
+      "structure": "olympus_wrath:greek_shrine",
+      "weight": 1
+    }
+  ]
+}

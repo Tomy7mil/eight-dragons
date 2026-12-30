@@ -1,0 +1,7 @@
+{
+  "type": "olympus_wrath:lair",
+  "lair": "sunken_temple",
+  "biomes": "#olympus_wrath:has_structure/sunken_temple",
+  "spawn_overrides": {},
+  "step": "surface_structures"
+}

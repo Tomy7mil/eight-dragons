@@ -1,0 +1,15 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "key": {
+  "N": "dragon_aether:aether_brick",
+  "W": "dragon_aether:frost_wart"
+ },
+ "pattern": [
+  "NW",
+  "WN"
+ ],
+ "result": {
+  "id": "dragon_aether:azure_aether_bricks"
+ }
+}

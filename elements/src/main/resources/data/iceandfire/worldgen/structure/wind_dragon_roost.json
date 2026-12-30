@@ -1,0 +1,6 @@
+{
+  "type": "dragon_elements:wind_dragon_roost",
+  "biomes": "#iceandfire:structure_gen/wind_roost",
+  "spawn_overrides": {},
+  "step": "surface_structures"
+}

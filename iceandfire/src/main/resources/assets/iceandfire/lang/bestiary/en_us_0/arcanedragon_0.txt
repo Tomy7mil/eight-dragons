@@ -1,0 +1,39 @@
+<image><drawings_arcanedragon.png 12 56 0 0 170 91 1>
+There is an eighth element that
+hardly anybody speaks about: the
+arcane, pure magic.
+
+
+
+
+
+
+
+
+
+
+
+It has runes on its skin, and they
+light up when it uses its magic.
+
+
+
+
+§lWhere it lives.§r In the wild,
+nowhere. All of them come from
+the dragon of the End, the father
+of the line, and one only sees
+those that somebody has raised.
+
+§lWhat it is like.§r At night under
+the open sky, and in the End, it
+heals by itself. At half of its life it
+wraps itself in runes that stop
+half of each blow.
+
+§lWith a mage.§r It gives mana to its
+rider, from 1.8 to 5 each second
+depending on its age, and half of
+that to those near. Its breath
+grows with the arcane power of
+the rider, up to 50% more.

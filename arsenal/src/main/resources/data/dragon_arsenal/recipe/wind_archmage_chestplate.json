@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "J J",
+  "MMM",
+  "MMM"
+ ],
+ "key": {
+  "M": "iceandfire:dragonsteel_wind_ingot",
+  "J": "dragon_grimoires:wind_gem"
+ },
+ "result": {
+  "id": "dragon_arsenal:wind_archmage_chestplate"
+ }
+}

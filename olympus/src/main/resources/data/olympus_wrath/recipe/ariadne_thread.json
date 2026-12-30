@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " R ",
+    "RSR",
+    " R "
+  ],
+  "key": {
+    "S": "olympus_wrath:arachne_silk",
+    "R": "minecraft:red_wool"
+  },
+  "result": {
+    "id": "olympus_wrath:ariadne_thread"
+  }
+}

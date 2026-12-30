@@ -1,0 +1,25 @@
+{
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "dragon_realms:pact_stele"
+    },
+    "title": {
+      "translate": "advancement.dragon_realms.faith.pact"
+    },
+    "description": {
+      "translate": "advancement.dragon_realms.faith.pact.desc"
+    },
+    "frame": "goal"
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "dragon_realms:faith/root"
+}

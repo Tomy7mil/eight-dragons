@@ -1,0 +1,9 @@
+{
+ "type": "minecraft:smithing_transform",
+ "addition": "#minecraft:netherite_tool_materials",
+ "base": "dragon_arsenal:diamond_buckler",
+ "result": {
+  "id": "dragon_arsenal:netherite_buckler"
+ },
+ "template": "minecraft:netherite_upgrade_smithing_template"
+}

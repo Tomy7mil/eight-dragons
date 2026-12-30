@@ -1,0 +1,11 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "dragon_deep:teal_cap"
+ ],
+ "result": {
+  "id": "minecraft:cyan_dye",
+  "count": 2
+ }
+}

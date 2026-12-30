@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "olympus_wrath:block/mossy_runestone_bricks"
+      },
+      {
+        "model": "olympus_wrath:block/mossy_runestone_bricks_1"
+      },
+      {
+        "model": "olympus_wrath:block/mossy_runestone_bricks_2"
+      }
+    ]
+  }
+}

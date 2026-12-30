@@ -1,0 +1,7 @@
+{
+  "type": "dragon_elements:mausoleum",
+  "tomb": "arcane",
+  "biomes": "#iceandfire:structure_gen/mausoleum_arcane",
+  "spawn_overrides": {},
+  "step": "surface_structures"
+}

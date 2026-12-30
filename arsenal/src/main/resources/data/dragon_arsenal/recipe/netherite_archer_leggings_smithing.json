@@ -1,0 +1,9 @@
+{
+ "type": "minecraft:smithing_transform",
+ "addition": "#minecraft:netherite_tool_materials",
+ "base": "dragon_arsenal:diamond_archer_leggings",
+ "result": {
+  "id": "dragon_arsenal:netherite_archer_leggings"
+ },
+ "template": "minecraft:netherite_upgrade_smithing_template"
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "olympus_wrath:root",
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "olympus_wrath:theogony"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "olympus_wrath:theogony"
+    },
+    "title": {
+      "translate": "advancement.olympus_wrath.theogony"
+    },
+    "description": {
+      "translate": "advancement.olympus_wrath.theogony.desc"
+    },
+    "frame": "task"
+  },
+  "requirements": [
+    [
+      "has"
+    ]
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "type": "apotheosis:fletching",
+  "conditions": [
+    {
+      "modid": "apotheosis",
+      "type": "forge:mod_loaded"
+    },
+    {
+      "type": "apotheosis:module",
+      "module": "village"
+    }
+  ],
+  "ingredients": [
+    "spartan_weaponry_unofficial:explosive_charge",
+    "minecraft:arrow",
+    "minecraft:arrow"
+  ],
+  "result": {
+    "item": "spartan_weaponry_unofficial:explosive_arrow",
+    "count": 2
+  }
+}

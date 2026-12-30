@@ -1,0 +1,216 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "side": "olympus_wrath:block/runestone_column",
+    "mould": "olympus_wrath:block/runestone_moulding",
+    "top": "olympus_wrath:block/polished_runestone",
+    "particle": "olympus_wrath:block/runestone",
+    "gold": "olympus_wrath:block/gold_trim"
+  },
+  "elements": [
+    {
+      "from": [
+        2,
+        0,
+        4
+      ],
+      "to": [
+        14,
+        16,
+        12
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            0,
+            14,
+            16
+          ],
+          "texture": "#side"
+        },
+        "south": {
+          "uv": [
+            2,
+            0,
+            14,
+            16
+          ],
+          "texture": "#side"
+        },
+        "west": {
+          "uv": [
+            4,
+            0,
+            12,
+            16
+          ],
+          "texture": "#side"
+        },
+        "east": {
+          "uv": [
+            4,
+            0,
+            12,
+            16
+          ],
+          "texture": "#side"
+        },
+        "up": {
+          "uv": [
+            2,
+            4,
+            14,
+            12
+          ],
+          "texture": "#top"
+        },
+        "down": {
+          "uv": [
+            2,
+            4,
+            14,
+            12
+          ],
+          "texture": "#top"
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        0,
+        2
+      ],
+      "to": [
+        12,
+        16,
+        14
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            0,
+            12,
+            16
+          ],
+          "texture": "#side"
+        },
+        "south": {
+          "uv": [
+            4,
+            0,
+            12,
+            16
+          ],
+          "texture": "#side"
+        },
+        "west": {
+          "uv": [
+            2,
+            0,
+            14,
+            16
+          ],
+          "texture": "#side"
+        },
+        "east": {
+          "uv": [
+            2,
+            0,
+            14,
+            16
+          ],
+          "texture": "#side"
+        },
+        "up": {
+          "uv": [
+            4,
+            2,
+            12,
+            14
+          ],
+          "texture": "#top"
+        },
+        "down": {
+          "uv": [
+            4,
+            2,
+            12,
+            14
+          ],
+          "texture": "#top"
+        }
+      }
+    },
+    {
+      "from": [
+        2.9,
+        0,
+        2.9
+      ],
+      "to": [
+        13.1,
+        16,
+        13.1
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2.9000000000000004,
+            0,
+            13.1,
+            16
+          ],
+          "texture": "#side"
+        },
+        "south": {
+          "uv": [
+            2.9,
+            0,
+            13.1,
+            16
+          ],
+          "texture": "#side"
+        },
+        "west": {
+          "uv": [
+            2.9,
+            0,
+            13.1,
+            16
+          ],
+          "texture": "#side"
+        },
+        "east": {
+          "uv": [
+            2.9000000000000004,
+            0,
+            13.1,
+            16
+          ],
+          "texture": "#side"
+        },
+        "up": {
+          "uv": [
+            2.9,
+            2.9,
+            13.1,
+            13.1
+          ],
+          "texture": "#top"
+        },
+        "down": {
+          "uv": [
+            2.9,
+            2.9000000000000004,
+            13.1,
+            13.1
+          ],
+          "texture": "#top"
+        }
+      }
+    }
+  ]
+}

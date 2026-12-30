@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "dragon_packs:torch_keeper",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_packs:feeder",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_packs:workbench",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_packs:collector",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_packs:magnet",
+          "weight": 3
+        }
+      ]
+    }
+  ]
+}

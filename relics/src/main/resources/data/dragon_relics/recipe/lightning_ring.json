@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " G ",
+    "M M",
+    " M "
+  ],
+  "key": {
+    "M": "minecraft:gold_ingot",
+    "G": "iceandfire:lightning_dragon_blood"
+  },
+  "result": {
+    "id": "dragon_relics:lightning_ring"
+  }
+}

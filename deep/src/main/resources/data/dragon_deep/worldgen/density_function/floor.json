@@ -1,0 +1,149 @@
+{
+ "type": "minecraft:cache",
+ "input": {
+  "type": "minecraft:add",
+  "left": {
+   "type": "minecraft:add",
+   "left": {
+    "type": "minecraft:add",
+    "left": {
+     "type": "minecraft:add",
+     "left": {
+      "type": "minecraft:add",
+      "left": {
+       "type": "minecraft:spline",
+       "spline": {
+        "coordinate": "dragon_deep:sea",
+        "points": [
+         {
+          "location": -1.1,
+          "value": 30.0,
+          "derivative": 0.0
+         },
+         {
+          "location": -0.5,
+          "value": 38.0,
+          "derivative": 0.0
+         },
+         {
+          "location": -0.33,
+          "value": 51.0,
+          "derivative": 80.0
+         },
+         {
+          "location": -0.24,
+          "value": 61.0,
+          "derivative": 40.0
+         },
+         {
+          "location": 0.0,
+          "value": 68.0,
+          "derivative": 10.0
+         },
+         {
+          "location": 0.5,
+          "value": 75.0,
+          "derivative": 10.0
+         },
+         {
+          "location": 1.1,
+          "value": 82.0,
+          "derivative": 0.0
+         }
+        ]
+       }
+      },
+      "right": {
+       "type": "minecraft:mul",
+       "left": {
+        "type": "minecraft:add",
+        "left": {
+         "type": "minecraft:mul",
+         "left": "dragon_deep:land",
+         "right": 9.0
+        },
+        "right": 2.0
+       },
+       "right": {
+        "type": "minecraft:noise",
+        "noise": "dragon_deep:hills",
+        "xz_scale": 1.0,
+        "y_scale": 0.0
+       }
+      }
+     },
+     "right": {
+      "type": "minecraft:mul",
+      "left": "dragon_deep:desert",
+      "right": {
+       "type": "minecraft:mul",
+       "left": 9.0,
+       "right": {
+        "type": "minecraft:sub",
+        "left": 1.0,
+        "right": {
+         "type": "minecraft:abs",
+         "input": {
+          "type": "minecraft:mul",
+          "left": {
+           "type": "minecraft:noise",
+           "noise": "dragon_deep:dunes",
+           "xz_scale": 1.0,
+           "y_scale": 0.0
+          },
+          "right": 2.2
+         }
+        }
+       }
+      }
+     }
+    },
+    "right": {
+     "type": "minecraft:mul",
+     "left": {
+      "type": "minecraft:sub",
+      "left": 1.0,
+      "right": "dragon_deep:land"
+     },
+     "right": {
+      "type": "minecraft:mul",
+      "left": 74.0,
+      "right": {
+       "type": "minecraft:max",
+       "left": 0.0,
+       "right": {
+        "type": "minecraft:sub",
+        "left": {
+         "type": "minecraft:noise",
+         "noise": "dragon_deep:islands",
+         "xz_scale": 1.1,
+         "y_scale": 0.0
+        },
+        "right": 0.34
+       }
+      }
+     }
+    }
+   },
+   "right": {
+    "type": "minecraft:mul",
+    "left": "dragon_deep:city",
+    "right": -17.0
+   }
+  },
+  "right": {
+   "type": "minecraft:mul",
+   "left": "dragon_deep:bones",
+   "right": {
+    "type": "minecraft:mul",
+    "left": 5.0,
+    "right": {
+     "type": "minecraft:noise",
+     "noise": "dragon_deep:dunes",
+     "xz_scale": 0.7,
+     "y_scale": 0.0
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "dragon_packs:upgrade",
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "dragon_packs:soul_charm"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "dragon_packs:soul_charm"
+    },
+    "title": {
+      "translate": "advancement.dragon_packs.soul"
+    },
+    "description": {
+      "translate": "advancement.dragon_packs.soul.desc"
+    },
+    "frame": "goal"
+  },
+  "requirements": [
+    [
+      "has"
+    ]
+  ]
+}

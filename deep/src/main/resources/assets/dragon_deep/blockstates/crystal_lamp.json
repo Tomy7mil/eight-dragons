@@ -1,0 +1,10 @@
+{
+ "variants": {
+  "lit=true": {
+   "model": "dragon_deep:block/crystal_lamp"
+  },
+  "lit=false": {
+   "model": "dragon_deep:block/crystal_lamp_shut"
+  }
+ }
+}

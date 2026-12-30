@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "minecraft:savanna",
+      "required": false
+    },
+    {
+      "id": "minecraft:badlands",
+      "required": false
+    },
+    {
+      "id": "minecraft:wooded_badlands",
+      "required": false
+    },
+    {
+      "id": "minecraft:swamp",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "type": "dragon_grimoires:add_scrolls",
+  "tier": 1,
+  "school": "fire",
+  "tables": {
+    "minecraft:chests/nether_bridge": 0.25,
+    "minecraft:chests/bastion_other": 0.25,
+    "minecraft:entities/blaze": 0.015,
+    "iceandfire:chest/fire_dragon_roost": 0.6,
+    "iceandfire:chest/fire_dragon_male_cave": 0.8
+  }
+}

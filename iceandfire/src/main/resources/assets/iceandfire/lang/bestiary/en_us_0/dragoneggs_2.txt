@@ -1,0 +1,72 @@
+<text><14.2 25 0.945 8A5A22 0 §l1>
+<text><25.2 25 0.945 8A5A22 0 §l0-24 days>
+<text><25.2 34.45 0.945 303030 0 It bites, and little else. Click with>
+<text><25.2 43.9 0.945 303030 0 an empty hand: it sits on your>
+<text><25.2 53.35 0.945 303030 0 shoulder until you sneak.>
+<text><14.2 67.8 0.945 8A5A22 0 §l2>
+<text><25.2 67.8 0.945 8A5A22 0 §l25-49 days>
+<text><25.2 77.25 0.945 303030 0 Its first breath, still weak. It>
+<text><25.2 86.7 0.945 303030 0 likes to be stroked.>
+<text><14.2 101.15 0.945 8A5A22 0 §l3>
+<text><25.2 101.15 0.945 8A5A22 0 §l50-74 days>
+<text><25.2 110.6 0.945 303030 0 It carries you now, and it>
+<text><25.2 120.05 0.945 303030 0 throws balls too.>
+<text><14.2 134.5 0.945 8A5A22 0 §l4>
+<text><25.2 134.5 0.945 8A5A22 0 §l75-99 days>
+<text><25.2 143.95 0.945 303030 0 Grown up: it can have young.>
+<text><14.2 158.4 0.945 8A5A22 0 §l5>
+<text><25.2 158.4 0.945 8A5A22 0 §l100-128 days>
+<text><25.2 167.85 0.945 303030 0 As large and strong as it will>
+<text><25.2 177.3 0.945 303030 0 ever be.>
+<text><14.2 192.75 0.945 6B5636 0 Its health grows from 24 to 500.>
+<item><minecraft:bone 0 246 81 0.5>
+<item><minecraft:porkchop,minecraft:beef,minecraft:mutton,minecraft:chicken 0 246 98 0.5>
+<item><minecraft:bone 0 246 115 0.5>
+<item><minecraft:porkchop,minecraft:beef,minecraft:mutton,minecraft:chicken 0 263 81 0.5>
+<item><minecraft:bone 0 263 98 0.5>
+<item><minecraft:porkchop,minecraft:beef,minecraft:mutton,minecraft:chicken 0 263 115 0.5>
+<item><minecraft:bone 0 280 81 0.5>
+<item><minecraft:porkchop,minecraft:beef,minecraft:mutton,minecraft:chicken 0 280 98 0.5>
+<item><minecraft:bone 0 280 115 0.5>
+<image><drawings_signs.png 302 101 51 0 14 9 1>
+<item><iceandfire:dragon_meal 0 215 62 0.75>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+§lGrowing§r
+A day of its life takes 20 minutes
+with you near. Each dragon meal
+out of your hand adds a day:
+after 50 it carries you. The skill
+Nursery helps.
+
+
+
+
+
+
+
+§lEating§r
+Meat, raw or cooked, from the
+hand or the ground; those of ice
+and water eat fish too. It heals
+them but does not make them grow.
+Hunger does no harm: they go
+hunting.

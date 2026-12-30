@@ -1,0 +1,38 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "separation": 8,
+    "spacing": 19,
+    "exclusion_zone": {
+      "other_set": "minecraft:villages",
+      "chunk_count": 8
+    },
+    "salt": 712904433
+  },
+  "structures": [
+    {
+      "structure": "iceandfire:mausoleum_fire",
+      "weight": 1
+    },
+    {
+      "structure": "iceandfire:mausoleum_lightning",
+      "weight": 1
+    },
+    {
+      "structure": "iceandfire:mausoleum_water",
+      "weight": 1
+    },
+    {
+      "structure": "iceandfire:mausoleum_plant",
+      "weight": 1
+    },
+    {
+      "structure": "iceandfire:mausoleum_earth",
+      "weight": 1
+    },
+    {
+      "structure": "iceandfire:mausoleum_wind",
+      "weight": 1
+    }
+  ]
+}

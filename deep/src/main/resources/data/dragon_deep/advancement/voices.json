@@ -1,0 +1,28 @@
+{
+ "parent": "dragon_deep:root",
+ "display": {
+  "icon": {
+   "id": "dragon_deep:echo_shell"
+  },
+  "title": {
+   "translate": "advancement.dragon_deep.voices"
+  },
+  "description": {
+   "translate": "advancement.dragon_deep.voices.desc"
+  },
+  "frame": "goal"
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "requirements": [
+  [
+   "done"
+  ]
+ ],
+ "rewards": {
+  "experience": 200
+ }
+}

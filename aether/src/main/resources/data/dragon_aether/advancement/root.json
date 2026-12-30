@@ -1,0 +1,22 @@
+{
+ "parent": "iceandfire:iceandfire/root",
+ "display": {
+  "icon": {
+   "id": "dragon_aether:aetherrack"
+  },
+  "title": {
+   "translate": "advancement.dragon_aether.root"
+  },
+  "description": {
+   "translate": "advancement.dragon_aether.root.desc"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

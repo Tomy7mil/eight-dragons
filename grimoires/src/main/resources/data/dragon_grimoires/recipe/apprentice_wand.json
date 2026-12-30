@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "  T",
+    " S ",
+    "S  "
+  ],
+  "key": {
+    "T": "minecraft:amethyst_shard",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "dragon_grimoires:apprentice_wand"
+  }
+}

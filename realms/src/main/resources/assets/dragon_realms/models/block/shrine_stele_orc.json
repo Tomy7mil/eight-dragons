@@ -1,0 +1,7 @@
+{
+  "parent": "dragon_realms:block/shrine_stele",
+  "textures": {
+    "all": "dragon_realms:block/faith/shrine_stele_orc",
+    "particle": "dragon_realms:block/faith/shrine_stele_orc"
+  }
+}

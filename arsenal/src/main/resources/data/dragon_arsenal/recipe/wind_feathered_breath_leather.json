@@ -1,0 +1,11 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "dragon_arsenal:wind_breath_leather",
+  "#c:feathers"
+ ],
+ "result": {
+  "id": "dragon_arsenal:wind_feathered_breath_leather"
+ }
+}

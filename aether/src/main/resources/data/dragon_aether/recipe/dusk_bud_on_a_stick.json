@@ -1,0 +1,14 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "key": {
+  "#": "minecraft:fishing_rod",
+  "X": "dragon_aether:dusk_sprout"
+ },
+ "pattern": [
+  "# ",
+  " X"
+ ],
+ "result": {
+  "id": "dragon_aether:dusk_bud_on_a_stick"
+ }
+}

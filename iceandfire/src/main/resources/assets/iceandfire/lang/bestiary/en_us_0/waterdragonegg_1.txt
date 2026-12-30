@@ -1,0 +1,37 @@
+<image><drawings_hatchlings.png 46 60 309 0 102 60 1>
+<link><12.2 135.9 168 22 dragoneggs>
+<text><207.9 163 0.945 1F55A8 0 §lAll that works>
+<item><minecraft:water_bucket 0 166 139 0.625>
+After six minutes something
+splashed in the hole, and I ended
+up as wet as the egg.
+
+
+
+
+
+
+
+
+
+What it eats and how it grows is
+told in "Eggs and Hatchlings".
+
+
+
+
+
+
+§lWhere:§r in water. The sea, a river,
+or a hole of one single block that
+you fill with a bucket.
+
+§lHow long:§r six minutes with
+somebody near. It neither freezes
+nor drowns.
+
+§lIt stops:§r if the water is taken
+away.
+
+§lDoes not work:§r to lie beside the
+water: it has to be in it.

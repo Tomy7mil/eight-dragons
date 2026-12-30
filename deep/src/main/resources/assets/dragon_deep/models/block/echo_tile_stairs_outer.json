@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/outer_stairs",
+ "textures": {
+  "bottom": "dragon_deep:block/echo_tiles",
+  "side": "dragon_deep:block/echo_tiles",
+  "top": "dragon_deep:block/echo_tiles"
+ }
+}

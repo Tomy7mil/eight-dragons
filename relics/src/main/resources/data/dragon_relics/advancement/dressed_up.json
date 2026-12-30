@@ -1,0 +1,25 @@
+{
+  "parent": "dragon_relics:first_relic",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "dragon_relics:laurel_crown"
+    },
+    "title": {
+      "translate": "advancement.dragon_relics.dressed_up"
+    },
+    "description": {
+      "translate": "advancement.dragon_relics.dressed_up.desc"
+    },
+    "frame": "goal"
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

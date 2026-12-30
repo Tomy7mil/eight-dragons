@@ -1,0 +1,14 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "dragon_dungeons"
+    }
+  ],
+  "type": "neoforge:add_table",
+  "condition": {
+    "type": "neoforge:loot_table_id",
+    "loot_table_id": "dragon_dungeons:entities/rogue_mage"
+  },
+  "table": "dragon_elements:mausoleum_key"
+}

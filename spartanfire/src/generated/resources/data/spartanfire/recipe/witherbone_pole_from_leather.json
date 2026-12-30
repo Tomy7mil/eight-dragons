@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "spartanfire:witherbone_pole",
+  "ingredients": [
+    "iceandfire:witherbone",
+    "iceandfire:witherbone",
+    "iceandfire:witherbone",
+    "iceandfire:witherbone",
+    "iceandfire:witherbone",
+    "iceandfire:witherbone",
+    "iceandfire:witherbone",
+    "iceandfire:witherbone",
+    "#c:leathers"
+  ],
+  "result": {
+    "count": 4,
+    "id": "spartanfire:witherbone_pole"
+  }
+}

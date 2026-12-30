@@ -1,0 +1,17 @@
+{
+  "type": "dragon_packs:pack_upgrade",
+  "category": "equipment",
+  "pattern": [
+    "BMB",
+    "MPM",
+    "BMB"
+  ],
+  "key": {
+    "B": "minecraft:shulker_shell",
+    "M": "#iceandfire:dragon_steels",
+    "P": "#dragon_packs:dragon_packs"
+  },
+  "result": {
+    "id": "dragon_packs:titan_pack"
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 2,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "dragon_grimoires:scrolls/rare",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "dragon_grimoires:scrolls/epic",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "dragon_grimoires:scrolls/legendary",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 2
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "dragon_grimoires:fire_gem",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_grimoires:ice_gem",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_grimoires:lightning_gem",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_grimoires:water_gem",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_grimoires:plant_gem",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_grimoires:earth_gem",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_grimoires:wind_gem",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_grimoires:arcane_gem",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "dragon_grimoires:leather_codex",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_grimoires:gilded_codex",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond",
+          "weight": 4,
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 2,
+              "max": 4
+            }
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_grimoires:dragonbone_codex",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 2,
+        "max": 4
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "dragon_grimoires:arcane_ink",
+          "weight": 4,
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 2,
+              "max": 4
+            }
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_grimoires:blank_scroll",
+          "weight": 3,
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 2,
+              "max": 4
+            }
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:gold_ingot",
+          "weight": 3,
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 3,
+              "max": 7
+            }
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:experience_bottle",
+          "weight": 2,
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 3,
+              "max": 8
+            }
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:book",
+          "weight": 2,
+          "modifier": {
+            "type": "minecraft:enchant_randomly"
+          }
+        }
+      ]
+    }
+  ]
+}

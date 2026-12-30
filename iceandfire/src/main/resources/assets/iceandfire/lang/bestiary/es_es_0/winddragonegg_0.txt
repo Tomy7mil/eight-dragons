@@ -1,0 +1,47 @@
+<item><minecraft:white_wool 0 137 52 1>
+<item><minecraft:hay_block 0 130 55 1>
+<item><minecraft:light_blue_wool 0 145 55 1>
+<item><minecraft:white_wool 0 137 59 1>
+<image><drawings_winddragon.png 279 92 73 164 24 33 1>
+<image><drawings_winddragon.png 236 89 173 164 110 66 1>
+<image><drawings_winddragon.png 28 69 73 164 24 33 1>
+<image><drawings_winddragon.png 66 69 98 164 24 33 1>
+<image><drawings_winddragon.png 104 69 123 164 24 33 1>
+<image><drawings_winddragon.png 142 69 148 164 24 33 1>
+Vencida la dragona de viento más
+vieja que he encontrado, vi lo que
+había estado guardando: un huevo
+cubierto de escamas.
+
+
+
+
+
+Los hay de cirros, del ocaso, del
+céfiro y de tempestad. Solo las
+hembras de 75 días o más, las que
+duermen en cuevas, llevan uno, y
+sale junto con el corazón.
+
+
+
+
+
+
+No pesaba nada. En casa no hacía
+más que rodar hacia la ventana.
+
+Lo saqué fuera y se calmó, pero
+el suelo le parecía duro. Con una
+bala de heno debajo dejó de
+quejarse.
+
+
+
+
+
+
+
+
+Se meció con cada racha, y yo
+temiendo que echara a volar.

@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "olympus_wrath:bronze_plates",
+  "result": {
+    "id": "olympus_wrath:bronze_plate_slab",
+    "count": 2
+  }
+}

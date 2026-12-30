@@ -1,0 +1,64 @@
+package com.iafenvoy.iceandfire.item.block;
+
+import com.iafenvoy.iceandfire.registry.IafBlocks;
+import net.minecraft.core.BlockPos;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.util.RandomSource;
+import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.PathBlock;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.world.level.block.sounds.BlockSoundSet;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.block.state.StateDefinition;
+import net.minecraft.world.level.block.state.properties.BooleanProperty;
+import net.minecraft.world.level.material.MapColor;
+import net.minecraft.world.level.material.PushReaction;
+import org.jetbrains.annotations.NotNull;
+
+public class CharedPathBlock extends PathBlock {
+    public static final BooleanProperty REVERTS = BooleanProperty.create("revert");
+    public final int dragonType;
+
+    public CharedPathBlock(int dragonType) {
+        super(Blocks.DIRT, Properties.of().mapColor(MapColor.PLANT).pushReaction(PushReaction.POPPED).sound(dragonType != 1 ? BlockSoundSets.GRAVEL : BlockSoundSets.GLASS).strength(0.6F).friction(dragonType != 1 ? 0.6F : 0.98F).randomTicks().requiresCorrectToolForDrops());
+        this.dragonType = dragonType;
+        this.registerDefaultState(this.stateDefinition.any().setValue(REVERTS, Boolean.FALSE));
+    }
+
+    public static String getNameFromType(int dragonType) {
+        return switch (dragonType) {
+            case 0 -> "chared_dirt_path";
+            case 1 -> "frozen_dirt_path";
+            case 2 -> "crackled_dirt_path";
+            default -> "";
+        };
+    }
+
+    public BlockState getSmushedState(int dragonType) {
+        return switch (dragonType) {
+            case 0 -> IafBlocks.CHARRED_DIRT.get().defaultBlockState();
+            case 1 -> IafBlocks.FROZEN_DIRT.get().defaultBlockState();
+            case 2 -> IafBlocks.CRACKLED_DIRT.get().defaultBlockState();
+            default -> null;
+        };
+    }
+
+    @Override
+    public void randomTick(@NotNull BlockState state, @NotNull ServerLevel world, @NotNull BlockPos pos, @NotNull RandomSource rand) {
+        if (state.getValue(REVERTS) && rand.nextInt(3) == 0)
+            world.setBlockAndUpdate(pos, Blocks.DIRT_PATH.defaultBlockState());
+    }
+
+    @Override
+    public void tick(@NotNull BlockState state, @NotNull ServerLevel world, @NotNull BlockPos pos, @NotNull RandomSource rand) {
+        if (!state.canSurvive(world, pos))
+            world.setBlockAndUpdate(pos, this.getSmushedState(this.dragonType).setValue(ReturningStateBlock.REVERTS, state.getValue(REVERTS)));
+    }
+
+    @Override
+    protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
+        builder.add(REVERTS);
+    }
+}

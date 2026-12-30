@@ -1,0 +1,31 @@
+{
+  "parent": "olympus_wrath:poseidon",
+  "criteria": {
+    "beaten": {
+      "trigger": "olympus_wrath:defeated",
+      "conditions": {
+        "boss": "zeus"
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "olympus_wrath:zeus_trophy"
+    },
+    "title": {
+      "translate": "advancement.olympus_wrath.zeus"
+    },
+    "description": {
+      "translate": "advancement.olympus_wrath.zeus.desc"
+    },
+    "frame": "challenge"
+  },
+  "requirements": [
+    [
+      "beaten"
+    ]
+  ],
+  "rewards": {
+    "experience": 600
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "values": [
+    "dragon_dungeons:dark_crystal",
+    "#minecraft:candles",
+    "minecraft:torch",
+    "minecraft:wall_torch",
+    "minecraft:soul_torch",
+    "minecraft:soul_wall_torch",
+    "minecraft:copper_torch",
+    "minecraft:copper_wall_torch",
+    "minecraft:cobweb",
+    "minecraft:decorated_pot",
+    "minecraft:snow",
+    "minecraft:brown_mushroom",
+    "olympus_wrath:amphora"
+  ]
+}

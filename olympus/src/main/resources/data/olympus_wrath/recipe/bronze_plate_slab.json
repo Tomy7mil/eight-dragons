@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XXX"
+  ],
+  "key": {
+    "X": "olympus_wrath:bronze_plates"
+  },
+  "result": {
+    "id": "olympus_wrath:bronze_plate_slab",
+    "count": 6
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "values": [
+    {
+      "id": "dragon_deep:listener",
+      "required": false
+    },
+    {
+      "id": "dragon_deep:bone_gnawer",
+      "required": false
+    },
+    {
+      "id": "dragon_deep:chorister",
+      "required": false
+    },
+    {
+      "id": "dragon_deep:bell_golem",
+      "required": false
+    },
+    {
+      "id": "dragon_deep:crystal_urchin",
+      "required": false
+    }
+  ]
+}

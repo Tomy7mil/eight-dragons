@@ -1,0 +1,7 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": "dragon_deep:echo_stone",
+ "result": {
+  "id": "dragon_deep:polished_echo_stone"
+ }
+}

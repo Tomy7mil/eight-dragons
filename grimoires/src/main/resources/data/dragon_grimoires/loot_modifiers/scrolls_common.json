@@ -1,0 +1,29 @@
+{
+  "type": "dragon_grimoires:add_scrolls",
+  "tier": 0,
+  "tables": {
+    "minecraft:chests/simple_dungeon": 0.7,
+    "minecraft:chests/abandoned_mineshaft": 0.45,
+    "minecraft:chests/desert_pyramid": 0.45,
+    "minecraft:chests/pillager_outpost": 0.5,
+    "minecraft:chests/shipwreck_supply": 0.35,
+    "minecraft:chests/ruined_portal": 0.5,
+    "minecraft:chests/igloo_chest": 0.7,
+    "minecraft:chests/stronghold_corridor": 0.6,
+    "minecraft:chests/stronghold_crossing": 0.6,
+    "minecraft:chests/stronghold_library": 1.6,
+    "minecraft:chests/underwater_ruin_small": 0.3,
+    "minecraft:chests/village/village_temple": 0.45,
+    "minecraft:chests/village/village_cartographer": 0.4,
+    "minecraft:chests/abandoned_camp_common_chest": 0.4,
+    "minecraft:chests/trial_chambers/supply": 0.25,
+    "minecraft:chests/trial_chambers/corridor": 0.35,
+    "minecraft:chests/spawn_bonus_chest": 1,
+    "iceandfire:chest/village_scribe": 1.4,
+    "iceandfire:chest/graveyard": 0.8,
+    "minecraft:entities/witch": 0.12,
+    "minecraft:entities/enderman": 0.01,
+    "iceandfire:entities/dread_thrall": 0.03,
+    "iceandfire:entities/dread_ghoul": 0.04
+  }
+}

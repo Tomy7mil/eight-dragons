@@ -1,0 +1,22 @@
+{
+ "noise": {
+  "min_y": 0,
+  "height": 256
+ },
+ "default_fluid": "minecraft:water",
+ "sea_level": 56,
+ "disable_mob_generation": false,
+ "legacy_random_source": false,
+ "spawn_target": [],
+ "material_rule": "dragon_deep:echo",
+ "noise_router": {
+  "chunk_surface_level": 0.0,
+  "continents": "dragon_deep:sea",
+  "depth": 0.0,
+  "erosion": 0.0,
+  "ridges": 0.0,
+  "temperature": "dragon_deep:warmth",
+  "vegetation": "dragon_deep:growth",
+  "final_density": "dragon_deep:final"
+ }
+}

@@ -1,0 +1,5 @@
+# Escribe aquí los nombres exactos de Minecraft, uno por línea. Pon admin detrás de quien pueda usar comandos.
+# Ejemplo (sin la almohadilla):
+# TuNombre admin
+# NombreDeTuAmigo
+

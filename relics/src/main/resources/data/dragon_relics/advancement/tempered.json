@@ -1,0 +1,25 @@
+{
+  "parent": "dragon_relics:altar",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "dragon_relics:relic_dust"
+    },
+    "title": {
+      "translate": "advancement.dragon_relics.tempered"
+    },
+    "description": {
+      "translate": "advancement.dragon_relics.tempered.desc"
+    },
+    "frame": "task"
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "group": "wooden_sign",
+ "key": {
+  "#": "dragon_aether:dusk_planks",
+  "X": "minecraft:stick"
+ },
+ "pattern": [
+  "###",
+  "###",
+  " X "
+ ],
+ "result": {
+  "count": 3,
+  "id": "dragon_aether:dusk_sign"
+ }
+}

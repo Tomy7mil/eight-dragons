@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "W#W",
+  "W#W"
+ ],
+ "key": {
+  "#": "minecraft:stick",
+  "W": "dragon_deep:lamp_planks"
+ },
+ "result": {
+  "id": "dragon_deep:lamp_fence",
+  "count": 3
+ }
+}

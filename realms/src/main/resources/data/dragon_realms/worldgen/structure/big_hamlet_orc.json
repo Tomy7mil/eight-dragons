@@ -1,0 +1,21 @@
+{
+  "type": "dragon_realms:place",
+  "kind": "big_hamlet",
+  "race": "orc",
+  "faiths": [
+    "old"
+  ],
+  "biomes": "#dragon_realms:has_structure/big_hamlet_orc",
+  "step": "surface_structures",
+  "terrain_adaptation": "none",
+  "spawn_overrides": {
+    "monster": {
+      "bounding_box": "full",
+      "spawns": []
+    },
+    "ambient": {
+      "bounding_box": "full",
+      "spawns": []
+    }
+  }
+}

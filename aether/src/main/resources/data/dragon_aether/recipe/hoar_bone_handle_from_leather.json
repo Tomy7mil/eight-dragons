@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "group": "dragon_aether:hoar_bone_handle",
+ "ingredients": [
+  "dragon_aether:hoar_bone",
+  "dragon_aether:hoar_bone",
+  "dragon_aether:hoar_bone",
+  "dragon_aether:hoar_bone",
+  "#c:leathers"
+ ],
+ "result": {
+  "id": "dragon_aether:hoar_bone_handle",
+  "count": 4
+ }
+}

@@ -1,0 +1,15 @@
+{
+  "values": [
+    "minecraft:torch",
+    "minecraft:soul_torch",
+    "minecraft:redstone_torch",
+    {
+      "id": "minecraft:copper_torch",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dread_torch",
+      "required": false
+    }
+  ]
+}

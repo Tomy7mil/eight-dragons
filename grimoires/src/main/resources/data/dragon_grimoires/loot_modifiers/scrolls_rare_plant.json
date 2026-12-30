@@ -1,0 +1,11 @@
+{
+  "type": "dragon_grimoires:add_scrolls",
+  "tier": 1,
+  "school": "plant",
+  "tables": {
+    "iceandfire:entities/pixie": 0.12,
+    "minecraft:chests/jungle_temple": 0.3,
+    "iceandfire:chest/plant_dragon_roost": 0.6,
+    "iceandfire:chest/plant_dragon_male_cave": 0.8
+  }
+}

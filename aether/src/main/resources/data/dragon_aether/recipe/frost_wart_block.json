@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "building",
+ "ingredients": [
+  "dragon_aether:frost_wart",
+  "dragon_aether:frost_wart",
+  "dragon_aether:frost_wart",
+  "dragon_aether:frost_wart",
+  "dragon_aether:frost_wart",
+  "dragon_aether:frost_wart",
+  "dragon_aether:frost_wart",
+  "dragon_aether:frost_wart",
+  "dragon_aether:frost_wart"
+ ],
+ "result": {
+  "id": "dragon_aether:frost_wart_block"
+ }
+}

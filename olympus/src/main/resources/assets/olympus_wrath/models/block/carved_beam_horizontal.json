@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column_horizontal",
+  "textures": {
+    "side": "olympus_wrath:block/carved_beam",
+    "end": "olympus_wrath:block/carved_beam_end"
+  }
+}

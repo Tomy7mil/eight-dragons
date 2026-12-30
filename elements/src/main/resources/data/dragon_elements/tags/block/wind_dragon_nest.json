@@ -1,0 +1,13 @@
+{
+  "values": [
+    "#minecraft:wool",
+    "minecraft:hay_block",
+    "minecraft:calcite",
+    "iceandfire:windswept_dirt",
+    "iceandfire:windswept_grass",
+    "iceandfire:windswept_stone",
+    "iceandfire:windswept_cobblestone",
+    "iceandfire:windswept_gravel",
+    "iceandfire:windswept_dirt_path"
+  ]
+}

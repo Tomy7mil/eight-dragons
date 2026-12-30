@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "olympus_wrath:block/mossy_stygian_marble_bricks"
+      },
+      {
+        "model": "olympus_wrath:block/mossy_stygian_marble_bricks_1"
+      },
+      {
+        "model": "olympus_wrath:block/mossy_stygian_marble_bricks_2"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 480915237,
+    "spacing": 30,
+    "separation": 14,
+    "exclusion_zone": {
+      "other_set": "minecraft:villages",
+      "chunk_count": 8
+    }
+  },
+  "structures": [
+    {
+      "structure": "dragon_dungeons:colossus_tower",
+      "weight": 2
+    },
+    {
+      "structure": "dragon_dungeons:catacombs",
+      "weight": 3
+    },
+    {
+      "structure": "dragon_dungeons:frozen_keep",
+      "weight": 4
+    },
+    {
+      "structure": "dragon_dungeons:root_warren",
+      "weight": 3
+    },
+    {
+      "structure": "dragon_dungeons:buried_pyramid",
+      "weight": 5
+    },
+    {
+      "structure": "dragon_dungeons:cinder_forge",
+      "weight": 3
+    }
+  ]
+}

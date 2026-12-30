@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "olympus_wrath:bronze_shard",
+    "olympus_wrath:bronze_shard",
+    "minecraft:copper_ingot",
+    "minecraft:copper_ingot"
+  ],
+  "result": {
+    "id": "olympus_wrath:celestial_bronze_ingot"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "parent": "olympus_wrath:typhon",
+  "criteria": {
+    "beaten": {
+      "trigger": "olympus_wrath:defeated",
+      "conditions": {
+        "count": 16
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "olympus_wrath:zeus_bolt"
+    },
+    "title": {
+      "translate": "advancement.olympus_wrath.all"
+    },
+    "description": {
+      "translate": "advancement.olympus_wrath.all.desc"
+    },
+    "frame": "challenge"
+  },
+  "requirements": [
+    [
+      "beaten"
+    ]
+  ],
+  "rewards": {
+    "experience": 3000
+  }
+}

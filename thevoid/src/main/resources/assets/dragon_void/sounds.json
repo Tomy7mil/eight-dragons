@@ -1,0 +1,346 @@
+{
+ "omen": {
+  "subtitle": "subtitles.dragon_void.omen",
+  "sounds": [
+   {
+    "name": "dragon_void:omen"
+   }
+  ]
+ },
+ "heart": {
+  "subtitle": "subtitles.dragon_void.heart",
+  "sounds": [
+   {
+    "name": "dragon_void:heart"
+   }
+  ]
+ },
+ "take": {
+  "subtitle": "subtitles.dragon_void.take",
+  "sounds": [
+   {
+    "name": "dragon_void:take"
+   }
+  ]
+ },
+ "words": {
+  "sounds": [
+   {
+    "name": "dragon_void:words"
+   }
+  ]
+ },
+ "stare": {
+  "subtitle": "subtitles.dragon_void.stare",
+  "sounds": [
+   {
+    "name": "dragon_void:stare"
+   }
+  ]
+ },
+ "tide": {
+  "subtitle": "subtitles.dragon_void.tide",
+  "sounds": [
+   {
+    "name": "dragon_void:tide"
+   }
+  ]
+ },
+ "pull": {
+  "subtitle": "subtitles.dragon_void.pull",
+  "sounds": [
+   {
+    "name": "dragon_void:pull"
+   }
+  ]
+ },
+ "death": {
+  "subtitle": "subtitles.dragon_void.death",
+  "sounds": [
+   {
+    "name": "dragon_void:death"
+   }
+  ]
+ },
+ "drone": {
+  "sounds": [
+   {
+    "name": "dragon_void:drone",
+    "stream": true
+   }
+  ]
+ },
+ "music.void": {
+  "sounds": [
+   {
+    "name": "dragon_void:music/void",
+    "stream": true
+   }
+  ]
+ },
+ "music.shadow": {
+  "sounds": [
+   {
+    "name": "dragon_void:music/shadow",
+    "stream": true
+   }
+  ]
+ },
+ "music.dawn": {
+  "sounds": [
+   {
+    "name": "dragon_void:music/dawn",
+    "stream": true
+   }
+  ]
+ },
+ "rise": {
+  "subtitle": "subtitles.dragon_void.rise",
+  "sounds": [
+   {
+    "name": "minecraft:mob/warden/emerge",
+    "pitch": 0.5
+   }
+  ]
+ },
+ "scream": {
+  "subtitle": "subtitles.dragon_void.scream",
+  "sounds": [
+   {
+    "name": "minecraft:mob/ghast/scream1",
+    "pitch": 0.5
+   },
+   {
+    "name": "minecraft:mob/ghast/scream2",
+    "pitch": 0.5
+   },
+   {
+    "name": "minecraft:mob/ghast/scream3",
+    "pitch": 0.5
+   },
+   {
+    "name": "minecraft:mob/ghast/scream4",
+    "pitch": 0.5
+   },
+   {
+    "name": "minecraft:mob/ghast/scream5",
+    "pitch": 0.5
+   },
+   {
+    "name": "minecraft:mob/warden/roar_1",
+    "pitch": 0.5
+   },
+   {
+    "name": "minecraft:mob/warden/roar_2",
+    "pitch": 0.5
+   },
+   {
+    "name": "minecraft:mob/warden/roar_3",
+    "pitch": 0.5
+   },
+   {
+    "name": "minecraft:mob/warden/roar_4",
+    "pitch": 0.5
+   },
+   {
+    "name": "minecraft:mob/warden/roar_5",
+    "pitch": 0.5
+   }
+  ]
+ },
+ "groan": {
+  "subtitle": "subtitles.dragon_void.groan",
+  "sounds": [
+   {
+    "name": "minecraft:mob/warden/agitated_1",
+    "pitch": 0.5
+   },
+   {
+    "name": "minecraft:mob/warden/agitated_2",
+    "pitch": 0.5
+   },
+   {
+    "name": "minecraft:mob/warden/agitated_3",
+    "pitch": 0.5
+   },
+   {
+    "name": "minecraft:mob/warden/agitated_4",
+    "pitch": 0.5
+   },
+   {
+    "name": "minecraft:mob/warden/agitated_5",
+    "pitch": 0.5
+   },
+   {
+    "name": "minecraft:mob/warden/agitated_6",
+    "pitch": 0.5
+   },
+   {
+    "name": "minecraft:mob/enderdragon/growl1",
+    "pitch": 0.5
+   },
+   {
+    "name": "minecraft:mob/enderdragon/growl3",
+    "pitch": 0.5
+   }
+  ]
+ },
+ "laugh": {
+  "subtitle": "subtitles.dragon_void.laugh",
+  "sounds": [
+   {
+    "name": "minecraft:entity/witch/ambient1",
+    "pitch": 0.42
+   },
+   {
+    "name": "minecraft:entity/witch/ambient3",
+    "pitch": 0.42
+   },
+   {
+    "name": "minecraft:entity/witch/ambient5",
+    "pitch": 0.42
+   },
+   {
+    "name": "minecraft:entity/witch/celebrate",
+    "pitch": 0.4
+   }
+  ]
+ },
+ "tear": {
+  "subtitle": "subtitles.dragon_void.tear",
+  "sounds": [
+   {
+    "name": "minecraft:mob/slime/big1",
+    "pitch": 0.3
+   },
+   {
+    "name": "minecraft:mob/slime/big2",
+    "pitch": 0.3
+   },
+   {
+    "name": "minecraft:mob/creaking/creaking_attack1",
+    "pitch": 0.4
+   },
+   {
+    "name": "minecraft:mob/creaking/creaking_attack2",
+    "pitch": 0.4
+   },
+   {
+    "name": "minecraft:mob/creaking/creaking_attack3",
+    "pitch": 0.4
+   }
+  ]
+ },
+ "skitter": {
+  "subtitle": "subtitles.dragon_void.skitter",
+  "sounds": [
+   {
+    "name": "minecraft:mob/warden/tendril_clicks_1",
+    "pitch": 0.8
+   },
+   {
+    "name": "minecraft:mob/warden/tendril_clicks_2",
+    "pitch": 0.8
+   },
+   {
+    "name": "minecraft:mob/warden/tendril_clicks_3",
+    "pitch": 0.8
+   },
+   {
+    "name": "minecraft:mob/warden/tendril_clicks_4",
+    "pitch": 0.8
+   },
+   {
+    "name": "minecraft:mob/spider/say1",
+    "pitch": 0.5
+   },
+   {
+    "name": "minecraft:mob/spider/say3",
+    "pitch": 0.5
+   }
+  ]
+ },
+ "howl": {
+  "subtitle": "subtitles.dragon_void.howl",
+  "sounds": [
+   {
+    "name": "minecraft:mob/endermen/scream1",
+    "pitch": 0.36
+   },
+   {
+    "name": "minecraft:mob/endermen/scream2",
+    "pitch": 0.36
+   },
+   {
+    "name": "minecraft:mob/endermen/scream3",
+    "pitch": 0.36
+   },
+   {
+    "name": "minecraft:mob/endermen/scream4",
+    "pitch": 0.36
+   },
+   {
+    "name": "minecraft:block/sculk_shrieker/shriek1",
+    "pitch": 0.42
+   },
+   {
+    "name": "minecraft:block/sculk_shrieker/shriek2",
+    "pitch": 0.42
+   }
+  ]
+ },
+ "strike": {
+  "subtitle": "subtitles.dragon_void.strike",
+  "sounds": [
+   {
+    "name": "minecraft:mob/warden/attack_impact_1",
+    "pitch": 0.55
+   },
+   {
+    "name": "minecraft:mob/warden/attack_impact_2",
+    "pitch": 0.55
+   },
+   {
+    "name": "minecraft:random/explode2",
+    "pitch": 0.5
+   }
+  ]
+ },
+ "whisper": {
+  "subtitle": "subtitles.dragon_void.whisper",
+  "sounds": [
+   {
+    "name": "minecraft:ambient/nether/soulsand_valley/whisper1",
+    "pitch": 0.6
+   },
+   {
+    "name": "minecraft:ambient/nether/soulsand_valley/whisper2",
+    "pitch": 0.6
+   },
+   {
+    "name": "minecraft:ambient/nether/soulsand_valley/whisper3",
+    "pitch": 0.6
+   },
+   {
+    "name": "minecraft:ambient/nether/soulsand_valley/whisper4",
+    "pitch": 0.6
+   },
+   {
+    "name": "minecraft:ambient/nether/soulsand_valley/whisper5",
+    "pitch": 0.6
+   },
+   {
+    "name": "minecraft:ambient/nether/soulsand_valley/whisper6",
+    "pitch": 0.6
+   },
+   {
+    "name": "minecraft:ambient/nether/soulsand_valley/whisper7",
+    "pitch": 0.6
+   },
+   {
+    "name": "minecraft:ambient/nether/soulsand_valley/whisper8",
+    "pitch": 0.6
+   }
+  ]
+ }
+}

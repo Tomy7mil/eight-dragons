@@ -1,0 +1,170 @@
+"""Texts of the package friends: doing things with another player, and families of players (see lang_bond_love.py for cradles, orphans and weddings)."""
+TEXTS = {}
+B = 'friend.dragon_realms.'
+
+
+def one(key, en, es): TEXTS[B + key] = (en, es)
+
+
+def many(key, *pairs):
+    for i, (en, es) in enumerate(pairs): TEXTS[f'{B}{key}.{i}'] = (en, es)
+
+
+# ---- the window
+one('hint', '%s and %s with an empty hand: do something together', '%s y %s con la mano vacía: hacer algo juntos')
+many('hello', ('You and %s. What shall we do?', '%s y tú. ¿Qué hacemos?'), ('%s looks at you.', '%s te mira.'), ('%s has a moment for you.', '%s tiene un rato para ti.'))
+one
+one
+one('yes', 'Yes', 'Sí')
+one('no.button', 'Not now', 'Ahora no')
+one('level', 'level %s', 'nivel %s')
+one
+one
+one
+one
+for k, en, es in (('wave', 'Wave', 'Saludar'), ('bow', 'Bow', 'Hacer una reverencia'), ('clap', 'Clap', 'Aplaudir'), ('cheer', 'Cheer', 'Dar vítores'), ('laugh', 'Laugh', 'Reír'), ('point', 'Point there', 'Señalar'), ('dance', 'Dance a bit', 'Bailar un poco')): one('sign.' + k, en, es)
+one('hug', 'A hug', 'Un abrazo')
+one('five', 'High five', 'Chocar los cinco')
+one('hand', 'Walk hand in hand', 'Ir de la mano')
+one('hand.off', 'Let go of the hand', 'Soltar la mano')
+one('hand.how', 'Walk side by side without running', 'Id al lado, sin correr')
+one('sit', 'Sit down side by side', 'Sentarnos')
+one('dance', 'Dance', 'Bailar')
+one('danced', 'Danced: %s %%. Your best run: %s steps', 'Baile: %s %%. Tu mejor racha: %s pasos')
+one('meal', 'Eat together', 'Comer juntos')
+one('meal.with', 'Eat together: 2 × %s', 'Comer juntos: 2 × %s')
+one('meal.need', 'you need food for two', 'lleva comida para dos')
+one('meal.gone', 'There is not enough food for two any more', 'Ya no queda comida para los dos')
+one('outing', 'Go on an outing', 'Salir de excursión')
+one('outing.nowhere', 'There is no good place for it around here', 'Por aquí no hay buen sitio')
+one('outing.off', 'The outing is for another day', 'La excursión queda para otro día')
+one('outing.panel', 'Outing with %s', 'Excursión con %s')
+one('outing.place', 'A blanket with a view', 'Una manta con buenas vistas')
+one('outing.go', 'Go there and sit down', 'Id allí y sentaos')
+one('outing.waits', 'You are being waited for', 'Te están esperando')
+one('sit.how', '%s to get up', '%s para levantarte')
+one('toast', 'Lift the glass', 'Brindar')
+one('closer', 'You are too far from each other', 'Estáis muy lejos')
+one('noroom', 'There is no room here', 'Aquí no hay sitio')
+
+# ---- asking
+one('answer', 'answer', 'responder')
+one('asked', 'You have asked %s', 'Se lo has preguntado a %s')
+one('no', '%s would rather not', '%s prefiere que no')
+one('silent', '%s has not answered', '%s no ha contestado')
+one('gone', 'It is too late for that', 'Ya es tarde para eso')
+one('bar.quiet', 'does not want to be disturbed', 'no quiere que le molesten')
+one('bar.refused', 'has said no a while ago', 'ha dicho que no hace poco')
+one('bar.asked', 'has not answered yet', 'aún no ha contestado')
+one('bar.busy', 'is busy', 'está con otra cosa')
+A = 'ask.'
+for k, en, es in (('hug', '%s wants to give you a hug', '%s quiere darte un abrazo'), ('five', '%s holds up a hand: high five?', '%s levanta la mano: ¿chocáis los cinco?'), ('hand', '%s holds out a hand to walk with you', '%s te da la mano para andar contigo'), ('sit', '%s would like to sit down with you for a while', '%s quiere sentarse un rato contigo'),
+                  ('dance', '%s asks you to dance', '%s te saca a bailar'), ('meal', '%s invites you to eat: %s', '%s te invita a comer: %s'), ('outing', '%s would like to go on an outing with you', '%s quiere salir de excursión contigo'), ('give', '%s wants to give you %s × %s', '%s quiere darte %s × %s'), ('barter', '%s wants to trade with you', '%s quiere cambiar cosas contigo'),
+                  ('duel', '%s challenges you to a friendly duel. Nobody gets hurt', '%s te reta a un duelo amistoso. Nadie sale herido'), ('aid', '%s wants to dress your wounds', '%s quiere curarte las heridas'), ('follow', '%s wants you to come along', '%s quiere que le sigas'), ('call', '%s calls you: will you come?', '%s te llama: ¿vas?'),
+                  ('sibling', '%s wants you to be family, like brothers and sisters', '%s quiere que seáis familia, como hermanos'), ('partner', '%s holds out a ring: will you make one house out of two?', '%s te tiende un anillo: ¿hacéis de dos casas una?'), ('adopt', '%s wants to give %s a home with you', '%s quiere darle un hogar a %s contigo'),
+                  ('raise', '%s asks you to look after %s, too', '%s te pide que cuides tú también de %s')): one(A + k, en, es)
+
+# ---- things
+one
+one('give.gone', 'You do not have it any more', 'Ya no lo tienes')
+one('give.full', '%s has no room for it', 'A %s no le cabe')
+one('give.full.you', 'You have no room for it', 'No te cabe')
+one('give.got', '%s gives you %s', '%s te da %s')
+one('give.done', 'For %s: %s', 'Para %s: %s')
+one('barter', 'Swap things', 'Intercambiar cosas')
+one('barter.title', 'Trade', 'Cambio')
+one('barter.mine', 'You give', 'Tú das')
+one('barter.yes', 'Agrees', 'De acuerdo')
+one('barter.thinks', 'Thinking', 'Lo piensa')
+one('barter.agree', 'I agree', 'Me vale')
+one('barter.back', 'Wait', 'Espera')
+one('barter.stop', 'Leave it', 'Dejarlo')
+one('barter.how', 'Left: the whole stack. Right: one by one', 'Izquierdo: todo el montón. Derecho: de uno en uno')
+one('barter.full', '%s has no room for all that', 'A %s no le cabe todo eso')
+one('barter.left', '%s has left the trade. Everybody keeps what is theirs', '%s ha dejado el cambio. Cada cual con lo suyo')
+one('barter.cut', 'The trade is over. Everybody keeps what is theirs', 'Se acabó el cambio. Cada cual con lo suyo')
+one('barter.far', 'You are too far from each other to trade', 'Estáis muy lejos para cambiar nada')
+one('marks', 'Show my map marks', 'Enseñarle mis marcas del mapa')
+one('marks.off', 'Hide my map marks', 'Dejar de enseñarle mis marcas')
+one('marks.hint', '%s of them', 'tienes %s')
+one('marks.zero', 'none yet', 'aún no hay')
+one('marks.on', 'shown', 'las ve')
+one('marks.shown', '%s sees your marks on the map now, also those you make later', '%s ya ve tus marcas en el mapa, también las que pongas luego')
+one('marks.hidden', '%s only sees the marks that you share with everybody', '%s ya solo ve las marcas que compartes con todos')
+one('marks.told', '%s shows you their marks on the map', '%s te enseña sus marcas del mapa')
+
+# ---- duel, wounds, ways
+one('duel', 'A friendly duel', 'Un duelo amistoso')
+one('duel.pvp', 'not allowed in this world', 'no se permite en este mundo')
+one('duel.creative', 'not in creative mode', 'en creativo no')
+one('duel.ready', 'Ready...', 'Preparados...')
+one('duel.go', 'Now!', '¡Ya!')
+one('duel.won', 'You have won the duel against %s', 'Has ganado el duelo a %s')
+one('duel.lost', '%s has won the duel', '%s ha ganado el duelo')
+one('duel.draw', 'The duel ends in a draw', 'El duelo queda en tablas')
+one('duel.cut', '%s comes in: the duel is over', 'Se mete %s: se acabó el duelo')
+one('duel.away', '%s is gone: the duel is over', '%s se ha ido: se acabó el duelo')
+one('duel.far', 'Too far apart: the duel is over', 'Demasiado lejos: se acabó el duelo')
+one('aid', 'Dress the wounds', 'Curarle las heridas')
+one('aid.again', 'has been done just now', 'acaban de curarle')
+one('aid.fight', 'not in a fight', 'en plena pelea, no')
+one('aid.still', 'Keep still for a moment', 'Quietos un momento')
+one('aid.cut', 'You could not finish', 'No has podido acabar')
+one('follow', 'Come with me', 'Ven conmigo')
+one('follow.off', 'Stop following', 'Dejar de seguir')
+one('call.comes', '%s is on the way', '%s va para allá')
+one('way.elsewhere', '%s is in another world', '%s está en otro mundo')
+
+# ---- family
+for k, en, es in (('partner', 'your partner', 'pareja'), ('sibling', 'sworn family', 'hermandad'), ('kin', 'family', 'familia'), ('far', 'family of your family', 'familia de tu familia')): one('relation.' + k, en, es)
+one('kin.sibling', 'Be like brothers and sisters', 'Hermandad: ser familia')
+one('kin.partner', 'Make one house out of two', 'Pareja: una sola casa')
+one('kin.partner.ring', 'you need a promise ring', 'hace falta un anillo de compromiso')
+one('kin.partner.has', 'you share your house with %s', 'ya compartes casa con %s')
+one('kin.partner.npc', 'you are with %s', 'ya estás con %s')
+one('kin.partner.other', '%s already has a partner', '%s ya tiene pareja')
+one('kin.partner.family', 'you are family already', 'ya sois familia')
+one('kin.promised', 'You have promised it to each other', 'Os lo habéis prometido')
+one('kin.promised.hint', 'go to a temple together', 'id juntos a un templo')
+one('kin.unpromise', 'Take back the promise', 'Deshacer la promesa')
+one('kin.unpromise.done', 'It is as it was before.', 'Todo queda como antes.')
+one('kin.unpromised', '%s takes back the promise', '%s deshace la promesa')
+one('kin.home.open', 'My home is theirs, too', 'Mi casa es también la suya')
+one('kin.home.shut', 'My home is only mine', 'Mi casa, solo mía')
+one('kin.home.is.open', 'open now', 'ahora, abierta')
+one('kin.home.is.shut', 'closed now', 'ahora, cerrada')
+one('kin.home.opened', 'Your family can live in your home as in theirs.', 'Tu familia puede vivir en tu casa como en la suya.')
+one('kin.home.closed', 'From now on your home is only yours.', 'Desde ahora tu casa es solo tuya.')
+one('kin.leave', 'Not be family any more', 'Dejar de ser familia')
+one('kin.leave.sure', 'You both keep everything: things, home and children. Do you want to stop being family with %s?', 'Los dos conserváis todo: cosas, casa e hijos. ¿Quieres dejar de ser familia de %s?')
+one('kin.leave.yes', 'Yes', 'Sí')
+one('kin.leave.no', 'No, leave it', 'No, déjalo')
+one('kin.left', '%s is not family of yours any more. You keep everything that you have', '%s ya no es de tu familia. Conservas todo lo tuyo')
+one('kin.left.you', '%s is not family of yours any more', '%s ya no es de tu familia')
+one('scene.sibling', 'Family', 'Familia')
+one('scene.sibling.0', 'You and %s shake hands, and neither of you lets go first.', '%s y tú os dais la mano, y ninguno la suelta primero.')
+one('scene.sibling.1', 'From today on, what happens to one matters to the other one.', 'Desde hoy, lo que le pase a uno le importa al otro.')
+one('scene.promise', 'A promise', 'Una promesa')
+one('scene.promise.0', 'You and %s will make one house out of two.', '%s y tú haréis de dos casas una.')
+one('scene.promise.1', 'Go together to a temple and speak with whoever keeps it.', 'Id juntos a un templo y hablad con quien lo cuide.')
+
+# ---- its page in the sheet
+one('page', 'Family', 'Familia')
+one('page.title', 'Family', 'Familia')
+one('page.home', 'At home', 'En casa')
+one('page.none', 'Family can be chosen: look at another player, %s and %s with an empty hand, and there «Family». Both have to say yes, and each can leave whenever they want.', 'La familia también se elige: mira a otro jugador, %s y %s con la mano vacía, y ahí «Familia». Tenéis que decir que sí los dos, y cada cual puede dejarlo cuando quiera.')
+one('page.siblingless', 'Other players of your family will be here.', 'Aquí saldrán otros jugadores de tu familia.')
+one('page.childless', 'Here will be whom you share your home with, and your children: in a temple there are little ones who look for a home.', 'Aquí saldrá con quien compartes casa, y tus peques: en los templos hay quien busca un hogar.')
+one('page.with', 'with %s', 'con %s')
+one('page.away', 'not here now', 'ahora no está')
+one('page.fallen', 'fallen, and not forgotten', 'cayó, y no se le olvida')
+one('page.sure', 'Not family any more?', '¿Dejar de ser familia?')
+one('page.yes', 'Yes', 'Sí')
+one('page.name', 'Name and crest of the family', 'Nombre y emblema de la familia')
+one('page.home.open', 'My home: open to the family', 'Mi casa: abierta a la familia')
+one('page.home.shut', 'My home: only for me', 'Mi casa: solo para mí')
+one('page.quiet.on', 'Do not disturb: on', 'No molestar: sí')
+one('page.quiet.off', 'Do not disturb: off', 'No molestar: no')
+one('option.quiet', 'Do not disturb', 'No molestar')
+one('option.quiet.tip', 'Other players cannot ask you for anything: no trades, duels or embraces.', 'Los demás jugadores no pueden pedirte nada: ni cambios, ni duelos, ni abrazos.')
+one('crest', 'The name of the family', 'El nombre de la familia')

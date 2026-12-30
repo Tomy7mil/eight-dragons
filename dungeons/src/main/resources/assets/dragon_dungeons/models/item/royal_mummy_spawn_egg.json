@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "dragon_dungeons:item/royal_mummy_spawn_egg"
+  }
+}

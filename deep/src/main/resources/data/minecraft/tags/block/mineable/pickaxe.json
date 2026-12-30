@@ -1,0 +1,26 @@
+{
+ "values": [
+  "dragon_deep:echo_stone",
+  "dragon_deep:polished_echo_stone",
+  "dragon_deep:echo_bricks",
+  "dragon_deep:echo_tiles",
+  "dragon_deep:echo_brick_stairs",
+  "dragon_deep:echo_tile_stairs",
+  "dragon_deep:echo_brick_slab",
+  "dragon_deep:echo_tile_slab",
+  "dragon_deep:echo_brick_wall",
+  "dragon_deep:echo_pillar",
+  "dragon_deep:chiseled_echo",
+  "dragon_deep:resonant_vein",
+  "dragon_deep:titan_bone",
+  "dragon_deep:singing_crystal",
+  "dragon_deep:crystal_lamp",
+  "dragon_deep:crystal_cluster",
+  "dragon_deep:star_crystal",
+  "dragon_deep:ember_star",
+  "dragon_deep:calm_bell",
+  "dragon_deep:pale_lantern",
+  "dragon_deep:lighthouse_lamp",
+  "dragon_deep:frozen_crystal"
+ ]
+}

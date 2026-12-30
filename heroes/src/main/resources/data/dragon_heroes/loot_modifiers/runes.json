@@ -1,0 +1,175 @@
+{
+  "type": "dragon_heroes:runes",
+  "sources": [
+    {
+      "text": "dragon_dungeons:chests/conquest",
+      "chances": [
+        1,
+        0.8,
+        0.5,
+        0.3
+      ],
+      "mirror": 0.12
+    },
+    {
+      "text": "dragon_dungeons:chests/champion",
+      "chances": [
+        0.8,
+        0.5,
+        0.3,
+        0.08
+      ],
+      "mirror": 0.03
+    },
+    {
+      "text": "dragon_dungeons:chests/tier_6",
+      "chances": [
+        0.6,
+        0.5,
+        0.3,
+        0.1
+      ]
+    },
+    {
+      "text": "dragon_dungeons:chests/tier_5",
+      "chances": [
+        0.6,
+        0.4,
+        0.2,
+        0.05
+      ]
+    },
+    {
+      "text": "dragon_dungeons:chests/tier_4",
+      "chances": [
+        0.6,
+        0.35,
+        0.1,
+        0.02
+      ]
+    },
+    {
+      "text": "dragon_dungeons:chests/tier_3",
+      "chances": [
+        0.6,
+        0.25,
+        0.06
+      ]
+    },
+    {
+      "text": "dragon_dungeons:chests",
+      "chances": [
+        0.5,
+        0.15,
+        0.02
+      ]
+    },
+    {
+      "text": "olympus_wrath:bosses",
+      "chances": [
+        1,
+        0.8,
+        0.5,
+        0.35
+      ],
+      "mirror": 0.1
+    },
+    {
+      "text": "olympus_wrath:chests",
+      "chances": [
+        0.6,
+        0.35,
+        0.12,
+        0.02
+      ]
+    },
+    {
+      "text": "iceandfire:chest",
+      "chances": [
+        0.6,
+        0.4,
+        0.15,
+        0.04
+      ],
+      "mirror": 0.02
+    },
+    {
+      "text": "chests/ancient_city",
+      "chances": [
+        0.5,
+        0.35,
+        0.15,
+        0.04
+      ],
+      "mirror": 0.03
+    },
+    {
+      "text": "chests/end_city",
+      "chances": [
+        0.5,
+        0.4,
+        0.2,
+        0.05
+      ],
+      "mirror": 0.03
+    },
+    {
+      "text": "chests/stronghold",
+      "chances": [
+        0.5,
+        0.3,
+        0.08
+      ]
+    },
+    {
+      "text": "chests/woodland",
+      "chances": [
+        0.5,
+        0.35,
+        0.12,
+        0.02
+      ],
+      "mirror": 0.02
+    },
+    {
+      "text": "chests/bastion",
+      "chances": [
+        0.5,
+        0.3,
+        0.1,
+        0.02
+      ]
+    },
+    {
+      "text": "chests/nether",
+      "chances": [
+        0.5,
+        0.25,
+        0.05
+      ]
+    },
+    {
+      "text": "trial_chambers",
+      "chances": [
+        0.4,
+        0.2,
+        0.05
+      ]
+    },
+    {
+      "text": "chests/village",
+      "chances": [
+        0.22,
+        0.03
+      ]
+    },
+    {
+      "text": "chests/",
+      "chances": [
+        0.4,
+        0.14,
+        0.02
+      ]
+    }
+  ]
+}

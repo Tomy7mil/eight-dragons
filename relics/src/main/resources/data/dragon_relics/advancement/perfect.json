@@ -1,0 +1,25 @@
+{
+  "parent": "dragon_relics:upgraded",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "dragon_relics:hourglass"
+    },
+    "title": {
+      "translate": "advancement.dragon_relics.perfect"
+    },
+    "description": {
+      "translate": "advancement.dragon_relics.perfect.desc"
+    },
+    "frame": "challenge"
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

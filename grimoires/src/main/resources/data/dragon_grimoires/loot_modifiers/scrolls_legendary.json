@@ -1,0 +1,15 @@
+{
+  "type": "dragon_grimoires:add_scrolls",
+  "tier": 3,
+  "tables": {
+    "minecraft:chests/ancient_city": 0.08,
+    "minecraft:chests/end_city_treasure": 0.1,
+    "minecraft:chests/trial_chambers/reward_ominous": 0.08,
+    "iceandfire:chest/hydra_cave": 0.15,
+    "minecraft:entities/warden": 0.5,
+    "minecraft:entities/ender_dragon": 2,
+    "minecraft:entities/wither": 1,
+    "iceandfire:entities/gorgon": 0.2,
+    "iceandfire:entities/hydra": 0.25
+  }
+}

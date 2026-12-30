@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "olympus_wrath:kronos",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:typhon",
+      "required": false
+    }
+  ]
+}

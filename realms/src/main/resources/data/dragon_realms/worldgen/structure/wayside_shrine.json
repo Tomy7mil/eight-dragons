@@ -1,0 +1,11 @@
+{
+  "type": "dragon_realms:sight",
+  "sort": "wayside_shrine",
+  "races": [
+    "human"
+  ],
+  "biomes": "#dragon_realms:has_structure/wayside_shrine",
+  "step": "surface_structures",
+  "terrain_adaptation": "none",
+  "spawn_overrides": {}
+}

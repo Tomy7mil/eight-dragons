@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "olympus_wrath:pine_shingles",
+  "result": {
+    "id": "olympus_wrath:pine_shingle_stairs",
+    "count": 1
+  }
+}

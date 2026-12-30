@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "MGM",
+    "M M",
+    "DMD"
+  ],
+  "key": {
+    "M": "iceandfire:chain",
+    "G": "minecraft:tripwire_hook",
+    "D": "dragon_relics:relic_dust"
+  },
+  "result": {
+    "id": "dragon_relics:hook_bracelet"
+  }
+}

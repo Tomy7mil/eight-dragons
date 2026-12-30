@@ -1,0 +1,14 @@
+{
+  "values": [
+    "minecraft:bow",
+    "minecraft:crossbow",
+    {
+      "id": "#spartan_weaponry_unofficial:longbows",
+      "required": false
+    },
+    {
+      "id": "#spartan_weaponry_unofficial:heavy_crossbows",
+      "required": false
+    }
+  ]
+}

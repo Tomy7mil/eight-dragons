@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "spartan_weaponry_unofficial:throwing_knife",
+  "ingredients": [
+    "spartanfire:dragon_bone_throwing_knife",
+    "iceandfire:ice_dragon_blood"
+  ],
+  "result": {
+    "count": 1,
+    "id": "spartanfire:iced_dragon_bone_throwing_knife"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "throwing_knife"
+      ]
+    }
+  ]
+}

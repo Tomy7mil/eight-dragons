@@ -1,0 +1,28 @@
+{
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "dragon_dungeons:treasure_map_1"
+    },
+    "title": {
+      "translate": "advancement.dragon_dungeons.treasure"
+    },
+    "description": {
+      "translate": "advancement.dragon_dungeons.treasure.desc"
+    },
+    "frame": "goal"
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "dragon_dungeons:root",
+  "rewards": {
+    "experience": 150
+  }
+}

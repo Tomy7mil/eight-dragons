@@ -1,0 +1,11 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "building",
+ "ingredients": [
+  "dragon_deep:lamp_stem"
+ ],
+ "result": {
+  "id": "dragon_deep:lamp_planks",
+  "count": 4
+ }
+}

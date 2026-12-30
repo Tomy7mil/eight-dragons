@@ -1,0 +1,28 @@
+{
+ "parent": "dragon_deep:root",
+ "display": {
+  "icon": {
+   "id": "dragon_deep:tuning_fork"
+  },
+  "title": {
+   "translate": "advancement.dragon_deep.tuned"
+  },
+  "description": {
+   "translate": "advancement.dragon_deep.tuned.desc"
+  }
+ },
+ "criteria": {
+  "tuned": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "dragon_deep:tuned": 1
+      }
+     }
+    ]
+   }
+  }
+ }
+}

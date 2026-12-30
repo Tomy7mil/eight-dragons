@@ -1,0 +1,32 @@
+{
+  "parent": "dragon_packs:root",
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#dragon_packs:upgrades"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "dragon_packs:magnet"
+    },
+    "title": {
+      "translate": "advancement.dragon_packs.upgrade"
+    },
+    "description": {
+      "translate": "advancement.dragon_packs.upgrade.desc"
+    },
+    "frame": "task"
+  },
+  "requirements": [
+    [
+      "has"
+    ]
+  ]
+}

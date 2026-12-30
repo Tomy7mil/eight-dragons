@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "pattern": [
+  "#",
+  "x",
+  "#"
+ ],
+ "key": {
+  "#": "dragon_deep:echo_brick_slab",
+  "x": "dragon_deep:resonant_shard"
+ },
+ "result": {
+  "id": "dragon_deep:chiseled_echo",
+  "count": 2
+ }
+}

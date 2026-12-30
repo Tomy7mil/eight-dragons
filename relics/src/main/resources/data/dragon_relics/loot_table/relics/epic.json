@@ -1,0 +1,162 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:fire_necklace"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:fire_belt"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:ice_necklace"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:ice_belt"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:lightning_necklace"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:lightning_belt"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:water_necklace"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:water_belt"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:plant_necklace"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:plant_belt"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:earth_necklace"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:earth_belt"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:wind_necklace"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:wind_belt"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:echo_ring"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:twin_seal"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:shadow_ring"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:rider_ring"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:hydra_necklace"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:siren_tear"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:berserk_bracelet"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:archer_bracelet"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:hook_bracelet"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:rune_bracelet"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:serpent_belt"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:soul_lantern"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:mirror_charm"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:blood_vial"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:amphithere_cape"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:shadow_cape"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:stymphalian_cape"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:arcane_circlet"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:ram_horns"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:cyclops_eye"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:rain_gloves"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:seven_league_boots"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:ember_boots"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:quake_boots"
+        }
+      ]
+    }
+  ]
+}

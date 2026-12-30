@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/cube_bottom_top",
+ "textures": {
+  "bottom": "dragon_aether:block/aether_anchor_bottom",
+  "side": "dragon_aether:block/aether_anchor_side0",
+  "top": "dragon_aether:block/aether_anchor_top_off"
+ }
+}

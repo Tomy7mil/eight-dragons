@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:block/template_lantern",
+ "textures": {
+  "lantern": "dragon_deep:block/pale_lantern"
+ }
+}

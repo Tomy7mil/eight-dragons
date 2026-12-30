@@ -1,0 +1,112 @@
+{
+  "model": {
+    "type": "minecraft:composite",
+    "models": [
+      {
+        "type": "minecraft:select",
+        "property": "dragon_grimoires:scroll",
+        "tier": true,
+        "cases": [
+          {
+            "when": "0",
+            "model": {
+              "type": "minecraft:model",
+              "model": "dragon_grimoires:item/scroll_0"
+            }
+          },
+          {
+            "when": "1",
+            "model": {
+              "type": "minecraft:model",
+              "model": "dragon_grimoires:item/scroll_1"
+            }
+          },
+          {
+            "when": "2",
+            "model": {
+              "type": "minecraft:model",
+              "model": "dragon_grimoires:item/scroll_2"
+            }
+          },
+          {
+            "when": "3",
+            "model": {
+              "type": "minecraft:model",
+              "model": "dragon_grimoires:item/scroll_3"
+            }
+          }
+        ],
+        "fallback": {
+          "type": "minecraft:model",
+          "model": "dragon_grimoires:item/blank_scroll"
+        }
+      },
+      {
+        "type": "minecraft:select",
+        "property": "dragon_grimoires:scroll",
+        "tier": false,
+        "cases": [
+          {
+            "when": "fire",
+            "model": {
+              "type": "minecraft:model",
+              "model": "dragon_grimoires:item/seal_fire"
+            }
+          },
+          {
+            "when": "ice",
+            "model": {
+              "type": "minecraft:model",
+              "model": "dragon_grimoires:item/seal_ice"
+            }
+          },
+          {
+            "when": "lightning",
+            "model": {
+              "type": "minecraft:model",
+              "model": "dragon_grimoires:item/seal_lightning"
+            }
+          },
+          {
+            "when": "water",
+            "model": {
+              "type": "minecraft:model",
+              "model": "dragon_grimoires:item/seal_water"
+            }
+          },
+          {
+            "when": "plant",
+            "model": {
+              "type": "minecraft:model",
+              "model": "dragon_grimoires:item/seal_plant"
+            }
+          },
+          {
+            "when": "earth",
+            "model": {
+              "type": "minecraft:model",
+              "model": "dragon_grimoires:item/seal_earth"
+            }
+          },
+          {
+            "when": "wind",
+            "model": {
+              "type": "minecraft:model",
+              "model": "dragon_grimoires:item/seal_wind"
+            }
+          },
+          {
+            "when": "arcane",
+            "model": {
+              "type": "minecraft:model",
+              "model": "dragon_grimoires:item/seal_arcane"
+            }
+          }
+        ],
+        "fallback": {
+          "type": "minecraft:empty"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+ "parent": "dragon_aether:debris",
+ "display": {
+  "icon": {
+   "id": "dragon_aether:aetherite_chestplate"
+  },
+  "title": {
+   "translate": "advancement.dragon_aether.armor"
+  },
+  "description": {
+   "translate": "advancement.dragon_aether.armor.desc"
+  },
+  "frame": "challenge"
+ },
+ "criteria": {
+  "has": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "dragon_aether:aetherite_helmet"
+     },
+     {
+      "items": "dragon_aether:aetherite_chestplate"
+     },
+     {
+      "items": "dragon_aether:aetherite_leggings"
+     },
+     {
+      "items": "dragon_aether:aetherite_boots"
+     }
+    ]
+   }
+  }
+ },
+ "rewards": {
+  "experience": 100
+ }
+}

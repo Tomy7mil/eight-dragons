@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:smelting",
+ "category": "blocks",
+ "cookingtime": 200,
+ "experience": 0.1,
+ "ingredient": "dragon_aether:polished_whitestone_bricks",
+ "result": {
+  "id": "dragon_aether:cracked_polished_whitestone_bricks"
+ }
+}

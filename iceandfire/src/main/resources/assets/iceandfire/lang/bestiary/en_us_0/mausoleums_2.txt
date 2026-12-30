@@ -1,0 +1,24 @@
+<item><iceandfire:dragonforge_plant_brick 0 11 21 0.625>
+<text><39.2 32 0.945 3A741C 0 §lPlant>
+<text><14.2 50 0.945 303030 0 A mound with a tree on top and a>
+<text><14.2 59.45 0.945 303030 0 cellar among its roots, in jungles>
+<text><14.2 68.9 0.945 303030 0 and forests. Thornlings, satyrs>
+<text><14.2 78.35 0.945 303030 0 and daughters of Arachne.>
+<item><iceandfire:dragonforge_earth_brick 0 11 94 0.625>
+<text><39.2 124 0.945 8A5A22 0 §lEarth>
+<text><14.2 142 0.945 303030 0 A pit with a building in it, its roof>
+<text><14.2 151.45 0.945 303030 0 level with the ground, in badlands,>
+<text><14.2 160.9 0.945 303030 0 peaks and taigas. Mummies and>
+<text><14.2 170.35 0.945 303030 0 scorpions.>
+<item><iceandfire:dragonforge_wind_brick 0 166 14 0.625>
+<text><232.9 24 0.945 3F7583 0 §lWind>
+<text><207.9 42 0.945 303030 0 A white hall on arches: one goes>
+<text><207.9 51.45 0.945 303030 0 up inside a tower. In meadows and>
+<text><207.9 60.9 0.945 303030 0 hills. Harpies, hoplites and>
+<text><207.9 70.35 0.945 303030 0 einherjar.>
+<item><iceandfire:dragonforge_arcane_brick 0 166 88 0.625>
+<text><232.9 116 0.945 7A2FB0 0 §lArcane>
+<text><207.9 134 0.945 303030 0 A black sphere with two rings that>
+<text><207.9 143.45 0.945 303030 0 nobody holds, on the outer>
+<text><207.9 152.9 0.945 303030 0 islands of the End. Shades and>
+<text><207.9 162.35 0.945 303030 0 void stalkers.>

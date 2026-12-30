@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": {
+      "sprite": "dragon_dungeons:block/seal_barrier",
+      "force_translucent": true
+    }
+  }
+}

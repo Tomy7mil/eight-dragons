@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "MDM",
+    "DGD",
+    "MDM"
+  ],
+  "key": {
+    "M": "#iceandfire:scales/dragon",
+    "G": "#iceandfire:dragon_hearts",
+    "D": "dragon_relics:relic_dust"
+  },
+  "result": {
+    "id": "dragon_relics:dragon_mantle"
+  }
+}

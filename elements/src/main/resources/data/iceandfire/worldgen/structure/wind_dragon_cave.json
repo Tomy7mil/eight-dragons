@@ -1,0 +1,6 @@
+{
+  "type": "dragon_elements:wind_dragon_cave",
+  "biomes": "#iceandfire:structure_gen/wind_cave",
+  "spawn_overrides": {},
+  "step": "surface_structures"
+}

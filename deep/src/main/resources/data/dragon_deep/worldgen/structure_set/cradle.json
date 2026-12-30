@@ -1,0 +1,18 @@
+{
+ "structures": [
+  {
+   "structure": "dragon_deep:cradle",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 40,
+  "separation": 18,
+  "salt": 903317725,
+  "exclusion_zone": {
+   "other_set": "dragon_dungeons:echo",
+   "chunk_count": 7
+  }
+ }
+}

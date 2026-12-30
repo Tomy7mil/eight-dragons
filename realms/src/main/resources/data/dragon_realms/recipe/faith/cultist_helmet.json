@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "WBW",
+    "W W"
+  ],
+  "key": {
+    "W": "minecraft:black_wool",
+    "B": "minecraft:bone"
+  },
+  "result": {
+    "id": "dragon_realms:cultist_helmet",
+    "count": 1
+  }
+}

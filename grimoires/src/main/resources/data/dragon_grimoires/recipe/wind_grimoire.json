@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " P ",
+    "CBC",
+    " C "
+  ],
+  "key": {
+    "P": "#dragon_grimoires:wind_dragon_heart",
+    "C": "#dragon_grimoires:wind_dragon_scales",
+    "B": "dragon_grimoires:novice_grimoire"
+  },
+  "result": {
+    "id": "dragon_grimoires:wind_grimoire"
+  }
+}

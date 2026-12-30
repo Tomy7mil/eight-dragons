@@ -1,0 +1,8 @@
+{
+ "sound_event": "dragon_deep:music_disc.echo",
+ "description": {
+  "translate": "jukebox_song.dragon_deep.echo"
+ },
+ "length_in_seconds": 111.6,
+ "comparator_output": 11
+}

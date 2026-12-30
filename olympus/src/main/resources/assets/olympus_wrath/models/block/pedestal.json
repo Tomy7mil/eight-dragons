@@ -1,0 +1,353 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "mould": "olympus_wrath:block/marble_moulding",
+    "marble": "olympus_wrath:block/polished_marble",
+    "side": "olympus_wrath:block/marble_frieze",
+    "gold": "olympus_wrath:block/gold_trim",
+    "particle": "olympus_wrath:block/polished_marble"
+  },
+  "elements": [
+    {
+      "from": [
+        1,
+        0,
+        1
+      ],
+      "to": [
+        15,
+        2,
+        15
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            1,
+            14,
+            15,
+            16
+          ],
+          "texture": "#mould"
+        },
+        "south": {
+          "uv": [
+            1,
+            14,
+            15,
+            16
+          ],
+          "texture": "#mould"
+        },
+        "west": {
+          "uv": [
+            1,
+            14,
+            15,
+            16
+          ],
+          "texture": "#mould"
+        },
+        "east": {
+          "uv": [
+            1,
+            14,
+            15,
+            16
+          ],
+          "texture": "#mould"
+        },
+        "up": {
+          "uv": [
+            1,
+            1,
+            15,
+            15
+          ],
+          "texture": "#marble"
+        },
+        "down": {
+          "uv": [
+            1,
+            1,
+            15,
+            15
+          ],
+          "texture": "#mould",
+          "cullface": "down"
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        2,
+        2
+      ],
+      "to": [
+        14,
+        3,
+        14
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            13,
+            14,
+            14
+          ],
+          "texture": "#gold"
+        },
+        "south": {
+          "uv": [
+            2,
+            13,
+            14,
+            14
+          ],
+          "texture": "#gold"
+        },
+        "west": {
+          "uv": [
+            2,
+            13,
+            14,
+            14
+          ],
+          "texture": "#gold"
+        },
+        "east": {
+          "uv": [
+            2,
+            13,
+            14,
+            14
+          ],
+          "texture": "#gold"
+        },
+        "up": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": "#gold"
+        },
+        "down": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": "#gold"
+        }
+      }
+    },
+    {
+      "from": [
+        3,
+        3,
+        3
+      ],
+      "to": [
+        13,
+        7.4,
+        13
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            3,
+            5,
+            13,
+            9.4
+          ],
+          "texture": "#side"
+        },
+        "south": {
+          "uv": [
+            3,
+            5,
+            13,
+            9.4
+          ],
+          "texture": "#side"
+        },
+        "west": {
+          "uv": [
+            3,
+            5,
+            13,
+            9.4
+          ],
+          "texture": "#side"
+        },
+        "east": {
+          "uv": [
+            3,
+            5,
+            13,
+            9.4
+          ],
+          "texture": "#side"
+        },
+        "up": {
+          "uv": [
+            3,
+            3,
+            13,
+            13
+          ],
+          "texture": "#side"
+        },
+        "down": {
+          "uv": [
+            3,
+            3,
+            13,
+            13
+          ],
+          "texture": "#side"
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        7.4,
+        2
+      ],
+      "to": [
+        14,
+        8.4,
+        14
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            7.6,
+            14,
+            8.6
+          ],
+          "texture": "#gold"
+        },
+        "south": {
+          "uv": [
+            2,
+            7.6,
+            14,
+            8.6
+          ],
+          "texture": "#gold"
+        },
+        "west": {
+          "uv": [
+            2,
+            7.6,
+            14,
+            8.6
+          ],
+          "texture": "#gold"
+        },
+        "east": {
+          "uv": [
+            2,
+            7.6,
+            14,
+            8.6
+          ],
+          "texture": "#gold"
+        },
+        "up": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": "#gold"
+        },
+        "down": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": "#gold"
+        }
+      }
+    },
+    {
+      "from": [
+        1.4,
+        8.4,
+        1.4
+      ],
+      "to": [
+        14.6,
+        10,
+        14.6
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            1.4000000000000004,
+            6,
+            14.6,
+            7.6
+          ],
+          "texture": "#mould"
+        },
+        "south": {
+          "uv": [
+            1.4,
+            6,
+            14.6,
+            7.6
+          ],
+          "texture": "#mould"
+        },
+        "west": {
+          "uv": [
+            1.4,
+            6,
+            14.6,
+            7.6
+          ],
+          "texture": "#mould"
+        },
+        "east": {
+          "uv": [
+            1.4000000000000004,
+            6,
+            14.6,
+            7.6
+          ],
+          "texture": "#mould"
+        },
+        "up": {
+          "uv": [
+            1.4,
+            1.4,
+            14.6,
+            14.6
+          ],
+          "texture": "#marble"
+        },
+        "down": {
+          "uv": [
+            1.4,
+            1.4000000000000004,
+            14.6,
+            14.6
+          ],
+          "texture": "#mould"
+        }
+      }
+    }
+  ]
+}

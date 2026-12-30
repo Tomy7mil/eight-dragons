@@ -1,0 +1,9 @@
+{
+ "type": "minecraft:smithing_transform",
+ "addition": "#dragon_aether:aetherite_materials",
+ "base": "minecraft:diamond_chestplate",
+ "result": {
+  "id": "dragon_aether:aetherite_chestplate"
+ },
+ "template": "dragon_aether:aetherite_upgrade_smithing_template"
+}

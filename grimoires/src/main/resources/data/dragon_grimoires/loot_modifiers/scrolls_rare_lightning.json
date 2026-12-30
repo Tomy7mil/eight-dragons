@@ -1,0 +1,10 @@
+{
+  "type": "dragon_grimoires:add_scrolls",
+  "tier": 1,
+  "school": "lightning",
+  "tables": {
+    "iceandfire:entities/amphithere": 0.15,
+    "iceandfire:chest/lightning_dragon_roost": 0.6,
+    "iceandfire:chest/lightning_dragon_male_cave": 0.8
+  }
+}

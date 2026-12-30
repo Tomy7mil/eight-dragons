@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/template_hanging_sign_rot_2",
+ "textures": {
+  "all": "dragon_aether:block/dusk_hanging_sign",
+  "particle": "dragon_aether:block/stripped_dusk_stem"
+ }
+}

@@ -1,0 +1,24 @@
+<item><iceandfire:dragonforge_fire_brick 0 11 21 0.625>
+<text><39.2 32 0.945 A0301C 0 §lFuego>
+<text><14.2 50 0.945 303030 0 Un monte negro que humea, en>
+<text><14.2 59.45 0.945 303030 0 desiertos y llanuras. Diablillos de>
+<text><14.2 68.9 0.945 303030 0 la forja, empusas, cubos de>
+<text><14.2 78.35 0.945 303030 0 magma y gólems de escoria.>
+<item><iceandfire:dragonforge_ice_brick 0 11 94 0.625>
+<text><39.2 124 0.945 2A7396 0 §lHielo>
+<text><14.2 142 0.945 303030 0 El más antiguo, bajo la nieve de>
+<text><14.2 151.45 0.945 303030 0 las tierras heladas. Lo guardan>
+<text><14.2 160.9 0.945 303030 0 los Terrores.>
+<item><iceandfire:dragonforge_lightning_brick 0 166 14 0.625>
+<text><232.9 24 0.945 6A3FB0 0 §lRayo>
+<text><207.9 42 0.945 303030 0 Una cúpula de cobre verde entre>
+<text><207.9 51.45 0.945 303030 0 ocho obeliscos, en sabanas,>
+<text><207.9 60.9 0.945 303030 0 girasoles y pantanos. Guardias>
+<text><207.9 70.35 0.945 303030 0 de hueso, observadores y>
+<text><207.9 79.8 0.945 303030 0 autómatas.>
+<item><iceandfire:dragonforge_water_brick 0 166 88 0.625>
+<text><232.9 116 0.945 1F55A8 0 §lAgua>
+<text><207.9 134 0.945 303030 0 Un pozo en el mar, bajo un anillo>
+<text><207.9 143.45 0.945 303030 0 de arcos. Se baja por la pared,>
+<text><207.9 152.9 0.945 303030 0 junto a una cascada. Ahogados y>
+<text><207.9 162.35 0.945 303030 0 guardias abisales.>

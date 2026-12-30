@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " M ",
+    "MGM",
+    " M "
+  ],
+  "key": {
+    "M": "iceandfire:dragonbone",
+    "G": "iceandfire:dragon_flute"
+  },
+  "result": {
+    "id": "dragon_relics:dragon_whistle"
+  }
+}

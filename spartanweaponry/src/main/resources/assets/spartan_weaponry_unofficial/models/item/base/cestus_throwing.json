@@ -1,0 +1,73 @@
+{
+  "parent": "spartan_weaponry_unofficial:item/base/cestus",
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        0,
+        270
+      ],
+      "translation": [
+        0.0,
+        -2.0,
+        2.75
+      ],
+      "scale": [
+        1.2,
+        1.2,
+        0.6
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        0,
+        270
+      ],
+      "translation": [
+        0.0,
+        -2.0,
+        2.75
+      ],
+      "scale": [
+        1.2,
+        1.2,
+        0.6
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        30,
+        330,
+        330
+      ],
+      "translation": [
+        0.0,
+        -1.0,
+        -2.5
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        0.5
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        30,
+        330,
+        330
+      ],
+      "translation": [
+        0.0,
+        -1.0,
+        -2.5
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        0.5
+      ]
+    }
+  }
+}

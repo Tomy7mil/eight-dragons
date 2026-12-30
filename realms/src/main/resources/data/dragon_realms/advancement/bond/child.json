@@ -1,0 +1,27 @@
+{
+  "parent": "dragon_realms:bond/wed",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "dragon_realms:cradle"
+    },
+    "title": {
+      "translate": "advancement.dragon_realms.bond.child"
+    },
+    "description": {
+      "translate": "advancement.dragon_realms.bond.child.desc"
+    },
+    "show_toast": true,
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

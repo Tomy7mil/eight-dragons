@@ -1,0 +1,42 @@
+<image><drawings_arcanedragon.png 15 22 284 92 168 60 1>
+<image><drawings_arcanedragon.png 82 165 453 92 30 30 1>
+<image><drawings_arcanedragon.png 254 13 0 169 72 52 1>
+
+
+
+
+
+
+
+§lSu aliento§r es un rayo recto de
+luz. Hiere a todo el que cruza,
+atraviesa la mitad de los
+encantamientos y rompe la
+protección de quien toca.
+
+Su esfera se pliega en una
+singularidad.
+
+
+
+
+
+
+
+
+
+
+
+§lSingularidades y estrellas.§r
+Las singularidades arrastran a
+los enemigos y estallan sin romper
+un solo bloque; las estrellas los
+persiguen. Las tuyas no tocan a
+amigos, vecinos ni ganado.
+
+§lAntes de cada aliento§r se le
+hincha el pecho un segundo. Es el
+momento de apartarse.
+
+§lEn la rueda§r está en el centro:
+no vence a nadie y nadie lo vence.

@@ -1,0 +1,31 @@
+{
+  "parent": "olympus_wrath:nemean_lion",
+  "criteria": {
+    "beaten": {
+      "trigger": "olympus_wrath:defeated",
+      "conditions": {
+        "boss": "chimera"
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "olympus_wrath:chimera_trophy"
+    },
+    "title": {
+      "translate": "advancement.olympus_wrath.chimera"
+    },
+    "description": {
+      "translate": "advancement.olympus_wrath.chimera.desc"
+    },
+    "frame": "task"
+  },
+  "requirements": [
+    [
+      "beaten"
+    ]
+  ],
+  "rewards": {
+    "experience": 100
+  }
+}

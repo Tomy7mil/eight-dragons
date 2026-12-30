@@ -1,0 +1,30 @@
+{
+ "values": [
+  "#dragon_aether:dawn_stems",
+  "#dragon_aether:dusk_stems",
+  "dragon_aether:dawn_planks",
+  "dragon_aether:dawn_stairs",
+  "dragon_aether:dawn_slab",
+  "dragon_aether:dawn_fence",
+  "dragon_aether:dawn_fence_gate",
+  "dragon_aether:dawn_door",
+  "dragon_aether:dawn_trapdoor",
+  "dragon_aether:dawn_pressure_plate",
+  "dragon_aether:dawn_button",
+  "dragon_aether:dawn_sign",
+  "dragon_aether:dawn_hanging_sign",
+  "dragon_aether:dawn_shelf",
+  "dragon_aether:dusk_planks",
+  "dragon_aether:dusk_stairs",
+  "dragon_aether:dusk_slab",
+  "dragon_aether:dusk_fence",
+  "dragon_aether:dusk_fence_gate",
+  "dragon_aether:dusk_door",
+  "dragon_aether:dusk_trapdoor",
+  "dragon_aether:dusk_pressure_plate",
+  "dragon_aether:dusk_button",
+  "dragon_aether:dusk_sign",
+  "dragon_aether:dusk_hanging_sign",
+  "dragon_aether:dusk_shelf"
+ ]
+}

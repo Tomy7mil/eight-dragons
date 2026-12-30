@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "package": "dragonheroes.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "PlayerMixin", "AttributesMixin", "CombatRulesMixin"
+  ],
+  "client": [
+    "client.ContainerScreenAccessor",
+    "client.ToastsAccessor", "client.AdvancementToastAccessor", "client.InkMixin",
+    "client.PreparedRenderTypeMixin", "client.RenderPipelinesMixin",
+    "client.SwirlsMixin", "client.TooltipMixin", "client.ScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XXX",
+    "BRB",
+    "XXX"
+  ],
+  "key": {
+    "X": "olympus_wrath:polished_marble",
+    "B": "minecraft:blue_dye",
+    "R": "minecraft:red_dye"
+  },
+  "result": {
+    "id": "olympus_wrath:painted_frieze",
+    "count": 6
+  }
+}

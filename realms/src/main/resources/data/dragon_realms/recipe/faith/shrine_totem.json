@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "F",
+    "L",
+    "L"
+  ],
+  "key": {
+    "L": "#minecraft:logs",
+    "F": "minecraft:feather"
+  },
+  "result": {
+    "id": "dragon_realms:shrine_totem",
+    "count": 1
+  }
+}

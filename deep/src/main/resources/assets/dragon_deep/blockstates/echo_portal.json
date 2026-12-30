@@ -1,0 +1,100 @@
+{
+ "variants": {
+  "axis=x,u=0,v=0": {
+   "model": "dragon_deep:block/echo_portal_x_0_0"
+  },
+  "axis=z,u=0,v=0": {
+   "model": "dragon_deep:block/echo_portal_z_0_0"
+  },
+  "axis=x,u=0,v=1": {
+   "model": "dragon_deep:block/echo_portal_x_0_1"
+  },
+  "axis=z,u=0,v=1": {
+   "model": "dragon_deep:block/echo_portal_z_0_1"
+  },
+  "axis=x,u=0,v=2": {
+   "model": "dragon_deep:block/echo_portal_x_0_2"
+  },
+  "axis=z,u=0,v=2": {
+   "model": "dragon_deep:block/echo_portal_z_0_2"
+  },
+  "axis=x,u=0,v=3": {
+   "model": "dragon_deep:block/echo_portal_x_0_3"
+  },
+  "axis=z,u=0,v=3": {
+   "model": "dragon_deep:block/echo_portal_z_0_3"
+  },
+  "axis=x,u=1,v=0": {
+   "model": "dragon_deep:block/echo_portal_x_1_0"
+  },
+  "axis=z,u=1,v=0": {
+   "model": "dragon_deep:block/echo_portal_z_1_0"
+  },
+  "axis=x,u=1,v=1": {
+   "model": "dragon_deep:block/echo_portal_x_1_1"
+  },
+  "axis=z,u=1,v=1": {
+   "model": "dragon_deep:block/echo_portal_z_1_1"
+  },
+  "axis=x,u=1,v=2": {
+   "model": "dragon_deep:block/echo_portal_x_1_2"
+  },
+  "axis=z,u=1,v=2": {
+   "model": "dragon_deep:block/echo_portal_z_1_2"
+  },
+  "axis=x,u=1,v=3": {
+   "model": "dragon_deep:block/echo_portal_x_1_3"
+  },
+  "axis=z,u=1,v=3": {
+   "model": "dragon_deep:block/echo_portal_z_1_3"
+  },
+  "axis=x,u=2,v=0": {
+   "model": "dragon_deep:block/echo_portal_x_2_0"
+  },
+  "axis=z,u=2,v=0": {
+   "model": "dragon_deep:block/echo_portal_z_2_0"
+  },
+  "axis=x,u=2,v=1": {
+   "model": "dragon_deep:block/echo_portal_x_2_1"
+  },
+  "axis=z,u=2,v=1": {
+   "model": "dragon_deep:block/echo_portal_z_2_1"
+  },
+  "axis=x,u=2,v=2": {
+   "model": "dragon_deep:block/echo_portal_x_2_2"
+  },
+  "axis=z,u=2,v=2": {
+   "model": "dragon_deep:block/echo_portal_z_2_2"
+  },
+  "axis=x,u=2,v=3": {
+   "model": "dragon_deep:block/echo_portal_x_2_3"
+  },
+  "axis=z,u=2,v=3": {
+   "model": "dragon_deep:block/echo_portal_z_2_3"
+  },
+  "axis=x,u=3,v=0": {
+   "model": "dragon_deep:block/echo_portal_x_3_0"
+  },
+  "axis=z,u=3,v=0": {
+   "model": "dragon_deep:block/echo_portal_z_3_0"
+  },
+  "axis=x,u=3,v=1": {
+   "model": "dragon_deep:block/echo_portal_x_3_1"
+  },
+  "axis=z,u=3,v=1": {
+   "model": "dragon_deep:block/echo_portal_z_3_1"
+  },
+  "axis=x,u=3,v=2": {
+   "model": "dragon_deep:block/echo_portal_x_3_2"
+  },
+  "axis=z,u=3,v=2": {
+   "model": "dragon_deep:block/echo_portal_z_3_2"
+  },
+  "axis=x,u=3,v=3": {
+   "model": "dragon_deep:block/echo_portal_x_3_3"
+  },
+  "axis=z,u=3,v=3": {
+   "model": "dragon_deep:block/echo_portal_z_3_3"
+  }
+ }
+}

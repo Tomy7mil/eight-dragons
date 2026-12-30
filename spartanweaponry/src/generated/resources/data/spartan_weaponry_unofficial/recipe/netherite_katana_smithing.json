@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "#c:ingots/netherite",
+  "base": "spartan_weaponry_unofficial:diamond_katana",
+  "result": {
+    "count": 1,
+    "id": "spartan_weaponry_unofficial:netherite_katana"
+  },
+  "template": "minecraft:netherite_upgrade_smithing_template"
+}

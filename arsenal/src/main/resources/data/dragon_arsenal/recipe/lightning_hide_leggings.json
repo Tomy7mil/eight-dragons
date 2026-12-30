@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "MMM",
+  "J J",
+  "M M"
+ ],
+ "key": {
+  "M": "#dragon_grimoires:lightning_dragon_scales",
+  "J": "dragon_arsenal:lightning_scaled_leather"
+ },
+ "result": {
+  "id": "dragon_arsenal:lightning_hide_leggings"
+ }
+}

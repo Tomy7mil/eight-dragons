@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "J J",
+  "MMM",
+  "MMM"
+ ],
+ "key": {
+  "M": "#dragon_grimoires:water_dragon_scales",
+  "J": "dragon_arsenal:water_feathered_scaled_leather"
+ },
+ "result": {
+  "id": "dragon_arsenal:water_archer_hide_chestplate"
+ }
+}

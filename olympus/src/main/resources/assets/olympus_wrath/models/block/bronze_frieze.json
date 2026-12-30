@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "side": "olympus_wrath:block/bronze_frieze",
+    "end": "olympus_wrath:block/bronze_plates"
+  }
+}

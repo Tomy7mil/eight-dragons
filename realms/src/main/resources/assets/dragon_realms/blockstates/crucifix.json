@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "dragon_realms:block/crucifix"
+    },
+    "facing=east": {
+      "model": "dragon_realms:block/crucifix",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "dragon_realms:block/crucifix",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "dragon_realms:block/crucifix",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  " M ",
+  "MGM",
+  "GMG"
+ ],
+ "key": {
+  "M": "iceandfire:dragonsteel_arcane_ingot",
+  "G": "dragon_grimoires:arcane_gem"
+ },
+ "result": {
+  "id": "dragon_arsenal:arcane_dragonsteel_ward"
+ }
+}

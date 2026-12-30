@@ -1,0 +1,20 @@
+{
+ "type": "neoforge:add_table",
+ "condition": {
+  "type": "minecraft:all_of",
+  "terms": [
+   {
+    "type": "neoforge:loot_table_id",
+    "loot_table_id": "minecraft:charged_creeper/root"
+   },
+   {
+    "type": "minecraft:entity_properties",
+    "entity": "this",
+    "predicate": {
+     "minecraft:entity_type": "dragon_aether:hoar_skeleton"
+    }
+   }
+  ]
+ },
+ "table": "dragon_aether:charged_creeper/hoar_skeleton"
+}

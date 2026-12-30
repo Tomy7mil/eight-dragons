@@ -1,0 +1,38 @@
+<image><drawings_arcanedragon.png 12 56 0 0 170 91 1>
+Hay un octavo elemento del que
+casi nadie habla: el arcano, la
+magia sin mezcla.
+
+
+
+
+
+
+
+
+
+
+
+Lleva runas en la piel, y se
+encienden cuando usa su magia.
+
+
+
+
+§lDónde vive.§r Salvaje, en ninguna
+parte. Todos vienen del dragón
+del End, el padre de la estirpe, y
+solo se ven los que alguien ha
+criado.
+
+§lCómo es.§r De noche al raso y en
+el End se cura solo. A media vida
+se envuelve en runas que paran
+la mitad de los golpes.
+
+§lCon un mago.§r A quien lo monta le
+da maná, de 1,8 a 5 por segundo
+según su edad; a los que están
+cerca, la mitad. Su aliento crece
+con el poder arcano del jinete,
+hasta un 50 % más.

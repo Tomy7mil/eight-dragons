@@ -1,0 +1,112 @@
+{
+ "values": {
+  "dragon_aether:dawn_stem": {
+   "transformer": "minecraft:axe",
+   "transform_data": {
+    "block_state_provider": {
+     "type": "minecraft:rule_based",
+     "rules": [
+      {
+       "if_true": {
+        "type": "minecraft:matching_blocks",
+        "blocks": "dragon_aether:dawn_stem"
+       },
+       "then": {
+        "type": "minecraft:copy_properties",
+        "source": {
+         "id": "dragon_aether:stripped_dawn_stem",
+         "properties": {
+          "axis": "y"
+         }
+        }
+       }
+      }
+     ]
+    },
+    "item_damage_per_use": 1,
+    "sound": "minecraft:item.axe.strip"
+   }
+  },
+  "dragon_aether:dawn_hyphae": {
+   "transformer": "minecraft:axe",
+   "transform_data": {
+    "block_state_provider": {
+     "type": "minecraft:rule_based",
+     "rules": [
+      {
+       "if_true": {
+        "type": "minecraft:matching_blocks",
+        "blocks": "dragon_aether:dawn_hyphae"
+       },
+       "then": {
+        "type": "minecraft:copy_properties",
+        "source": {
+         "id": "dragon_aether:stripped_dawn_hyphae",
+         "properties": {
+          "axis": "y"
+         }
+        }
+       }
+      }
+     ]
+    },
+    "item_damage_per_use": 1,
+    "sound": "minecraft:item.axe.strip"
+   }
+  },
+  "dragon_aether:dusk_stem": {
+   "transformer": "minecraft:axe",
+   "transform_data": {
+    "block_state_provider": {
+     "type": "minecraft:rule_based",
+     "rules": [
+      {
+       "if_true": {
+        "type": "minecraft:matching_blocks",
+        "blocks": "dragon_aether:dusk_stem"
+       },
+       "then": {
+        "type": "minecraft:copy_properties",
+        "source": {
+         "id": "dragon_aether:stripped_dusk_stem",
+         "properties": {
+          "axis": "y"
+         }
+        }
+       }
+      }
+     ]
+    },
+    "item_damage_per_use": 1,
+    "sound": "minecraft:item.axe.strip"
+   }
+  },
+  "dragon_aether:dusk_hyphae": {
+   "transformer": "minecraft:axe",
+   "transform_data": {
+    "block_state_provider": {
+     "type": "minecraft:rule_based",
+     "rules": [
+      {
+       "if_true": {
+        "type": "minecraft:matching_blocks",
+        "blocks": "dragon_aether:dusk_hyphae"
+       },
+       "then": {
+        "type": "minecraft:copy_properties",
+        "source": {
+         "id": "dragon_aether:stripped_dusk_hyphae",
+         "properties": {
+          "axis": "y"
+         }
+        }
+       }
+      }
+     ]
+    },
+    "item_damage_per_use": 1,
+    "sound": "minecraft:item.axe.strip"
+   }
+  }
+ }
+}

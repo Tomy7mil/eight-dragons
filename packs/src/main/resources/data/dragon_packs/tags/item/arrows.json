@@ -1,0 +1,9 @@
+{
+  "values": [
+    "#minecraft:arrows",
+    {
+      "id": "#spartan_weaponry_unofficial:bolts",
+      "required": false
+    }
+  ]
+}

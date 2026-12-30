@@ -1,0 +1,49 @@
+<item><minecraft:moss_block 0 137 56 1>
+<item><minecraft:moss_block 0 130 60 1>
+<item><minecraft:moss_block 0 145 60 1>
+<item><minecraft:moss_block 0 137 64 1>
+<image><drawings_plantdragon.png 279 102 410 119 24 33 1>
+<image><drawings_plantdragon.png 236 99 0 197 110 66 1>
+<image><drawings_plantdragon.png 28 69 385 119 24 33 1>
+<image><drawings_plantdragon.png 66 69 410 119 24 33 1>
+<image><drawings_plantdragon.png 104 69 435 119 24 33 1>
+<image><drawings_plantdragon.png 142 69 460 119 24 33 1>
+Vencida la dragona de planta más
+vieja que he encontrado, vi lo que
+había estado guardando: un huevo
+cubierto de escamas.
+
+
+
+
+
+Los hay frondosos, floridos,
+otoñales y fúngicos. Solo las
+hembras de 75 días o más, las que
+duermen en cuevas, llevan uno, y
+sale junto con el corazón.
+
+
+
+
+
+
+Olía a tierra mojada. Lo dejé una
+noche en la hierba y ni se movió;
+lo dejé en el musgo, y le salió un
+brote.
+
+Quiere lo mismo que un pájaro:
+una cama blanda y verde. La
+hierba corriente no lo es.
+
+
+
+
+
+
+
+
+Sobre el musgo se puso a
+mecerse, y a los seis minutos salió
+una cría con hojas en la cabeza.

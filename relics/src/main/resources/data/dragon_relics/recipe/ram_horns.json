@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "MGM",
+    "M M",
+    "D D"
+  ],
+  "key": {
+    "M": "minecraft:leather",
+    "G": "minecraft:goat_horn",
+    "D": "dragon_relics:relic_dust"
+  },
+  "result": {
+    "id": "dragon_relics:ram_horns"
+  }
+}

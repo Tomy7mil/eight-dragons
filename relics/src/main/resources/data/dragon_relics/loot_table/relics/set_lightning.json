@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:lightning_ring"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:lightning_bracelet"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:lightning_necklace"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:lightning_belt"
+        }
+      ]
+    }
+  ]
+}

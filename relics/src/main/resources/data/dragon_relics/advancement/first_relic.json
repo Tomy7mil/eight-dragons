@@ -1,0 +1,25 @@
+{
+  "parent": "dragon_relics:root",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "dragon_relics:mana_ring"
+    },
+    "title": {
+      "translate": "advancement.dragon_relics.first_relic"
+    },
+    "description": {
+      "translate": "advancement.dragon_relics.first_relic.desc"
+    },
+    "frame": "task"
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

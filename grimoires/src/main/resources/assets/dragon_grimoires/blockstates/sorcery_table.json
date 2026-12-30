@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "dragon_grimoires:block/sorcery_table"
+    },
+    "facing=east": {
+      "model": "dragon_grimoires:block/sorcery_table",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "dragon_grimoires:block/sorcery_table",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "dragon_grimoires:block/sorcery_table",
+      "y": 270
+    }
+  }
+}

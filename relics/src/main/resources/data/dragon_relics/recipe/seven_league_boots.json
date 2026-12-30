@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "MDM",
+    "MGM",
+    "MDM"
+  ],
+  "key": {
+    "M": "minecraft:leather",
+    "G": "iceandfire:hippogryph_talon",
+    "D": "dragon_relics:relic_dust"
+  },
+  "result": {
+    "id": "dragon_relics:seven_league_boots"
+  }
+}

@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/door_bottom_right_open",
+ "textures": {
+  "bottom": "dragon_deep:block/lamp_door_bottom",
+  "top": "dragon_deep:block/lamp_door_top"
+ }
+}

@@ -1,0 +1,16 @@
+{
+  "entities": [
+    "dragon_realms:companion"
+  ],
+  "slots": [
+    "head",
+    "necklace",
+    "back",
+    "charm",
+    "bracelet",
+    "ring",
+    "hands",
+    "belt",
+    "feet"
+  ]
+}

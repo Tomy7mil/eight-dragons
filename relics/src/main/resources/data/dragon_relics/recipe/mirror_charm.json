@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "DMD",
+    "MGM",
+    " M "
+  ],
+  "key": {
+    "M": "minecraft:glass_pane",
+    "G": "iceandfire:cockatrice_eye",
+    "D": "dragon_relics:relic_dust"
+  },
+  "result": {
+    "id": "dragon_relics:mirror_charm"
+  }
+}

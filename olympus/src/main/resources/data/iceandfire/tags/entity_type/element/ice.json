@@ -1,0 +1,24 @@
+{
+  "values": [
+    {
+      "id": "olympus_wrath:cerberus",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:hades",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:shade",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:garm",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:hel_draugr",
+      "required": false
+    }
+  ]
+}

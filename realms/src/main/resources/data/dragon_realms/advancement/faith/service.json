@@ -1,0 +1,25 @@
+{
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "dragon_realms:church_bell"
+    },
+    "title": {
+      "translate": "advancement.dragon_realms.faith.service"
+    },
+    "description": {
+      "translate": "advancement.dragon_realms.faith.service.desc"
+    },
+    "frame": "task"
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "dragon_realms:faith/root"
+}

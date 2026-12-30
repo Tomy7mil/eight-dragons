@@ -1,0 +1,11 @@
+{
+  "type": "dragon_realms:sight",
+  "sort": "ruin",
+  "races": [
+    "elf"
+  ],
+  "biomes": "#dragon_realms:has_structure/ruin_elf",
+  "step": "surface_structures",
+  "terrain_adaptation": "none",
+  "spawn_overrides": {}
+}

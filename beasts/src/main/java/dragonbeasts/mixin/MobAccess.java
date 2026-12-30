@@ -1,0 +1,14 @@
+package dragonbeasts.mixin;
+
+import net.minecraft.sounds.SoundEvent;
+import net.minecraft.world.entity.Mob;
+import org.jspecify.annotations.Nullable;
+import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.gen.Invoker;
+
+@Mixin(Mob.class)
+public interface MobAccess {
+    @Invoker("getAmbientSound")
+    @Nullable
+    SoundEvent dragonBeasts$ambient();
+}

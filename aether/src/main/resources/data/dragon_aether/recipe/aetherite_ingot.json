@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "group": "netherite_ingot",
+ "ingredients": [
+  "dragon_aether:aetherite_scrap",
+  "dragon_aether:aetherite_scrap",
+  "dragon_aether:aetherite_scrap",
+  "dragon_aether:aetherite_scrap",
+  "iceandfire:silver_ingot",
+  "iceandfire:silver_ingot",
+  "iceandfire:silver_ingot",
+  "iceandfire:silver_ingot"
+ ],
+ "result": {
+  "id": "dragon_aether:aetherite_ingot"
+ }
+}

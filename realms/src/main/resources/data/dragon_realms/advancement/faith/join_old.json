@@ -1,0 +1,25 @@
+{
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "dragon_realms:old_talisman"
+    },
+    "title": {
+      "translate": "advancement.dragon_realms.faith.join_old"
+    },
+    "description": {
+      "translate": "advancement.dragon_realms.faith.join_old.desc"
+    },
+    "frame": "task"
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "dragon_realms:faith/root"
+}

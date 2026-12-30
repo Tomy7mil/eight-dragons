@@ -1,0 +1,129 @@
+{
+  "values": [
+    {
+      "id": "iceandfire:armor_silver_metal_helmet",
+      "required": false
+    },
+    {
+      "id": "iceandfire:armor_silver_metal_chestplate",
+      "required": false
+    },
+    {
+      "id": "iceandfire:armor_silver_metal_leggings",
+      "required": false
+    },
+    {
+      "id": "iceandfire:armor_silver_metal_boots",
+      "required": false
+    },
+    {
+      "id": "iceandfire:silver_sword",
+      "required": false
+    },
+    {
+      "id": "iceandfire:silver_axe",
+      "required": false
+    },
+    {
+      "id": "iceandfire:silver_pickaxe",
+      "required": false
+    },
+    {
+      "id": "iceandfire:silver_shovel",
+      "required": false
+    },
+    {
+      "id": "iceandfire:silver_hoe",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:silver_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:silver_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:silver_longsword",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:silver_katana",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:silver_saber",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:silver_rapier",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:silver_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:silver_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:silver_warhammer",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:silver_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:silver_halberd",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:silver_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:silver_lance",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:silver_battleaxe",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:silver_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:silver_glaive",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:silver_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:silver_scythe",
+      "required": false
+    },
+    "minecraft:diamond_helmet",
+    "minecraft:diamond_chestplate",
+    "minecraft:diamond_leggings",
+    "minecraft:diamond_boots",
+    "minecraft:diamond_sword",
+    "minecraft:diamond_axe",
+    "minecraft:diamond_pickaxe",
+    "minecraft:bow",
+    "minecraft:shield",
+    {
+      "id": "spartan_weaponry_unofficial:longbow_silver_strengthened",
+      "required": false
+    },
+    {
+      "id": "spartan_weaponry_unofficial:heavy_crossbow_silver_strengthened",
+      "required": false
+    }
+  ]
+}

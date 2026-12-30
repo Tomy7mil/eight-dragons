@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " M ",
+    "MGM",
+    " M "
+  ],
+  "key": {
+    "M": "iceandfire:pixie_dust",
+    "G": "iceandfire:pixie_jar_empty"
+  },
+  "result": {
+    "id": "dragon_relics:pixie_lamp"
+  }
+}

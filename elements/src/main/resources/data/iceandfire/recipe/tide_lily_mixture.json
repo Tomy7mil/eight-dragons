@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:chorus_fruit",
+    "iceandfire:tide_lily",
+    "minecraft:bowl"
+  ],
+  "result": {
+    "id": "iceandfire:water_stew",
+    "count": 1
+  }
+}

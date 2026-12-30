@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "olympus_wrath:medusa",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:arachne",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:hydra",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:spiderling",
+      "required": false
+    }
+  ]
+}

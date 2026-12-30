@@ -1,0 +1,22 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 70429583,
+    "spacing": 28,
+    "separation": 11,
+    "exclusion_zone": {
+      "other_set": "olympus_wrath:trials",
+      "chunk_count": 7
+    }
+  },
+  "structures": [
+    {
+      "structure": "olympus_wrath:strait_of_messina",
+      "weight": 2
+    },
+    {
+      "structure": "olympus_wrath:sunken_temple",
+      "weight": 2
+    }
+  ]
+}

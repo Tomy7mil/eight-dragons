@@ -1,0 +1,130 @@
+{
+ "has_precipitation": false,
+ "temperature": 0.6,
+ "downfall": 0.0,
+ "carvers": [],
+ "effects": {
+  "water_color": "#141a22"
+ },
+ "attributes": {
+  "minecraft:visual/fog_color": "#050607",
+  "minecraft:visual/ambient_light_color": "#010101",
+  "minecraft:visual/water_fog_color": "#040506",
+  "minecraft:visual/fog_start_distance": 16.0,
+  "minecraft:visual/fog_end_distance": 118.0,
+  "minecraft:visual/ambient_particles": {
+   "modifier": "append",
+   "argument": [
+    {
+     "particle": {
+      "type": "dragon_deep:mote"
+     },
+     "probability": 0.006
+    }
+   ]
+  },
+  "minecraft:audio/background_music": {
+   "default": {
+    "sound": "dragon_deep:music.echo",
+    "min_delay": 500,
+    "max_delay": 2200
+   }
+  },
+  "minecraft:gameplay/natural_mob_spawns": {
+   "modifier": "overlay",
+   "argument": {
+    "spawn_costs": {
+     "dragon_deep:listener": {
+      "energy_budget": 0.19,
+      "charge": 1.0
+     },
+     "dragon_deep:chorister": {
+      "energy_budget": 0.19,
+      "charge": 1.0
+     },
+     "dragon_deep:bell_golem": {
+      "energy_budget": 0.19,
+      "charge": 1.0
+     },
+     "dragon_deep:bone_gnawer": {
+      "energy_budget": 0.062,
+      "charge": 0.55
+     },
+     "dragon_deep:crystal_urchin": {
+      "energy_budget": 0.062,
+      "charge": 0.55
+     }
+    },
+    "spawns_by_category": {
+     "creature": [],
+     "monster": [
+      {
+       "type": "dragon_deep:chorister",
+       "weight": 8,
+       "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 1,
+        "max_inclusive": 2
+       }
+      },
+      {
+       "type": "dragon_deep:bell_golem",
+       "weight": 4,
+       "count": 1
+      },
+      {
+       "type": "dragon_deep:listener",
+       "weight": 6,
+       "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 1,
+        "max_inclusive": 2
+       }
+      }
+     ],
+     "ambient": [
+      {
+       "type": "dragon_deep:sigh",
+       "weight": 5,
+       "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 1,
+        "max_inclusive": 2
+       }
+      },
+      {
+       "type": "dragon_deep:lamp_moth",
+       "weight": 5,
+       "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 1,
+        "max_inclusive": 2
+       }
+      }
+     ]
+    }
+   }
+  }
+ },
+ "features": [
+  [],
+  [],
+  [
+   "dragon_deep:rock"
+  ],
+  [],
+  [],
+  [],
+  [],
+  [
+   "dragon_deep:hanging_quarter"
+  ],
+  [
+   "dragon_deep:vault"
+  ],
+  [
+   "dragon_deep:hanging_quarter_plants"
+  ],
+  []
+ ]
+}

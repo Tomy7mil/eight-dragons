@@ -1,0 +1,11 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "redstone",
+ "group": "wooden_button",
+ "ingredients": [
+  "dragon_aether:dusk_planks"
+ ],
+ "result": {
+  "id": "dragon_aether:dusk_button"
+ }
+}

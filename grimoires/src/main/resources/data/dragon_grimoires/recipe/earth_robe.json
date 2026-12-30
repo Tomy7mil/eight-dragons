@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "J J",
+    "MMM",
+    "MMM"
+  ],
+  "key": {
+    "M": "#dragon_grimoires:earth_dragon_scales",
+    "J": "#minecraft:wool"
+  },
+  "result": {
+    "id": "dragon_grimoires:earth_robe"
+  }
+}

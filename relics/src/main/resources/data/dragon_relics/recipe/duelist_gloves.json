@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "M M",
+    "MGM"
+  ],
+  "key": {
+    "M": "minecraft:red_wool",
+    "G": "minecraft:diamond"
+  },
+  "result": {
+    "id": "dragon_relics:duelist_gloves"
+  }
+}

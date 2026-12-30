@@ -1,0 +1,8 @@
+{
+  "type": "olympus_wrath:lair",
+  "lair": "north_shrine",
+  "biomes": "#olympus_wrath:has_structure/north_shrine",
+  "spawn_overrides": {},
+  "step": "surface_structures",
+  "terrain_adaptation": "beard_thin"
+}

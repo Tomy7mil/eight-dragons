@@ -1,0 +1,11 @@
+{
+  "type": "dragon_realms:sight",
+  "sort": "ruin",
+  "races": [
+    "orc"
+  ],
+  "biomes": "#dragon_realms:has_structure/ruin_orc",
+  "step": "surface_structures",
+  "terrain_adaptation": "none",
+  "spawn_overrides": {}
+}

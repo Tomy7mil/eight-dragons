@@ -1,0 +1,72 @@
+{
+ "type": "dragon_aether:aether",
+ "generator": {
+  "type": "minecraft:noise",
+  "settings": "dragon_aether:aether",
+  "biome_source": {
+   "type": "minecraft:multi_noise",
+   "biomes": [
+    {
+     "biome": "dragon_aether:aether_wastes",
+     "parameters": {
+      "temperature": 0.0,
+      "humidity": 0.0,
+      "continentalness": 0.0,
+      "erosion": 0.0,
+      "depth": 0.0,
+      "weirdness": 0.0,
+      "offset": 0.0
+     }
+    },
+    {
+     "biome": "dragon_aether:anima_valley",
+     "parameters": {
+      "temperature": 0.0,
+      "humidity": -0.5,
+      "continentalness": 0.0,
+      "erosion": 0.0,
+      "depth": 0.0,
+      "weirdness": 0.0,
+      "offset": 0.0
+     }
+    },
+    {
+     "biome": "dragon_aether:dawn_forest",
+     "parameters": {
+      "temperature": 0.42,
+      "humidity": 0.0,
+      "continentalness": 0.0,
+      "erosion": 0.0,
+      "depth": 0.0,
+      "weirdness": 0.0,
+      "offset": 0.0
+     }
+    },
+    {
+     "biome": "dragon_aether:dusk_forest",
+     "parameters": {
+      "temperature": 0.0,
+      "humidity": 0.48,
+      "continentalness": 0.0,
+      "erosion": 0.0,
+      "depth": 0.0,
+      "weirdness": 0.0,
+      "offset": 0.3
+     }
+    },
+    {
+     "biome": "dragon_aether:ice_deltas",
+     "parameters": {
+      "temperature": -0.5,
+      "humidity": 0.0,
+      "continentalness": 0.0,
+      "erosion": 0.0,
+      "depth": 0.0,
+      "weirdness": 0.0,
+      "offset": 0.17
+     }
+    }
+   ]
+  }
+ }
+}

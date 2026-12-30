@@ -1,0 +1,48 @@
+<item><minecraft:white_wool 0 137 56 1>
+<item><minecraft:hay_block 0 130 60 1>
+<item><minecraft:light_blue_wool 0 145 60 1>
+<item><minecraft:white_wool 0 137 64 1>
+<image><drawings_winddragon.png 279 102 73 164 24 33 1>
+<image><drawings_winddragon.png 236 99 173 164 110 66 1>
+<image><drawings_winddragon.png 28 69 73 164 24 33 1>
+<image><drawings_winddragon.png 66 69 98 164 24 33 1>
+<image><drawings_winddragon.png 104 69 123 164 24 33 1>
+<image><drawings_winddragon.png 142 69 148 164 24 33 1>
+After beating the oldest mother of
+wind that I have found, I saw what
+she had been guarding: an egg
+covered with scales.
+
+
+
+
+
+There are cirrus, dusk, zephyr
+and tempest ones. Only females of
+75 days or more, those who sleep
+in caves, carry one, and it comes
+out with the heart.
+
+
+
+
+
+
+It weighed nothing. In the house it
+did nothing but roll towards the
+window.
+
+I took it outside and it calmed
+down, but it found the ground
+hard. With a hay bale under it, it
+stopped complaining.
+
+
+
+
+
+
+
+
+It rocked with every gust, and I
+was afraid that it would fly away.

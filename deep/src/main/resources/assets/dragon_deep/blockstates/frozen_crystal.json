@@ -1,0 +1,10 @@
+{
+ "variants": {
+  "low=false": {
+   "model": "dragon_deep:block/frozen_crystal"
+  },
+  "low=true": {
+   "model": "dragon_deep:block/frozen_crystal_low"
+  }
+ }
+}

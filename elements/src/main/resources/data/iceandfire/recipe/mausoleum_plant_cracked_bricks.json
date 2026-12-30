@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "iceandfire:mausoleum_plant_bricks",
+  "result": {
+    "id": "iceandfire:mausoleum_plant_cracked_bricks"
+  }
+}

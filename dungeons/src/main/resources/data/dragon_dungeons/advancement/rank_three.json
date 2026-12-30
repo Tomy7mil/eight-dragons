@@ -1,0 +1,28 @@
+{
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "dragon_dungeons:legendary_casket"
+    },
+    "title": {
+      "translate": "advancement.dragon_dungeons.rank_three"
+    },
+    "description": {
+      "translate": "advancement.dragon_dungeons.rank_three.desc"
+    },
+    "frame": "challenge"
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "dragon_dungeons:colossus_tower",
+  "rewards": {
+    "experience": 1500
+  }
+}

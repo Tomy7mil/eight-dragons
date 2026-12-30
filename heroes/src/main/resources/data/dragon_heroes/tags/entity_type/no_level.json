@@ -1,0 +1,14 @@
+{
+  "values": [
+    "minecraft:warden",
+    {
+      "id": "iceandfire:mob_skull",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dread_horse",
+      "required": false
+    },
+    "#dragon_heroes:mighty"
+  ]
+}

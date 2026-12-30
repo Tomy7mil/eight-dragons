@@ -1,0 +1,8 @@
+{
+  "values": [
+    "minecraft:piglin",
+    "minecraft:zombified_piglin",
+    { "id": "dragon_aether:cowling", "required": false },
+    { "id": "dragon_aether:zombified_cowling", "required": false }
+  ]
+}

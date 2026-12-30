@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:chorus_fruit",
+    "iceandfire:star_lily",
+    "minecraft:bowl"
+  ],
+  "result": {
+    "id": "iceandfire:arcane_stew",
+    "count": 1
+  }
+}

@@ -1,0 +1,49 @@
+{
+ "variants": {
+  "facing=south,piece=0": {
+   "model": "dragon_realms:block/signpost_0"
+  },
+  "facing=south,piece=1": {
+   "model": "dragon_realms:block/signpost_1"
+  },
+  "facing=south,piece=2": {
+   "model": "dragon_realms:block/signpost_2"
+  },
+  "facing=west,piece=0": {
+   "model": "dragon_realms:block/signpost_0",
+   "y": 90
+  },
+  "facing=west,piece=1": {
+   "model": "dragon_realms:block/signpost_1",
+   "y": 90
+  },
+  "facing=west,piece=2": {
+   "model": "dragon_realms:block/signpost_2",
+   "y": 90
+  },
+  "facing=north,piece=0": {
+   "model": "dragon_realms:block/signpost_0",
+   "y": 180
+  },
+  "facing=north,piece=1": {
+   "model": "dragon_realms:block/signpost_1",
+   "y": 180
+  },
+  "facing=north,piece=2": {
+   "model": "dragon_realms:block/signpost_2",
+   "y": 180
+  },
+  "facing=east,piece=0": {
+   "model": "dragon_realms:block/signpost_0",
+   "y": 270
+  },
+  "facing=east,piece=1": {
+   "model": "dragon_realms:block/signpost_1",
+   "y": 270
+  },
+  "facing=east,piece=2": {
+   "model": "dragon_realms:block/signpost_2",
+   "y": 270
+  }
+ }
+}

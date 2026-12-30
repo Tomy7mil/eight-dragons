@@ -1,0 +1,57 @@
+<item><iceandfire:dragonscales_verdant,iceandfire:dragonscales_blossom,iceandfire:dragonscales_autumn,iceandfire:dragonscales_fungal 0 208 16 0.5>
+<item><iceandfire:dragonbone 0 226 16 0.5>
+<item><iceandfire:plant_dragon_blood 0 244 16 0.5>
+<item><iceandfire:plant_dragon_heart 0 262 16 0.5>
+<item><iceandfire:plant_dragon_flesh 0 280 16 0.5>
+<item><iceandfire:dragon_skull_plant 0 298 16 0.5>
+<item><iceandfire:bramble_lily 0 316 16 0.5>
+<item><iceandfire:plant_stew 0 334 16 0.5>
+<item><iceandfire:summoning_crystal_plant 0 352 16 0.5>
+<item><iceandfire:armor_verdant_helmet,iceandfire:armor_blossom_helmet,iceandfire:armor_autumn_helmet,iceandfire:armor_fungal_helmet 0 208 35 0.5>
+<item><iceandfire:armor_verdant_chestplate,iceandfire:armor_blossom_chestplate,iceandfire:armor_autumn_chestplate,iceandfire:armor_fungal_chestplate 0 226 35 0.5>
+<item><iceandfire:armor_verdant_leggings,iceandfire:armor_blossom_leggings,iceandfire:armor_autumn_leggings,iceandfire:armor_fungal_leggings 0 244 35 0.5>
+<item><iceandfire:armor_verdant_boots,iceandfire:armor_blossom_boots,iceandfire:armor_autumn_boots,iceandfire:armor_fungal_boots 0 262 35 0.5>
+<item><iceandfire:dragonbone_sword_plant 0 280 35 0.5>
+<item><iceandfire:dragonsteel_plant_ingot 0 298 35 0.5>
+<item><iceandfire:dragonsteel_plant_sword 0 316 35 0.5>
+<item><iceandfire:dragonforge_plant_core 0 334 35 0.5>
+<item><iceandfire:dragonforge_plant_brick 0 352 35 0.5>
+§lWhat is left.§r A body gives
+scales, bones, flesh, a heart and
+the skull to an empty hand. The
+blood is taken with bottles, before
+one gets to the heart.
+
+Its flesh heals for some seconds,
+but it also roots.
+
+§lWith its blood,§r weapons of bone
+root and make thorns grow.
+
+Its lily, that of brambles, grows in
+jungles, dark and flower forests
+and lush caves.
+
+
+
+
+
+
+
+
+
+
+§lFour pieces§r of its armour give
+25% more damage with its element,
+half of what you take from it, and
+also: you heal little by little, and
+neither poison nor roots touch
+you.
+
+§lIts forge§r asks for bricks of its
+scales and for its own breath. Out
+of iron and its blood comes
+dragonsteel.
+
+§lIts mausoleum§r is a mound with a
+tree on top.

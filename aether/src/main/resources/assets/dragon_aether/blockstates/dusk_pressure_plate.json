@@ -1,0 +1,10 @@
+{
+ "variants": {
+  "powered=false": {
+   "model": "dragon_aether:block/dusk_pressure_plate"
+  },
+  "powered=true": {
+   "model": "dragon_aether:block/dusk_pressure_plate_down"
+  }
+ }
+}

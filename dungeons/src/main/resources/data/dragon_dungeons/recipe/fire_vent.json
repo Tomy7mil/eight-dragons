@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "III",
+    "BFB",
+    "BBB"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "B": "minecraft:polished_blackstone",
+    "F": "minecraft:blaze_powder"
+  },
+  "result": {
+    "id": "dragon_dungeons:fire_vent",
+    "count": 2
+  }
+}

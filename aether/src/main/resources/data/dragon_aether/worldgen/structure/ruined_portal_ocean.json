@@ -1,0 +1,15 @@
+{
+ "type": "dragon_aether:ruin",
+ "dress": "ocean",
+ "ways": [
+  {
+   "lie": "sunken",
+   "hollow": 0.0,
+   "weight": 1
+  }
+ ],
+ "biomes": "#dragon_aether:has_structure/ruined_portal_ocean",
+ "spawn_overrides": {},
+ "step": "surface_structures",
+ "terrain_adaptation": "none"
+}

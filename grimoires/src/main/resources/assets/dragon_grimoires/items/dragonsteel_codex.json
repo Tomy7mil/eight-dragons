@@ -1,0 +1,19 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "dragon_grimoires:item/dragonsteel_codex",
+    "tints": [
+      {
+        "type": "minecraft:dye",
+        "default": -13090744
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -1
+      },
+      {
+        "type": "dragon_grimoires:gem"
+      }
+    ]
+  }
+}

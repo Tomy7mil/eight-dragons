@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "dragon_realms:block/faith/shrine_circle_elf"
+  }
+}

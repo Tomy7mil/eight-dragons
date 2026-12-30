@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "MGM",
+    "M M",
+    " M "
+  ],
+  "key": {
+    "M": "minecraft:dead_bush",
+    "G": "minecraft:cactus"
+  },
+  "result": {
+    "id": "dragon_relics:thorn_bracelet"
+  }
+}

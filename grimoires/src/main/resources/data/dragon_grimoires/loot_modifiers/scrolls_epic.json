@@ -1,0 +1,25 @@
+{
+  "type": "dragon_grimoires:add_scrolls",
+  "tier": 2,
+  "tables": {
+    "minecraft:chests/woodland_mansion": 0.25,
+    "minecraft:chests/ancient_city": 0.5,
+    "minecraft:chests/end_city_treasure": 0.45,
+    "minecraft:chests/bastion_treasure": 0.6,
+    "minecraft:chests/trial_chambers/reward_ominous": 0.5,
+    "minecraft:chests/stronghold_library": 0.15,
+    "iceandfire:chest/mausoleum_chest": 0.3,
+    "iceandfire:chest/mausoleum_fire": 0.3,
+    "iceandfire:chest/mausoleum_lightning": 0.3,
+    "iceandfire:chest/mausoleum_water": 0.3,
+    "iceandfire:chest/mausoleum_plant": 0.3,
+    "iceandfire:chest/mausoleum_earth": 0.3,
+    "iceandfire:chest/mausoleum_wind": 0.3,
+    "iceandfire:chest/mausoleum_arcane": 0.3,
+    "iceandfire:chest/hydra_cave": 0.7,
+    "minecraft:entities/warden": 1,
+    "iceandfire:entities/dread_lich": 0.8,
+    "iceandfire:entities/gorgon": 1,
+    "iceandfire:entities/hydra": 1
+  }
+}

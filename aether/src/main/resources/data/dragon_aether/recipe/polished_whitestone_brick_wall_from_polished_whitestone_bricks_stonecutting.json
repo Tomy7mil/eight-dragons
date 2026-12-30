@@ -1,0 +1,7 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": "dragon_aether:polished_whitestone_bricks",
+ "result": {
+  "id": "dragon_aether:polished_whitestone_brick_wall"
+ }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "MGM",
+    "M M",
+    " M "
+  ],
+  "key": {
+    "M": "#iceandfire:scales/dragon/fire",
+    "G": "iceandfire:fire_dragon_blood"
+  },
+  "result": {
+    "id": "dragon_relics:fire_bracelet"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "olympus_wrath:lair",
+  "lair": "valhalla",
+  "biomes": "#olympus_wrath:has_structure/valhalla",
+  "spawn_overrides": {},
+  "step": "surface_structures",
+  "terrain_adaptation": "beard_thin"
+}

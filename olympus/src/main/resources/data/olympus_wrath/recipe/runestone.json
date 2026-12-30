@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "CD",
+    "DC"
+  ],
+  "key": {
+    "C": "minecraft:cobbled_deepslate",
+    "D": "minecraft:stone"
+  },
+  "result": {
+    "id": "olympus_wrath:runestone",
+    "count": 4
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_bottom_top",
+  "textures": {
+    "bottom": "iceandfire:block/windswept_dirt",
+    "top": "iceandfire:block/windswept_grass_top",
+    "side": "iceandfire:block/windswept_grass_side"
+  }
+}

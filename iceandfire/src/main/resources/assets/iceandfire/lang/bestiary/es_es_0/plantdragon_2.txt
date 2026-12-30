@@ -1,0 +1,41 @@
+<image><drawings_plantdragon.png 15 22 111 119 169 76 1>
+<image><drawings_plantdragon.png 82 174 281 119 30 30 1>
+<image><drawings_plantdragon.png 254 13 312 119 72 52 1>
+
+
+
+
+
+
+
+
+
+§lSu aliento§r es un vendaval de
+hojas y polen. Envenena y
+enraíza: casi no te deja andar, y
+el fuego y el hielo te hacen un
+25 % más.
+
+Sus semillas estallan en zarzas.
+
+
+
+
+
+
+
+
+
+
+§lLas zarzas.§r Desde los 25 días
+las hace brotar del suelo, en fila
+hacia ti o en un anillo que se
+cierra. La tierra se mueve un
+instante antes: apártate.
+
+§lAntes de cada aliento§r se le
+hincha el pecho un segundo. Es el
+momento de apartarse.
+
+§lVence§r a la tierra y al rayo.
+§lTeme§r al fuego y al hielo.

@@ -1,0 +1,11 @@
+{
+  "type": "dragon_realms:sight",
+  "sort": "ruin",
+  "races": [
+    "triton"
+  ],
+  "biomes": "#dragon_realms:has_structure/ruin_triton",
+  "step": "surface_structures",
+  "terrain_adaptation": "none",
+  "spawn_overrides": {}
+}

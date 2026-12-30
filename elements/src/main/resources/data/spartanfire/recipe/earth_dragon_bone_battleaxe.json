@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "spartan_weaponry_unofficial:battleaxe",
+  "ingredients": [
+    "spartanfire:dragon_bone_battleaxe",
+    "iceandfire:earth_dragon_blood"
+  ],
+  "result": {
+    "count": 1,
+    "id": "spartanfire:earth_dragon_bone_battleaxe"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "battleaxe"
+      ]
+    }
+  ]
+}

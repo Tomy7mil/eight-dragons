@@ -1,0 +1,49 @@
+<item><minecraft:moss_block 0 137 56 1>
+<item><minecraft:moss_block 0 130 60 1>
+<item><minecraft:moss_block 0 145 60 1>
+<item><minecraft:moss_block 0 137 64 1>
+<image><drawings_plantdragon.png 279 102 410 119 24 33 1>
+<image><drawings_plantdragon.png 236 99 0 197 110 66 1>
+<image><drawings_plantdragon.png 28 69 385 119 24 33 1>
+<image><drawings_plantdragon.png 66 69 410 119 24 33 1>
+<image><drawings_plantdragon.png 104 69 435 119 24 33 1>
+<image><drawings_plantdragon.png 142 69 460 119 24 33 1>
+After beating the oldest mother of
+plant that I have found, I saw
+what she had been guarding: an
+egg covered with scales.
+
+
+
+
+
+There are verdant, blossom,
+autumn and fungal ones. Only
+females of 75 days or more, those
+who sleep in caves, carry one,
+and it comes out with the heart.
+
+
+
+
+
+
+It smelled of wet earth. I left it a
+night on the grass and it did not
+move; I left it on moss, and a
+sprout came out.
+
+It wants what a bird wants: a soft
+green bed. Common grass is not
+one.
+
+
+
+
+
+
+
+
+On the moss it began to rock, and
+after six minutes out came a
+hatchling with leaves on its head.

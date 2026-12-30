@@ -1,0 +1,8 @@
+{
+ "type": "dragon_deep:place",
+ "place": "titan_skull",
+ "biomes": "#dragon_deep:has_structure/titan_skull",
+ "spawn_overrides": {},
+ "step": "surface_structures",
+ "terrain_adaptation": "none"
+}

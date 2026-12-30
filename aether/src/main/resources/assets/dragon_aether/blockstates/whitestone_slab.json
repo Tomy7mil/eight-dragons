@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "type=bottom": {
+   "model": "dragon_aether:block/whitestone_slab"
+  },
+  "type=double": {
+   "model": "dragon_aether:block/whitestone"
+  },
+  "type=top": {
+   "model": "dragon_aether:block/whitestone_slab_top"
+  }
+ }
+}

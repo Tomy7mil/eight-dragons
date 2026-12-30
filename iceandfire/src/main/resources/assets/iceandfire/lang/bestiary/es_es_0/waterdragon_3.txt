@@ -1,0 +1,56 @@
+<item><iceandfire:dragonscales_abyssal,iceandfire:dragonscales_turquoise,iceandfire:dragonscales_coral,iceandfire:dragonscales_pearl 0 208 16 0.5>
+<item><iceandfire:dragonbone 0 226 16 0.5>
+<item><iceandfire:water_dragon_blood 0 244 16 0.5>
+<item><iceandfire:water_dragon_heart 0 262 16 0.5>
+<item><iceandfire:water_dragon_flesh 0 280 16 0.5>
+<item><iceandfire:dragon_skull_water 0 298 16 0.5>
+<item><iceandfire:tide_lily 0 316 16 0.5>
+<item><iceandfire:water_stew 0 334 16 0.5>
+<item><iceandfire:summoning_crystal_water 0 352 16 0.5>
+<item><iceandfire:armor_abyssal_helmet,iceandfire:armor_turquoise_helmet,iceandfire:armor_coral_helmet,iceandfire:armor_pearl_helmet 0 208 35 0.5>
+<item><iceandfire:armor_abyssal_chestplate,iceandfire:armor_turquoise_chestplate,iceandfire:armor_coral_chestplate,iceandfire:armor_pearl_chestplate 0 226 35 0.5>
+<item><iceandfire:armor_abyssal_leggings,iceandfire:armor_turquoise_leggings,iceandfire:armor_coral_leggings,iceandfire:armor_pearl_leggings 0 244 35 0.5>
+<item><iceandfire:armor_abyssal_boots,iceandfire:armor_turquoise_boots,iceandfire:armor_coral_boots,iceandfire:armor_pearl_boots 0 262 35 0.5>
+<item><iceandfire:dragonbone_sword_water 0 280 35 0.5>
+<item><iceandfire:dragonsteel_water_ingot 0 298 35 0.5>
+<item><iceandfire:dragonsteel_water_sword 0 316 35 0.5>
+<item><iceandfire:dragonforge_water_core 0 334 35 0.5>
+<item><iceandfire:dragonforge_water_brick 0 352 35 0.5>
+§lLo que queda.§r Un cuerpo da
+escamas, huesos, carne, un
+corazón y el cráneo, con la mano
+vacía. La sangre se saca con
+frascos, antes de llegar al
+corazón.
+
+Su carne deja respirar bajo el
+agua medio minuto, y también
+empapa.
+
+§lCon su sangre,§r las armas de
+hueso empapan y levantan una
+ola.
+
+Su lirio, el de la marea, crece en
+playas, ríos y pantanos.
+
+
+
+
+
+
+
+
+§lCuatro piezas§r de su armadura
+dan un 25 % más de daño con su
+elemento, la mitad del que recibes
+de él, y además: respiras bajo el
+agua y nadas más rápido.
+
+§lSu forja§r pide ladrillos de sus
+escamas y su propio aliento. Con
+hierro y su sangre da acero
+dracónico.
+
+§lSu mausoleo§r es un pozo en el
+mar, bajo un anillo de arcos.

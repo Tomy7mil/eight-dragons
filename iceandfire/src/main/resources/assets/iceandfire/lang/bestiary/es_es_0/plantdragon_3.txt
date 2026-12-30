@@ -1,0 +1,57 @@
+<item><iceandfire:dragonscales_verdant,iceandfire:dragonscales_blossom,iceandfire:dragonscales_autumn,iceandfire:dragonscales_fungal 0 208 16 0.5>
+<item><iceandfire:dragonbone 0 226 16 0.5>
+<item><iceandfire:plant_dragon_blood 0 244 16 0.5>
+<item><iceandfire:plant_dragon_heart 0 262 16 0.5>
+<item><iceandfire:plant_dragon_flesh 0 280 16 0.5>
+<item><iceandfire:dragon_skull_plant 0 298 16 0.5>
+<item><iceandfire:bramble_lily 0 316 16 0.5>
+<item><iceandfire:plant_stew 0 334 16 0.5>
+<item><iceandfire:summoning_crystal_plant 0 352 16 0.5>
+<item><iceandfire:armor_verdant_helmet,iceandfire:armor_blossom_helmet,iceandfire:armor_autumn_helmet,iceandfire:armor_fungal_helmet 0 208 35 0.5>
+<item><iceandfire:armor_verdant_chestplate,iceandfire:armor_blossom_chestplate,iceandfire:armor_autumn_chestplate,iceandfire:armor_fungal_chestplate 0 226 35 0.5>
+<item><iceandfire:armor_verdant_leggings,iceandfire:armor_blossom_leggings,iceandfire:armor_autumn_leggings,iceandfire:armor_fungal_leggings 0 244 35 0.5>
+<item><iceandfire:armor_verdant_boots,iceandfire:armor_blossom_boots,iceandfire:armor_autumn_boots,iceandfire:armor_fungal_boots 0 262 35 0.5>
+<item><iceandfire:dragonbone_sword_plant 0 280 35 0.5>
+<item><iceandfire:dragonsteel_plant_ingot 0 298 35 0.5>
+<item><iceandfire:dragonsteel_plant_sword 0 316 35 0.5>
+<item><iceandfire:dragonforge_plant_core 0 334 35 0.5>
+<item><iceandfire:dragonforge_plant_brick 0 352 35 0.5>
+§lLo que queda.§r Un cuerpo da
+escamas, huesos, carne, un
+corazón y el cráneo, con la mano
+vacía. La sangre se saca con
+frascos, antes de llegar al
+corazón.
+
+Su carne regenera la vida unos
+segundos, pero también enraíza.
+
+§lCon su sangre,§r las armas de
+hueso enraízan y hacen brotar
+zarzas.
+
+Su lirio, el de zarza, crece en
+junglas, bosques oscuros y
+florales y cuevas frondosas.
+
+
+
+
+
+
+
+
+§lCuatro piezas§r de su armadura
+dan un 25 % más de daño con su
+elemento, la mitad del que recibes
+de él, y además: te curas poco a
+poco, y ni el veneno ni las raíces
+te afectan.
+
+§lSu forja§r pide ladrillos de sus
+escamas y su propio aliento. Con
+hierro y su sangre da acero
+dracónico.
+
+§lSu mausoleo§r es un túmulo con
+un árbol encima.

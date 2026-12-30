@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "J J",
+  "MMM",
+  "MMM"
+ ],
+ "key": {
+  "M": "iceandfire:dragonsteel_fire_ingot",
+  "J": "dragon_arsenal:fire_feathered_breath_leather"
+ },
+ "result": {
+  "id": "dragon_arsenal:fire_archer_mail_chestplate"
+ }
+}

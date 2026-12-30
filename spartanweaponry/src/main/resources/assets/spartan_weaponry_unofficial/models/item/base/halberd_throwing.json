@@ -1,0 +1,65 @@
+{
+  "parent": "item/handheld",
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        -55,
+        -90,
+        0
+      ],
+      "translation": [0.0,0.388,1.553],
+      "scale": [
+        1.65,
+        1.65,
+        0.825
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        -55,
+        90,
+        0
+      ],
+      "translation": [0.0,0.388,1.553],
+      "scale": [
+        1.65,
+        1.65,
+        0.825
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        -90,
+        30
+      ],
+      "translation": [
+        1.13,
+        3.2,
+        1.13
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        0.5
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        90,
+        -30
+      ],
+      "translation": [
+        1.13,
+        3.2,
+        1.13
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        0.5
+      ]
+    }
+  }
+}

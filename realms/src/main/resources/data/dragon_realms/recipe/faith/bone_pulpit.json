@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "BLB",
+    " K ",
+    "KKK"
+  ],
+  "key": {
+    "B": "minecraft:bone",
+    "L": "minecraft:lectern",
+    "K": "minecraft:polished_blackstone"
+  },
+  "result": {
+    "id": "dragon_realms:bone_pulpit",
+    "count": 1
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "type": "olympus_wrath:lair",
+  "lair": "palace_of_hades",
+  "biomes": "#olympus_wrath:has_structure/palace_of_hades",
+  "spawn_overrides": {},
+  "step": "top_layer_modification"
+}

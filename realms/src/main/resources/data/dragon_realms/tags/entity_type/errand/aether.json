@@ -1,0 +1,28 @@
+{
+  "values": [
+    {
+      "id": "dragon_aether:ice_blaze",
+      "required": false
+    },
+    {
+      "id": "dragon_aether:ice_slime",
+      "required": false
+    },
+    {
+      "id": "dragon_aether:hoar_skeleton",
+      "required": false
+    },
+    {
+      "id": "dragon_aether:skyray",
+      "required": false
+    },
+    {
+      "id": "dragon_aether:cowling_brute",
+      "required": false
+    },
+    {
+      "id": "dragon_aether:zombified_cowling",
+      "required": false
+    }
+  ]
+}

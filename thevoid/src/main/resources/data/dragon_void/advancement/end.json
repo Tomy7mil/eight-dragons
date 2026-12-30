@@ -1,0 +1,21 @@
+{
+ "parent": "dragon_void:root",
+ "display": {
+  "icon": {
+   "id": "dragon_void:last_star"
+  },
+  "title": {
+   "translate": "advancements.dragon_void.end.title"
+  },
+  "description": {
+   "translate": "advancements.dragon_void.end.description"
+  },
+  "frame": "challenge",
+  "hidden": true
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

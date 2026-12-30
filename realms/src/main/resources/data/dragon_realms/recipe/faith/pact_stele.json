@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    " B ",
+    "KPK",
+    "KKK"
+  ],
+  "key": {
+    "B": "minecraft:bone",
+    "P": "minecraft:paper",
+    "K": "minecraft:polished_blackstone"
+  },
+  "result": {
+    "id": "dragon_realms:pact_stele",
+    "count": 1
+  }
+}

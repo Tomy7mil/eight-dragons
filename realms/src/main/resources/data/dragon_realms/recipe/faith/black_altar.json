@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "CSC",
+    "KKK",
+    "KKK"
+  ],
+  "key": {
+    "C": "minecraft:candle",
+    "S": "minecraft:bone_block",
+    "K": "minecraft:polished_blackstone"
+  },
+  "result": {
+    "id": "dragon_realms:black_altar",
+    "count": 1
+  }
+}

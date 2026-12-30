@@ -1,0 +1,74 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 2
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "dragon_realms:cursed_doll",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_realms:infernal_seal",
+          "weight": 6,
+          "modifier": [
+            {
+              "type": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_realms:hell_sword",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_realms:hell_scythe",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_realms:infernal_helmet",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_realms:infernal_chestplate",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_realms:infernal_leggings",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_realms:infernal_boots",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_realms:inverted_pendant",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_realms:black_grimoire",
+          "weight": 3
+        }
+      ]
+    }
+  ]
+}

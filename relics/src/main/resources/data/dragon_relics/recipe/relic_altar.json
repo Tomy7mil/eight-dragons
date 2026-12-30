@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GBG",
+    "SSS",
+    "SSS"
+  ],
+  "key": {
+    "G": "minecraft:gold_ingot",
+    "B": "iceandfire:dragonbone",
+    "S": "minecraft:polished_deepslate"
+  },
+  "result": {
+    "id": "dragon_relics:relic_altar"
+  }
+}

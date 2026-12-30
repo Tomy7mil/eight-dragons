@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "dragon_dungeons"
+    }
+  ],
+  "type": "neoforge:add_spawns",
+  "biomes": "#iceandfire:structure_gen/mausoleum_plant",
+  "spawners": [
+    {
+      "type": "dragon_dungeons:root_shaman",
+      "count": 1,
+      "weight": 4
+    }
+  ]
+}

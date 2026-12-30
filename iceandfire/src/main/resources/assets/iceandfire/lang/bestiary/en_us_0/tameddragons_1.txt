@@ -1,0 +1,36 @@
+§lLooking at it.§r Sneak and click
+with an empty hand: age, health,
+hunger, gender and owner. There
+one also gives it its armour.
+
+§lCommanding it.§r A dragon skull
+and two sticks make a command
+staff. Each click changes the
+order: wander, stay or escort
+you.
+
+While sneaking, the staff marks its
+home: there it will go to sleep.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+§lRiding it.§r From 50 days on, click
+with an empty hand. {key.jump} to take
+off and rise, {key.dragon_down} to go down.
+Sneak to get off.
+
+§lAttacking.§r {key.dragon_strike} bites or strikes.
+Hold {key.dragon_fireAttack} and it breathes.

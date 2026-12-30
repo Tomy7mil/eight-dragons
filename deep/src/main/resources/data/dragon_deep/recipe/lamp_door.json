@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "redstone",
+ "pattern": [
+  "##",
+  "##",
+  "##"
+ ],
+ "key": {
+  "#": "dragon_deep:lamp_planks"
+ },
+ "result": {
+  "id": "dragon_deep:lamp_door",
+  "count": 3
+ }
+}

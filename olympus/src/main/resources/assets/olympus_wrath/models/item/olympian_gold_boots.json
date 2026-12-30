@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "olympus_wrath:item/olympian_gold_boots"
+  }
+}

@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=east": {
+   "model": "dragon_aether:block/aether_wall_torch"
+  },
+  "facing=north": {
+   "model": "dragon_aether:block/aether_wall_torch",
+   "y": 270
+  },
+  "facing=south": {
+   "model": "dragon_aether:block/aether_wall_torch",
+   "y": 90
+  },
+  "facing=west": {
+   "model": "dragon_aether:block/aether_wall_torch",
+   "y": 180
+  }
+ }
+}

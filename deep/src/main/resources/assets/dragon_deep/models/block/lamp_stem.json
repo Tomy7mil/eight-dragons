@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/cube_column",
+ "textures": {
+  "side": "dragon_deep:block/lamp_stem",
+  "end": "dragon_deep:block/lamp_stem_top"
+ }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "spartan_weaponry_unofficial:pole",
+  "key": {
+    "#": "#minecraft:wool",
+    "|": "#c:rods/wooden"
+  },
+  "pattern": [
+    "|||",
+    "|||",
+    "||#"
+  ],
+  "result": {
+    "count": 4,
+    "id": "spartan_weaponry_unofficial:pole"
+  }
+}

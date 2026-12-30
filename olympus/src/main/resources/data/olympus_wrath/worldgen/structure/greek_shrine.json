@@ -1,0 +1,8 @@
+{
+  "type": "olympus_wrath:lair",
+  "lair": "greek_shrine",
+  "biomes": "#olympus_wrath:has_structure/greek_shrine",
+  "spawn_overrides": {},
+  "step": "surface_structures",
+  "terrain_adaptation": "beard_thin"
+}

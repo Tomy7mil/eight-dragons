@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "spartan_weaponry_unofficial:quarterstaff",
+  "ingredients": [
+    "spartanfire:dragon_bone_quarterstaff",
+    "iceandfire:arcane_dragon_blood"
+  ],
+  "result": {
+    "count": 1,
+    "id": "spartanfire:arcane_dragon_bone_quarterstaff"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "quarterstaff"
+      ]
+    }
+  ]
+}

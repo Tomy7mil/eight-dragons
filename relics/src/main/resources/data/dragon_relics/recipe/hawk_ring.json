@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " G ",
+    "M M",
+    " M "
+  ],
+  "key": {
+    "M": "#c:ingots/silver",
+    "G": "iceandfire:hippogryph_talon"
+  },
+  "result": {
+    "id": "dragon_relics:hawk_ring"
+  }
+}

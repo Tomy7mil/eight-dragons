@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "MMM",
+    "M M",
+    " G "
+  ],
+  "key": {
+    "M": "minecraft:string",
+    "G": "iceandfire:troll_tusk"
+  },
+  "result": {
+    "id": "dragon_relics:fang_necklace"
+  }
+}

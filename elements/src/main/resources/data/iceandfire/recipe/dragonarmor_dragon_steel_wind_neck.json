@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "#": "iceandfire:dragonsteel_wind_block"
+  },
+  "pattern": [
+    "   ",
+    "###",
+    " ##"
+  ],
+  "result": {
+    "id": "iceandfire:dragonarmor_dragon_steel_wind_neck"
+  },
+  "show_notification": true
+}

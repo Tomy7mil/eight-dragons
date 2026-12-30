@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_bottom_top",
+  "textures": {
+    "bottom": "iceandfire:block/starlit_dirt",
+    "top": "iceandfire:block/starlit_grass_top",
+    "side": "iceandfire:block/starlit_grass_side"
+  }
+}

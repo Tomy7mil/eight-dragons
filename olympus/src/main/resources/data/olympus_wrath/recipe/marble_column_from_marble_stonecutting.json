@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "olympus_wrath:marble",
+  "result": {
+    "id": "olympus_wrath:marble_column",
+    "count": 1
+  }
+}

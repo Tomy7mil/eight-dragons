@@ -1,0 +1,146 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:fire_ring"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:fire_bracelet"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:ice_ring"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:ice_bracelet"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:lightning_ring"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:lightning_bracelet"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:water_ring"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:water_bracelet"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:plant_ring"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:plant_bracelet"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:earth_ring"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:earth_bracelet"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:wind_ring"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:wind_bracelet"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:blood_ring"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:greed_ring"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:titan_seal"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:hawk_ring"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:treasure_necklace"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:mana_pendant"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:smith_bracelet"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:alchemist_belt"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:giant_belt"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:pixie_lamp"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:dragon_eye"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:dragon_whistle"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:hippogryph_cape"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:spider_cape"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:laurel_crown"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:thief_gloves"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:duelist_gloves"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:water_striders"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:wind_anklets"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragon_relics:frost_boots"
+        }
+      ]
+    }
+  ]
+}

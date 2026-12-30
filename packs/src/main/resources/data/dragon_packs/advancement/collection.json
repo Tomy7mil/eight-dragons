@@ -1,0 +1,97 @@
+{
+  "parent": "dragon_packs:special",
+  "criteria": {
+    "mimic_pack": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "dragon_packs:mimic_pack"
+          }
+        ]
+      }
+    },
+    "dwarven_pack": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "dragon_packs:dwarven_pack"
+          }
+        ]
+      }
+    },
+    "herbalist_basket": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "dragon_packs:herbalist_basket"
+          }
+        ]
+      }
+    },
+    "quiver_pack": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "dragon_packs:quiver_pack"
+          }
+        ]
+      }
+    },
+    "alchemist_rack": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "dragon_packs:alchemist_rack"
+          }
+        ]
+      }
+    },
+    "void_pack": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "dragon_packs:void_pack"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "dragon_packs:void_pack"
+    },
+    "title": {
+      "translate": "advancement.dragon_packs.collection"
+    },
+    "description": {
+      "translate": "advancement.dragon_packs.collection.desc"
+    },
+    "frame": "challenge"
+  },
+  "requirements": [
+    [
+      "mimic_pack"
+    ],
+    [
+      "dwarven_pack"
+    ],
+    [
+      "herbalist_basket"
+    ],
+    [
+      "quiver_pack"
+    ],
+    [
+      "alchemist_rack"
+    ],
+    [
+      "void_pack"
+    ]
+  ]
+}

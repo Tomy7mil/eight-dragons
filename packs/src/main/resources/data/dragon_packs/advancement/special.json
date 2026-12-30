@@ -1,0 +1,32 @@
+{
+  "parent": "dragon_packs:root",
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#dragon_packs:special"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "dragon_packs:mimic_pack"
+    },
+    "title": {
+      "translate": "advancement.dragon_packs.special"
+    },
+    "description": {
+      "translate": "advancement.dragon_packs.special.desc"
+    },
+    "frame": "goal"
+  },
+  "requirements": [
+    [
+      "has"
+    ]
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "olympus_wrath:minotaur",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:nemean_lion",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:kronos",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:satyr",
+      "required": false
+    }
+  ]
+}

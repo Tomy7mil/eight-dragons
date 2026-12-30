@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "equipment",
+ "ingredients": [
+  "dragon_deep:pure_note",
+  "minecraft:bell",
+  "minecraft:string"
+ ],
+ "result": {
+  "id": "dragon_deep:return_chime"
+ }
+}

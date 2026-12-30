@@ -1,0 +1,10 @@
+{
+  "values": [
+    "minecraft:drowned",
+    "minecraft:guardian",
+    "minecraft:elder_guardian",
+    "iceandfire:sea_serpent",
+    "iceandfire:siren",
+    "iceandfire:hippocampus"
+  ]
+}

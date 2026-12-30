@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " GS",
+    "G S",
+    " GS"
+  ],
+  "key": {
+    "G": "olympus_wrath:olympian_gold_ingot",
+    "S": "olympus_wrath:arachne_silk"
+  },
+  "result": {
+    "id": "olympus_wrath:artemis_bow"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "TFT",
+    " T "
+  ],
+  "key": {
+    "T": "minecraft:mossy_cobblestone",
+    "F": "minecraft:campfire"
+  },
+  "result": {
+    "id": "dragon_realms:shrine_brazier",
+    "count": 1
+  }
+}

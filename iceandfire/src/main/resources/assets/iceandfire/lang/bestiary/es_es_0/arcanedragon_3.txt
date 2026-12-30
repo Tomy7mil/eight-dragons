@@ -1,0 +1,58 @@
+<item><iceandfire:dragonscales_midnight,iceandfire:dragonscales_starlight,iceandfire:dragonscales_astral,iceandfire:dragonscales_nebula 0 208 16 0.5>
+<item><iceandfire:dragonbone 0 226 16 0.5>
+<item><iceandfire:arcane_dragon_blood 0 244 16 0.5>
+<item><iceandfire:arcane_dragon_heart 0 262 16 0.5>
+<item><iceandfire:arcane_dragon_flesh 0 280 16 0.5>
+<item><iceandfire:dragon_skull_arcane 0 298 16 0.5>
+<item><iceandfire:star_lily 0 316 16 0.5>
+<item><iceandfire:arcane_stew 0 334 16 0.5>
+<item><iceandfire:summoning_crystal_arcane 0 352 16 0.5>
+<item><iceandfire:armor_midnight_helmet,iceandfire:armor_starlight_helmet,iceandfire:armor_astral_helmet,iceandfire:armor_nebula_helmet 0 208 35 0.5>
+<item><iceandfire:armor_midnight_chestplate,iceandfire:armor_starlight_chestplate,iceandfire:armor_astral_chestplate,iceandfire:armor_nebula_chestplate 0 226 35 0.5>
+<item><iceandfire:armor_midnight_leggings,iceandfire:armor_starlight_leggings,iceandfire:armor_astral_leggings,iceandfire:armor_nebula_leggings 0 244 35 0.5>
+<item><iceandfire:armor_midnight_boots,iceandfire:armor_starlight_boots,iceandfire:armor_astral_boots,iceandfire:armor_nebula_boots 0 262 35 0.5>
+<item><iceandfire:dragonbone_sword_arcane 0 280 35 0.5>
+<item><iceandfire:dragonsteel_arcane_ingot 0 298 35 0.5>
+<item><iceandfire:dragonsteel_arcane_sword 0 316 35 0.5>
+<item><iceandfire:dragonforge_arcane_core 0 334 35 0.5>
+<item><iceandfire:dragonforge_arcane_brick 0 352 35 0.5>
+§lEl padre.§r El dragón del End es
+uno de ellos, el más viejo. Cuando
+muere cae sobre su isla, y su
+cuerpo se puede aprovechar
+como el de cualquiera.
+
+§lA cada uno§r de los que lucharon
+le tocan además un huevo, 12
+escamas, 8 frascos de sangre y
+un corazón.
+
+Su carne da 60 de maná, visión
+nocturna y un par de segundos
+en el aire.
+
+Su lirio, el de las estrellas, crece
+en las islas del End; se hace
+también con otro lirio de dragón,
+amatista y una perla de ender.
+
+
+
+
+
+
+§lCuatro piezas§r de su armadura
+dan un 25 % más de daño con su
+elemento, la mitad del que recibes
+de él, y además: el maná paga un
+quinto del daño, los hechizos
+cuestan un 15 % menos y nada
+rompe tu protección.
+
+§lSu forja§r pide ladrillos de sus
+escamas y su propio aliento. Con
+hierro y su sangre da acero
+dracónico.
+
+§lSu mausoleo§r es una esfera
+negra en las islas del End.

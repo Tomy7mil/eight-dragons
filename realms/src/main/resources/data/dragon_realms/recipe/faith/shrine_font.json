@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "TBT",
+    "TTT"
+  ],
+  "key": {
+    "T": "minecraft:mossy_cobblestone",
+    "B": "minecraft:water_bucket"
+  },
+  "result": {
+    "id": "dragon_realms:shrine_font",
+    "count": 1
+  }
+}

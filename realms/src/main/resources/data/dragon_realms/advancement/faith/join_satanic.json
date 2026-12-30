@@ -1,0 +1,25 @@
+{
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "dragon_realms:inverted_pendant"
+    },
+    "title": {
+      "translate": "advancement.dragon_realms.faith.join_satanic"
+    },
+    "description": {
+      "translate": "advancement.dragon_realms.faith.join_satanic.desc"
+    },
+    "frame": "task"
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "dragon_realms:faith/root"
+}

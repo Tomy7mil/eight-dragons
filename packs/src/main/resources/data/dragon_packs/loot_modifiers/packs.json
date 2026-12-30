@@ -1,0 +1,403 @@
+{
+  "type": "dragon_packs:packs",
+  "sources": [
+    {
+      "tables": [
+        "minecraft:chests/village/village_cartographer",
+        "minecraft:chests/village/village_tannery",
+        "minecraft:chests/village/village_plains_house",
+        "minecraft:chests/village/village_desert_house",
+        "minecraft:chests/village/village_savanna_house",
+        "minecraft:chests/village/village_snowy_house",
+        "minecraft:chests/village/village_taiga_house",
+        "minecraft:chests/igloo_chest",
+        "minecraft:chests/shipwreck_supply",
+        "minecraft:chests/abandoned_camp_common_chest",
+        "minecraft:chests/spawn_bonus_chest",
+        "minecraft:chests/underwater_ruin_small"
+      ],
+      "add": "dragon_packs:packs/satchel",
+      "chance": 0.1
+    },
+    {
+      "tables": [
+        "minecraft:chests/abandoned_mineshaft",
+        "minecraft:chests/simple_dungeon",
+        "minecraft:chests/pillager_outpost",
+        "minecraft:chests/ruined_portal"
+      ],
+      "add": "dragon_packs:packs/satchel",
+      "chance": 0.08
+    },
+    {
+      "tables": [
+        "minecraft:chests/abandoned_mineshaft",
+        "minecraft:chests/simple_dungeon",
+        "minecraft:chests/pillager_outpost",
+        "minecraft:chests/desert_pyramid",
+        "minecraft:chests/jungle_temple",
+        "minecraft:chests/stronghold_corridor",
+        "minecraft:chests/shipwreck_treasure",
+        "minecraft:chests/abandoned_camp_secret_chest",
+        "iceandfire:chest/graveyard",
+        "dragon_dungeons:chests/tier_1",
+        "dragon_dungeons:chests/tier_2"
+      ],
+      "add": "dragon_packs:packs/adventurer_pack",
+      "chance": 0.05
+    },
+    {
+      "tables": [
+        "minecraft:chests/woodland_mansion",
+        "minecraft:chests/stronghold_library",
+        "minecraft:chests/trial_chambers/reward_rare",
+        "iceandfire:chest/cyclops_cave",
+        "iceandfire:chest/hydra_cave",
+        "dragon_dungeons:chests/tier_3",
+        "dragon_dungeons:chests/tier_4",
+        "dragon_dungeons:chests/tier_5",
+        "dragon_dungeons:chests/tier_6"
+      ],
+      "add": "dragon_packs:packs/explorer_pack",
+      "chance": 0.06
+    },
+    {
+      "tables": [
+        "minecraft:chests/abandoned_mineshaft",
+        "minecraft:chests/simple_dungeon",
+        "minecraft:chests/pillager_outpost",
+        "minecraft:chests/desert_pyramid",
+        "minecraft:chests/jungle_temple",
+        "minecraft:chests/trial_chambers/reward_common",
+        "minecraft:chests/stronghold_crossing",
+        "minecraft:chests/stronghold_corridor",
+        "minecraft:chests/village/village_toolsmith",
+        "minecraft:chests/village/village_armorer",
+        "minecraft:chests/village/village_temple",
+        "iceandfire:chest/graveyard",
+        "dragon_dungeons:chests/tier_1",
+        "dragon_dungeons:chests/tier_2",
+        "dragon_dungeons:chests/tier_3"
+      ],
+      "add": "dragon_packs:upgrades/common",
+      "chance": 0.1
+    },
+    {
+      "tables": [
+        "minecraft:chests/woodland_mansion",
+        "minecraft:chests/stronghold_library",
+        "minecraft:chests/ancient_city",
+        "minecraft:chests/end_city_treasure",
+        "minecraft:chests/bastion_treasure",
+        "minecraft:chests/nether_bridge",
+        "minecraft:chests/trial_chambers/reward_rare",
+        "minecraft:chests/trial_chambers/reward_ominous_rare",
+        "iceandfire:chest/cyclops_cave",
+        "iceandfire:chest/hydra_cave",
+        "iceandfire:chest/mausoleum_chest",
+        "iceandfire:chest/mausoleum_fire",
+        "iceandfire:chest/mausoleum_lightning",
+        "iceandfire:chest/mausoleum_water",
+        "iceandfire:chest/mausoleum_plant",
+        "iceandfire:chest/mausoleum_earth",
+        "iceandfire:chest/mausoleum_wind",
+        "iceandfire:chest/mausoleum_arcane",
+        "dragon_dungeons:chests/tier_4",
+        "dragon_dungeons:chests/tier_5",
+        "dragon_dungeons:chests/tier_6"
+      ],
+      "add": "dragon_packs:upgrades/rare",
+      "chance": 0.1
+    },
+    {
+      "tables": [
+        "iceandfire:chest/fire_dragon_male_cave",
+        "iceandfire:chest/fire_dragon_female_cave"
+      ],
+      "add": "dragon_packs:packs/dragon_pack_fire",
+      "chance": 0.05
+    },
+    {
+      "tables": [
+        "iceandfire:chest/fire_dragon_male_cave",
+        "iceandfire:chest/fire_dragon_female_cave"
+      ],
+      "add": "dragon_packs:upgrades/rare",
+      "chance": 0.12
+    },
+    {
+      "tables": [
+        "iceandfire:chest/fire_dragon_roost"
+      ],
+      "add": "dragon_packs:upgrades/common",
+      "chance": 0.1
+    },
+    {
+      "tables": [
+        "iceandfire:chest/ice_dragon_male_cave",
+        "iceandfire:chest/ice_dragon_female_cave"
+      ],
+      "add": "dragon_packs:packs/dragon_pack_ice",
+      "chance": 0.05
+    },
+    {
+      "tables": [
+        "iceandfire:chest/ice_dragon_male_cave",
+        "iceandfire:chest/ice_dragon_female_cave"
+      ],
+      "add": "dragon_packs:upgrades/rare",
+      "chance": 0.12
+    },
+    {
+      "tables": [
+        "iceandfire:chest/ice_dragon_roost"
+      ],
+      "add": "dragon_packs:upgrades/common",
+      "chance": 0.1
+    },
+    {
+      "tables": [
+        "iceandfire:chest/lightning_dragon_male_cave",
+        "iceandfire:chest/lightning_dragon_female_cave"
+      ],
+      "add": "dragon_packs:packs/dragon_pack_lightning",
+      "chance": 0.05
+    },
+    {
+      "tables": [
+        "iceandfire:chest/lightning_dragon_male_cave",
+        "iceandfire:chest/lightning_dragon_female_cave"
+      ],
+      "add": "dragon_packs:upgrades/rare",
+      "chance": 0.12
+    },
+    {
+      "tables": [
+        "iceandfire:chest/lightning_dragon_roost"
+      ],
+      "add": "dragon_packs:upgrades/common",
+      "chance": 0.1
+    },
+    {
+      "tables": [
+        "iceandfire:chest/water_dragon_male_cave",
+        "iceandfire:chest/water_dragon_female_cave"
+      ],
+      "add": "dragon_packs:packs/dragon_pack_water",
+      "chance": 0.05
+    },
+    {
+      "tables": [
+        "iceandfire:chest/water_dragon_male_cave",
+        "iceandfire:chest/water_dragon_female_cave"
+      ],
+      "add": "dragon_packs:upgrades/rare",
+      "chance": 0.12
+    },
+    {
+      "tables": [
+        "iceandfire:chest/water_dragon_roost"
+      ],
+      "add": "dragon_packs:upgrades/common",
+      "chance": 0.1
+    },
+    {
+      "tables": [
+        "iceandfire:chest/plant_dragon_male_cave",
+        "iceandfire:chest/plant_dragon_female_cave"
+      ],
+      "add": "dragon_packs:packs/dragon_pack_plant",
+      "chance": 0.05
+    },
+    {
+      "tables": [
+        "iceandfire:chest/plant_dragon_male_cave",
+        "iceandfire:chest/plant_dragon_female_cave"
+      ],
+      "add": "dragon_packs:upgrades/rare",
+      "chance": 0.12
+    },
+    {
+      "tables": [
+        "iceandfire:chest/plant_dragon_roost"
+      ],
+      "add": "dragon_packs:upgrades/common",
+      "chance": 0.1
+    },
+    {
+      "tables": [
+        "iceandfire:chest/earth_dragon_male_cave",
+        "iceandfire:chest/earth_dragon_female_cave"
+      ],
+      "add": "dragon_packs:packs/dragon_pack_earth",
+      "chance": 0.05
+    },
+    {
+      "tables": [
+        "iceandfire:chest/earth_dragon_male_cave",
+        "iceandfire:chest/earth_dragon_female_cave"
+      ],
+      "add": "dragon_packs:upgrades/rare",
+      "chance": 0.12
+    },
+    {
+      "tables": [
+        "iceandfire:chest/earth_dragon_roost"
+      ],
+      "add": "dragon_packs:upgrades/common",
+      "chance": 0.1
+    },
+    {
+      "tables": [
+        "iceandfire:chest/wind_dragon_male_cave",
+        "iceandfire:chest/wind_dragon_female_cave"
+      ],
+      "add": "dragon_packs:packs/dragon_pack_wind",
+      "chance": 0.05
+    },
+    {
+      "tables": [
+        "iceandfire:chest/wind_dragon_male_cave",
+        "iceandfire:chest/wind_dragon_female_cave"
+      ],
+      "add": "dragon_packs:upgrades/rare",
+      "chance": 0.12
+    },
+    {
+      "tables": [
+        "iceandfire:chest/wind_dragon_roost"
+      ],
+      "add": "dragon_packs:upgrades/common",
+      "chance": 0.1
+    },
+    {
+      "tables": [
+        "minecraft:chests/simple_dungeon",
+        "minecraft:chests/desert_pyramid",
+        "minecraft:chests/stronghold_corridor"
+      ],
+      "add": "dragon_packs:packs/mimic_pack",
+      "chance": 0.02
+    },
+    {
+      "tables": [
+        "dragon_dungeons:entities/mimic",
+        "dragon_dungeons:chests/crypt"
+      ],
+      "add": "dragon_packs:packs/mimic_pack",
+      "chance": 0.08
+    },
+    {
+      "tables": [
+        "minecraft:chests/abandoned_mineshaft"
+      ],
+      "add": "dragon_packs:packs/dwarven_pack",
+      "chance": 0.02
+    },
+    {
+      "tables": [
+        "minecraft:chests/bastion_treasure",
+        "iceandfire:chest/cyclops_cave",
+        "dragon_dungeons:chests/forge"
+      ],
+      "add": "dragon_packs:packs/dwarven_pack",
+      "chance": 0.06
+    },
+    {
+      "tables": [
+        "minecraft:chests/bastion_other",
+        "minecraft:chests/bastion_bridge"
+      ],
+      "add": "dragon_packs:packs/dwarven_pack",
+      "chance": 0.03
+    },
+    {
+      "tables": [
+        "minecraft:chests/village/village_plains_house",
+        "minecraft:chests/village/village_taiga_house",
+        "minecraft:chests/village/village_temple"
+      ],
+      "add": "dragon_packs:packs/herbalist_basket",
+      "chance": 0.04
+    },
+    {
+      "tables": [
+        "minecraft:chests/jungle_temple",
+        "dragon_dungeons:chests/roots"
+      ],
+      "add": "dragon_packs:packs/herbalist_basket",
+      "chance": 0.1
+    },
+    {
+      "tables": [
+        "minecraft:chests/pillager_outpost",
+        "minecraft:chests/village/village_fletcher"
+      ],
+      "add": "dragon_packs:packs/quiver_pack",
+      "chance": 0.1
+    },
+    {
+      "tables": [
+        "dragon_dungeons:chests/sand",
+        "dragon_dungeons:chests/frost"
+      ],
+      "add": "dragon_packs:packs/quiver_pack",
+      "chance": 0.08
+    },
+    {
+      "tables": [
+        "minecraft:chests/igloo_chest",
+        "dragon_dungeons:chests/tower"
+      ],
+      "add": "dragon_packs:packs/alchemist_rack",
+      "chance": 0.12
+    },
+    {
+      "tables": [
+        "minecraft:chests/woodland_mansion",
+        "minecraft:chests/stronghold_library"
+      ],
+      "add": "dragon_packs:packs/alchemist_rack",
+      "chance": 0.06
+    },
+    {
+      "tables": [
+        "minecraft:chests/end_city_treasure",
+        "minecraft:chests/ancient_city"
+      ],
+      "add": "dragon_packs:packs/void_pack",
+      "chance": 0.05
+    },
+    {
+      "tables": [
+        "dragon_dungeons:chests/void",
+        "dragon_dungeons:chests/abyss"
+      ],
+      "add": "dragon_packs:packs/void_pack",
+      "chance": 0.08
+    },
+    {
+      "tables": [
+        "dragon_dungeons:chests/conquest"
+      ],
+      "add": "dragon_packs:packs/special",
+      "chance": 0.25
+    },
+    {
+      "tables": [
+        "dragon_dungeons:chests/champion",
+        "minecraft:chests/trial_chambers/reward_ominous_unique"
+      ],
+      "add": "dragon_packs:packs/special",
+      "chance": 0.06
+    },
+    {
+      "tables": [
+        "dragon_dungeons:chests/conquest",
+        "dragon_dungeons:chests/champion"
+      ],
+      "add": "dragon_packs:upgrades/rare",
+      "chance": 0.35
+    }
+  ]
+}

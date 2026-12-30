@@ -1,0 +1,7 @@
+{
+  "parent": "dragon_realms:block/shrine_brazier",
+  "textures": {
+    "all": "dragon_realms:block/faith/shrine_brazier_stonekin",
+    "particle": "dragon_realms:block/faith/shrine_brazier_stonekin"
+  }
+}

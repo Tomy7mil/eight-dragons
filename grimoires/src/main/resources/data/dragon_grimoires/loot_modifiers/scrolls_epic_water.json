@@ -1,0 +1,11 @@
+{
+  "type": "dragon_grimoires:add_scrolls",
+  "tier": 2,
+  "school": "water",
+  "tables": {
+    "iceandfire:entities/sea_serpent": 0.8,
+    "iceandfire:chest/water_dragon_male_cave": 0.3,
+    "iceandfire:chest/water_dragon_female_cave": 0.8,
+    "iceandfire:chest/water_dragon_roost": 0.12
+  }
+}

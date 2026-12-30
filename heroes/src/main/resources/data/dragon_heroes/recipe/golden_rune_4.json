@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "dragon_heroes:golden_rune_3",
+    "dragon_heroes:golden_rune_3",
+    "dragon_heroes:golden_rune_3",
+    "dragon_heroes:golden_rune_3"
+  ],
+  "result": {
+    "id": "dragon_heroes:golden_rune_4"
+  }
+}

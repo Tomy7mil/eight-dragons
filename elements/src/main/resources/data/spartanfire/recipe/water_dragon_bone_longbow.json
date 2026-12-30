@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "spartan_weaponry_unofficial:longbow",
+  "ingredients": [
+    "spartanfire:dragon_bone_longbow",
+    "iceandfire:water_dragon_blood"
+  ],
+  "result": {
+    "count": 1,
+    "id": "spartanfire:water_dragon_bone_longbow"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "longbow"
+      ]
+    }
+  ]
+}

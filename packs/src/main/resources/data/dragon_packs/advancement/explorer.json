@@ -1,0 +1,32 @@
+{
+  "parent": "dragon_packs:satchel",
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "dragon_packs:explorer_pack"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "dragon_packs:explorer_pack"
+    },
+    "title": {
+      "translate": "advancement.dragon_packs.explorer"
+    },
+    "description": {
+      "translate": "advancement.dragon_packs.explorer.desc"
+    },
+    "frame": "task"
+  },
+  "requirements": [
+    [
+      "has"
+    ]
+  ]
+}

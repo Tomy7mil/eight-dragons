@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "MIM",
+    "MBM",
+    "MIM"
+  ],
+  "key": {
+    "M": "minecraft:leather",
+    "I": "dragon_grimoires:arcane_ink",
+    "B": "minecraft:book"
+  },
+  "result": {
+    "id": "dragon_grimoires:leather_codex"
+  }
+}

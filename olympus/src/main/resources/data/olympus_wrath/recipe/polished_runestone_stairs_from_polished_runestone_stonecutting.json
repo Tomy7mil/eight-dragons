@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "olympus_wrath:polished_runestone",
+  "result": {
+    "id": "olympus_wrath:polished_runestone_stairs",
+    "count": 1
+  }
+}

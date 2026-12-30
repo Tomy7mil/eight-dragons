@@ -1,0 +1,52 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.151'
+}
+
+version = "${minecraft_version}-${mod_version}"
+group = 'dragonelements'
+base { archivesName = mod_id }
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(25)
+
+neoForge {
+    version = project.neo_version
+    runs {
+        client {
+            client()
+            // ./gradlew runClient -PquickWorld=<folder in run/saves> opens that world directly
+            if (project.hasProperty('quickWorld')) programArguments.addAll '--quickPlaySingleplayer', project.property('quickWorld')
+        }
+        server { server(); programArgument '--nogui' }
+    }
+    mods { "${mod_id}" { sourceSet(sourceSets.main) } }
+}
+
+dependencies {
+    // Built from the sibling folders of this repository (run ../build-all.sh first).
+    implementation files("../uranus/build/libs/uranus-${uranus_version}.jar")
+    implementation files("../jupiter/build/libs/jupiter-${jupiter_version}.jar")
+    implementation files("../iceandfire/build/libs/iceandfire-${iceandfire_version}.jar")
+    implementation files("../spartanweaponry/build/libs/spartan_weaponry_unofficial-${minecraft_version}-${spartan_weaponry_version}-${minecraft_version}.jar")
+    implementation files("../spartanfire/build/libs/spartanfire-${minecraft_version}-${spartanfire_version}.jar")
+}
+
+var generateModMetadata = tasks.register('generateModMetadata', ProcessResources) {
+    var props = [minecraft_version_range: minecraft_version_range, neo_version: neo_version, mod_id: mod_id, mod_name: mod_name, mod_version: mod_version,
+                 mod_license: mod_license, mod_authors: mod_authors, mod_description: mod_description, iceandfire_version: iceandfire_version]
+    inputs.properties props
+    expand props
+    from 'src/main/templates'
+    into 'build/generated/sources/modMetadata'
+}
+sourceSets.main.resources.srcDir generateModMetadata
+neoForge.ideSyncTask generateModMetadata
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.compilerArgs += ['-Xmaxerrs', '1000']
+}
+
+jar {
+    from('LICENSE') { rename { "LICENSE_${mod_id}" } }
+}

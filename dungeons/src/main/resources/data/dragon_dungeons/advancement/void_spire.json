@@ -1,0 +1,28 @@
+{
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "minecraft:crying_obsidian"
+    },
+    "title": {
+      "translate": "advancement.dragon_dungeons.void_spire"
+    },
+    "description": {
+      "translate": "advancement.dragon_dungeons.void_spire.desc"
+    },
+    "frame": "goal"
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "dragon_dungeons:tenth_floor",
+  "rewards": {
+    "experience": 300
+  }
+}

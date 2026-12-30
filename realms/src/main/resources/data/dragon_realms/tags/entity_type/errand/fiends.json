@@ -1,0 +1,44 @@
+{
+  "values": [
+    {
+      "id": "minecraft:creeper",
+      "required": false
+    },
+    {
+      "id": "minecraft:enderman",
+      "required": false
+    },
+    {
+      "id": "minecraft:blaze",
+      "required": false
+    },
+    {
+      "id": "minecraft:magma_cube",
+      "required": false
+    },
+    {
+      "id": "minecraft:ghast",
+      "required": false
+    },
+    {
+      "id": "minecraft:vex",
+      "required": false
+    },
+    {
+      "id": "dragon_realms:imp",
+      "required": false
+    },
+    {
+      "id": "dragon_dungeons:forge_imp",
+      "required": false
+    },
+    {
+      "id": "dragon_dungeons:gargoyle",
+      "required": false
+    },
+    {
+      "id": "olympus_wrath:empusa",
+      "required": false
+    }
+  ]
+}

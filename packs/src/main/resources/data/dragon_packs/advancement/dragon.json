@@ -1,0 +1,32 @@
+{
+  "parent": "dragon_packs:explorer",
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#dragon_packs:dragon_packs"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "dragon_packs:dragon_pack_fire"
+    },
+    "title": {
+      "translate": "advancement.dragon_packs.dragon"
+    },
+    "description": {
+      "translate": "advancement.dragon_packs.dragon.desc"
+    },
+    "frame": "goal"
+  },
+  "requirements": [
+    [
+      "has"
+    ]
+  ]
+}

@@ -1,0 +1,9 @@
+{
+ "type": "minecraft:smelting",
+ "cookingtime": 200,
+ "experience": 0.1,
+ "ingredient": "minecraft:leather",
+ "result": {
+  "id": "dragon_arsenal:dried_leather"
+ }
+}

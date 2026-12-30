@@ -1,0 +1,18 @@
+{
+  "providers": [
+    {
+      "type": "ttf",
+      "file": "dragon_heroes:title.ttf",
+      "size": 12.5,
+      "oversample": 6.0,
+      "shift": [
+        0.0,
+        0.5
+      ]
+    },
+    {
+      "type": "reference",
+      "id": "minecraft:default"
+    }
+  ]
+}

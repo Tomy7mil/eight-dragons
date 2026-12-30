@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "BFB",
+    "BBB",
+    " B "
+  ],
+  "key": {
+    "B": "olympus_wrath:olympian_gold_ingot",
+    "F": "olympus_wrath:medusa_head"
+  },
+  "result": {
+    "id": "olympus_wrath:aegis"
+  }
+}

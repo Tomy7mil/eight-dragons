@@ -1,0 +1,28 @@
+{
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "dragon_dungeons:dungeon_key"
+    },
+    "title": {
+      "translate": "advancement.dragon_dungeons.colossus_tower"
+    },
+    "description": {
+      "translate": "advancement.dragon_dungeons.colossus_tower.desc"
+    },
+    "frame": "challenge"
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "dragon_dungeons:tenth_floor",
+  "rewards": {
+    "experience": 1000
+  }
+}

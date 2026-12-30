@@ -1,0 +1,20 @@
+{
+ "values": [
+  {
+   "id": "dragon_heroes:wandering_trader/uncommon/treasure_map_1",
+   "required": false
+  },
+  {
+   "id": "dragon_heroes:wandering_trader/uncommon/relic_dust",
+   "required": false
+  },
+  {
+   "id": "dragon_heroes:wandering_trader/uncommon/dungeon_seeker",
+   "required": false
+  },
+  {
+   "id": "dragon_heroes:wandering_trader/uncommon/satchel",
+   "required": false
+  }
+ ]
+}

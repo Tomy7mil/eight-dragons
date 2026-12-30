@@ -1,0 +1,170 @@
+{
+ "human": [
+  [
+   "Scarf in the wind",
+   "Bufanda al viento"
+  ],
+  [
+   "Crown and sash",
+   "Corona y banda"
+  ],
+  [
+   "Pauldron and half cape",
+   "Hombrera y media capa"
+  ]
+ ],
+ "elf": [
+  [
+   "Long ears",
+   "Orejas largas"
+  ],
+  [
+   "Tall ears and laurel",
+   "Orejas altas y laurel"
+  ],
+  [
+   "Drooping ears and moon",
+   "Orejas caídas y luna"
+  ]
+ ],
+ "dwarf": [
+  [
+   "Braided beard",
+   "Barba trenzada"
+  ],
+  [
+   "Two braids",
+   "Dos trenzas"
+  ],
+  [
+   "Great beard and moustache",
+   "Gran barba con bigote"
+  ]
+ ],
+ "orc": [
+  [
+   "Tusks and topknot",
+   "Colmillos y moño"
+  ],
+  [
+   "War crest",
+   "Cresta de guerra"
+  ],
+  [
+   "Braid and skull",
+   "Trenza y cráneo"
+  ]
+ ],
+ "dragonborn": [
+  [
+   "Long horns and spikes",
+   "Cuernos largos y púas"
+  ],
+  [
+   "Finned crest",
+   "Cresta de aletas"
+  ],
+  [
+   "Folded wings",
+   "Alas plegadas"
+  ]
+ ],
+ "feline": [
+  [
+   "Cat",
+   "Gato"
+  ],
+  [
+   "Lynx",
+   "Lince"
+  ],
+  [
+   "Snow leopard",
+   "Leopardo de las nieves"
+  ]
+ ],
+ "lycan": [
+  [
+   "Wolf",
+   "Lobo"
+  ],
+  [
+   "Clawed beast",
+   "Bestia con garras"
+  ],
+  [
+   "Fox",
+   "Zorro"
+  ]
+ ],
+ "tiefling": [
+  [
+   "Ram horns",
+   "Cuernos de carnero"
+  ],
+  [
+   "Tall horns",
+   "Cuernos altos"
+  ],
+  [
+   "Swept horns",
+   "Cuernos hacia atrás"
+  ]
+ ],
+ "triton": [
+  [
+   "Fins",
+   "Aletas"
+  ],
+  [
+   "Deep sea lantern",
+   "Abisal con farol"
+  ],
+  [
+   "Coral",
+   "Coral"
+  ]
+ ],
+ "fae": [
+  [
+   "Butterfly wings",
+   "Alas de mariposa"
+  ],
+  [
+   "Dragonfly wings",
+   "Alas de libélula"
+  ],
+  [
+   "Moth wings",
+   "Alas de polilla"
+  ]
+ ],
+ "revenant": [
+  [
+   "Ribs and broken crown",
+   "Costillas y corona rota"
+  ],
+  [
+   "Soul flame",
+   "Llama del alma"
+  ],
+  [
+   "Bone guardian",
+   "Guardián de hueso"
+  ]
+ ],
+ "stonekin": [
+  [
+   "Crystals",
+   "Cristales"
+  ],
+  [
+   "Runes",
+   "Runas"
+  ],
+  [
+   "Moss and mushrooms",
+   "Musgo y setas"
+  ]
+ ]
+}

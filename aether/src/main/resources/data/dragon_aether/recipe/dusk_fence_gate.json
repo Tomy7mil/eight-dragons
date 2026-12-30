@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "redstone",
+ "group": "wooden_fence_gate",
+ "key": {
+  "#": "minecraft:stick",
+  "W": "dragon_aether:dusk_planks"
+ },
+ "pattern": [
+  "#W#",
+  "#W#"
+ ],
+ "result": {
+  "id": "dragon_aether:dusk_fence_gate"
+ }
+}
