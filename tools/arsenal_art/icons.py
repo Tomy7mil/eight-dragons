@@ -1,4 +1,4 @@
-"""The small pictures of the clothes, drawn like those of the robes: shapes with the light from the upper left. python3 icons.py <picture to look at>"""
+"""The small pictures of the clothes, drawn like those of the robes: shapes with the light from the upper left. python3 icons.py <picture to look at> The light and the archer's armours are drawn by icons16.py, which has to run after this."""
 from kit import *
 sys.path.insert(0, str(ROOT / 'tools/magic_art'))
 import generate as g

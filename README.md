@@ -1,8 +1,28 @@
 # Eight Dragons
 
+![The eight dragons](gallery/01-the-eight-dragons.jpg)
+
 Source code of an unofficial mod for Minecraft 26.4.1 (NeoForge 26.4.1.4-beta): dragons of eight elements, magic, heroes, kingdoms, gods, dungeons, and a story with an ending.
 
 The complete manual is in Spanish: [README.es.md](README.es.md). It tells how the story ends.
+
+## Gallery
+
+| | |
+|---|---|
+| ![Water](gallery/02-water-dragon.jpg)<br>Water | ![Plant](gallery/03-plant-dragon.jpg)<br>Plant |
+| ![Earth](gallery/04-earth-dragon.jpg)<br>Earth | ![Wind](gallery/05-wind-dragon.jpg)<br>Wind |
+| ![Arcane](gallery/06-arcane-dragon.jpg)<br>Arcane | ![A rider over a kingdom](gallery/07-dragon-rider.jpg)<br>A rider over a kingdom |
+| ![A walled kingdom](gallery/08-kingdom.jpg)<br>A walled kingdom | ![Its market](gallery/09-market.jpg)<br>Its market |
+| ![The walls of Troy](gallery/10-walls-of-troy.jpg)<br>The walls of Troy | ![Mount Olympus](gallery/11-mount-olympus.jpg)<br>Mount Olympus |
+| ![Zeus](gallery/12-zeus.jpg)<br>Zeus | ![Valhalla](gallery/13-valhalla.jpg)<br>Valhalla |
+| ![A dungeon](gallery/14-dungeon.jpg)<br>A dungeon | ![A party in the tower](gallery/15-party-in-the-tower.jpg)<br>A party in the tower |
+| ![Heavy, light and archer armour](gallery/16-armours.jpg)<br>Heavy, light and archer armour | ![Mages](gallery/17-mages.jpg)<br>Mages |
+| ![Some of the new things](gallery/18-new-items.jpg)<br>Some of the new things | ![The Aether, twin of the Nether](gallery/19-the-aether.jpg)<br>The Aether, twin of the Nether |
+| ![The Echo](gallery/20-the-echo.jpg)<br>The Echo | ![The skill tree](gallery/22-skill-tree.jpg)<br>The skill tree |
+| ![The map of a kingdom](gallery/23-map-of-a-kingdom.jpg)<br>The map of a kingdom | ![Your hero](gallery/24-character.jpg)<br>Your hero |
+
+Taken in the game with Iris and Complementary Reimagined, which are not part of the mod.
 
 ## This is a modified version of other people's work
 

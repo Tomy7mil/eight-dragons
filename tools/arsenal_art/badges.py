@@ -1,4 +1,4 @@
-"""The small pictures of the armour of each material, light and for archers. python3 badges.py <picture to look at>"""
+"""The small pictures of the armour of each material, light and for archers. python3 badges.py <picture to look at> The light and the archer's armours are drawn by icons16.py, which has to run after this."""
 from scipy import ndimage as ndi
 from icons import *
 from metals import MATS, FELT, TAN, WHITE, BONE_

@@ -353,7 +353,7 @@ Los de dragón los hay en los ocho elementos, y quitan un 15 o un 25 % del daño
 
 **Quién los usa.** Los ladrones van de ligera y los arqueros, de arquero, del cuero al acero dracónico según su nivel; los magos, de aprendiz a archimago; los escuderos llevan escudo de torre y los espadachines, rodela. La herrería vende la ligera de hierro, los cazadores la de arquero y el cuero seco, y los monstruos dejan alguna.
 
-El arte sale de `tools/arsenal_art` (`metals.py`, `suits.py`, `shields.py`, `icons.py`, `badges.py`, `hides.py`, `data.py`).
+El arte sale de `tools/arsenal_art` (`metals.py`, `suits.py`, `shields.py`, `icons.py`, `icons16.py` (los iconos de las ligeras y las de arquero, a partir de los de Ice and Fire), `badges.py`, `hides.py`, `data.py`).
 
 ## Senda del Dragón
 
